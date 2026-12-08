@@ -6,6 +6,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      acceptance_check:
+        description: 'Manual acceptance: normal restores real content; catalog publishes a temporary copy; reject-disabled must fail'
+        type: choice
+        default: normal
+        options:
+          - normal
+          - catalog
+          - reject-disabled
 
 permissions:
   contents: read
@@ -41,11 +50,16 @@ jobs:
         run: npm test
       - name: Generate the complete public snapshot
         run: npm run build
+      - name: Select normal or controlled acceptance snapshot
+        id: snapshot
+        env:
+          ACCEPTANCE_CHECK: ${{ inputs.acceptance_check || 'normal' }}
+        run: node tests/pages-acceptance.mjs "$ACCEPTANCE_CHECK"
       - name: Upload only the public snapshot
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: ${{ steps.snapshot.outputs.path }}
           retention-days: 7
 
   deploy:
