@@ -13,7 +13,7 @@ frontend rebuild. There is no application backend or database.
 - [Content compatibility](docs/CONTENT_COMPATIBILITY.md): current corpus audit and
   differences between the Skill and application contracts.
 - [Publishing guide](docs/PUBLISHING.md): GitHub Actions/Pages setup, HTTP verification
-  and pending cloud acceptance checks.
+  and completed cloud acceptance evidence.
 
 ## Runtime and dependencies
 
@@ -173,16 +173,18 @@ or external-link availability. See the compatibility report for its exact scope.
 
 ## Independent publication and HTTP verification
 
-The workflow is prepared locally: validate → test → build → one Pages artifact →
+The workflow publishes independently: validate → test → build → one Pages artifact →
 a separate deployment. Pull requests run checks only. Deployment from main depends
 on successful checks; failed preliminary validation does not invoke deployment or
-clear the existing site. The previous site's preservation still requires acceptance
-on actual Pages, not just a local regression test.
+clear the existing site. Preservation of previous published bytes was verified on actual Pages in the
+controlled rejection run; see the acceptance report.
 
-An origin remote is configured in this checkout. Public deployment, Pages URL and
-CDN behaviour have not been verified. This does not establish whether a repository
-exists independently on GitHub. Connect/configure the selected repository using
-[the publishing guide](docs/PUBLISHING.md).
+The repository is public and Pages is configured for GitHub Actions. Content is
+available at https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/.
+[The manifest](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/manifest.json)
+and configuration are public assets; the base URL is not the frontend application.
+See [publication instructions](docs/PUBLISHING.md) and
+[completed target-host acceptance](docs/PAGES_ACCEPTANCE.md).
 
 For the running local server configured for frontend origin 5174:
 
@@ -206,7 +208,7 @@ acceptance steps are in docs/PUBLISHING.md.
 Rechecked on 8 December 2026 using Node.js 26.14.0 and npm 11.21.3:
 
 - npm run validate: six current editions, two active languages, successful.
-- npm test: 33 passed, 0 failed, 0 skipped.
+- npm test: 36 passed, 0 failed, 0 skipped, including controlled Pages acceptance modes.
 
 Tests cover valid/damaged content, configuration and path checks, quiz boundaries,
 missing images, disabled-language failures, manifest regeneration, new languages,
@@ -218,10 +220,12 @@ The compatibility audit additionally checked the current six editions through th
 generator and actual frontend HTTP client in a temporary snapshot: 30 adaptations
 and 90 questions. Its evidence is in docs/CONTENT_COMPATIBILITY.md.
 
-This consistency review reran validate, all 33 tests and build successfully on
-8 December 2026 using Node.js 26.14.0. The generated dist now reflects the current
-six editions. Local HTTP behaviour was checked by the regression tests; actual
-Pages/CDN acceptance remains open (T-02–T-03). No commit, push or deployment was performed.
+Iteration 13 completed on 8 December 2026. GitHub Actions passed all 36 tests,
+built and published the content. HTTPS/MIME/CORS, exact artifact bytes, catalog
+changes, filename-based image replacement, rejection and restoration were checked
+on Pages. Observed response Cache-Control was max-age=600; client JSON requests
+used no-store. These checks cover content T-02/T-03, not deployment of the frontend
+or physical Telegram. Detailed evidence: docs/PAGES_ACCEPTANCE.md.
 
 ## Git hook and secret checks
 

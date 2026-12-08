@@ -1,11 +1,16 @@
 # Independent content publication
 
-Prepared locally on 8 December 2026. An origin remote is configured. GitHub Actions
-and Pages execution have not been verified. The stories/ directory contains six current Skill
-editions: five Dutch editions from 4–8 December and one English edition dated
-8 December 2026. They have not been publicly deployed. Synthetic fixtures remain
-separate in tests/. Frontend configuration is outside this workflow's scope.
-Current content audit: [CONTENT_COMPATIBILITY.md](CONTENT_COMPATIBILITY.md).
+GitHub Pages publication and iteration 13 acceptance completed on 8 December 2026.
+Repository: https://github.com/voylenkong/de-geschiedenis-van-de-dag-content.
+Public content base: https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/.
+The repository was made public with explicit user approval; origin and the workflow
+build source are configured. HTTPS is enforced.
+
+The normal snapshot contains six Skill editions: five nl editions from 4–8 December
+and one en edition dated 8 December 2026. Synthetic test data remains separate in
+tests/. Frontend deployment is outside this workflow.
+
+[Content audit](CONTENT_COMPATIBILITY.md) · [Completed Pages acceptance](PAGES_ACCEPTANCE.md).
 
 ## Workflow behaviour
 
@@ -110,7 +115,10 @@ If an old response is returned, repeat the check later using the same reference
 snapshot and record the first matching time, URL, run and observed headers. Do not
 replace the main URL with a cache-busting query: check the path the client actually uses.
 
-## Acceptance on actual Pages — not yet performed
+## Target-host acceptance procedure
+
+These checks were completed in iteration 13; see [PAGES_ACCEPTANCE.md](PAGES_ACCEPTANCE.md).
+Use the following procedure when repeating acceptance for future changes.
 
 - Successful deployment: all public files are available over HTTPS, MIME/CORS are
   correct, and verification matches the artifact. Source scripts and internal
@@ -151,7 +159,7 @@ An invalid B2 in a disabled language blocked the build and preserved SHA-256 of 
 previous HTTP responses in an isolated test. Catalog changes and a new image
 filename/bytes were checked locally. These results are not Pages acceptance.
 
-## Current state after replacing stories — 8 December 2026
+## Historical local state after replacing stories — 8 December 2026
 
 `npm run validate` successfully rechecked the current six editions and configuration.
 The generator and HTTP client were checked on matching Skill files in a temporary
@@ -164,12 +172,33 @@ snapshot on failure remain useful regression checks. Before the first publicatio
 run validate, test and build on the current checkout, and verify HTTP/CDN against
 the exact artifact of the run being published.
 
-The workflow is prepared locally and an origin remote is configured. A successful deployment,
-public URL, CORS and CDN delay on actual Pages have not been confirmed. The cloud
-acceptance items above remain open.
+The local checks above preceded public Pages acceptance. Target-host verification
+has since completed; see PAGES_ACCEPTANCE.md for the deployment, rejection and
+restoration evidence. Historical records do not describe the current deployment status.
 
 ## Content consistency review — 8 December 2026
 
 Validation of all six current editions, all 33 tests and generation of the working
 dist succeeded with Node.js 26.14.0. Regression tests exercised local HTTP delivery
 using temporary datasets. This run does not establish public Pages/CDN acceptance.
+
+## Controlled workflow acceptance modes
+
+The workflow_dispatch acceptance_check input defaults to normal. Push and PR runs
+also select normal, so they always use committed sources.
+
+- normal publishes the ordinary generated snapshot.
+- reject-disabled intentionally fails validation of a runner-only copy with B2
+  missing from a disabled language; upload/deployment must not execute.
+- catalog publishes a temporary derived catalog to test removal, renaming, disabling,
+  a new empty language and a renamed image. Obtain explicit authorization for that
+  public change, then run normal immediately and verify restoration.
+
+The helper and its regression tests live in tests/pages-acceptance.mjs and
+tests/pages-acceptance.test.mjs. They do not edit production stories/config. The
+image check preserves WebP bytes and changes only its filename/reference.
+
+All 36 tests passed locally and in GitHub Actions. The recorded cloud checks
+confirmed max-age=600 response headers, CORS *, exact bytes and no-store requests.
+They do not guarantee immediate global CDN consistency. See PAGES_ACCEPTANCE.md
+and PAGES_ACCEPTANCE.json for the exact runs and restored snapshot.

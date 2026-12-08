@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-08",
+  "repository": "https://github.com/voylenkong/de-geschiedenis-van-de-dag-content",
+  "publicBaseUrl": "https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/",
+  "beforeRejection": {
+    "checkedAt": "2026-12-08T20:20:26.930Z",
+    "run": {
+      "id": 48151899971,
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "85e1539a08ee578c2bd028f22070ac5e7476597e",
+      "createdAt": "2026-12-08T20:16:45Z",
+      "completedAt": "2026-12-08T20:17:34Z",
+      "event": "push",
+      "title": "Add isolated Pages acceptance modes for catalog updates and rejection",
+      "url": "https://github.com/voylenkong/de-geschiedenis-van-de-dag-content/actions/runs/48151899971"
+    },
+    "artifact": {
+      "id": 16210667337,
+      "digest": "sha256:b35d04581bf661144804196a4f00db5b047d36dfa67687a0edf2c753755d5e66"
+    },
+    "verification": {
+      "baseUrl": "https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/",
+      "generatedAt": "2026-12-08T20:17:04.796Z",
+      "files": [
+        {
+          "path": "config/app.json",
+          "sha256": "436766ee0380a4c4bd376840c39d127ee9a3cac7fe1f8fb4e42ec38e8c30706c",
+          "milliseconds": 253,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "manifest.json",
+          "sha256": "ca1b48dd8e7aba89922d46a1b6415738aac7a1e84dceba56efccb435b9177188",
+          "milliseconds": 148,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/en/2026-12-08/image.webp",
+          "sha256": "a88e43ace3195cd333141f4a3ff8d80a8a35ccbadeea99d69c0091bd93deb209",
+          "milliseconds": 179,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/en/2026-12-08/story.json",
+          "sha256": "4911cbaf4a9ea55d85c74d9af42b6f0d7467f66c04a2589bc8072b8df4aac07d",
+          "milliseconds": 145,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-04/image.webp",
+          "sha256": "878852b9f8342b6bd29c28c7c6c299a7102c4a4b9c79043e1735b7e67954d48e",
+          "milliseconds": 178,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-04/story.json",
+          "sha256": "3a11530c1da741cdcf9cd6abe83f7c4536b4ed40fa68268fb3acbcd88218729e",
+          "milliseconds": 227,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/image.webp",
+          "sha256": "059e1df3025c93407135d78954f397c1042424b98cdb02c943dd79e6002e64d9",
+          "milliseconds": 141,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/story.json",
+          "sha256": "c997a44f36214f4512d6f924b65e07bcf6045819f0004449aab5daaec0500d2e",
+          "milliseconds": 137,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/image.webp",
+          "sha256": "1821e82dab0cf917ba12116f4ca65142ccd507279ff79d6d0011112a95272108",
+          "milliseconds": 177,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/story.json",
+          "sha256": "7b17cbb2dea8465bfaf7c9156f62a90d351f6683b99ee31c5d7369a85dcbc530",
+          "milliseconds": 135,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/image.webp",
+          "sha256": "2e33ddd3113d3b7a4b410d5ae63ad3678f56f2c1e44e3746eaa5500cc17816cb",
+          "milliseconds": 152,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/story.json",
+          "sha256": "9dd3180b1f6526af1a494a3bddb31123a81320acbcf1c6fb4bcf40d3d7ac5474",
+          "milliseconds": 134,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/image.webp",
+          "sha256": "ee09df7e28b1dc4d62b2fbf373bb1cf9b1ba1f703f641b02190aef11716a3aa3",
+          "milliseconds": 154,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/story.json",
+          "sha256": "bf6f52e662e13d27caea345476dd85e705120a3c13674bb6d29dfcb475bc6c2a",
+          "milliseconds": 150,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        }
+      ]
+    },
+    "excluded": [
+      {
+        "path": "README.md",
+        "status": 404
+      },
+      {
+        "path": "scripts/validate.mjs",
+        "status": 404
+      },
+      {
+        "path": ".git/config",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/language.json",
+        "status": 404
+      },
+      {
+        "path": "tests/fixtures.mjs",
+        "status": 404
+      }
+    ]
+  },
+  "rejection": {
+    "runId": 48152195958,
+    "conclusion": "failure",
+    "deploy": "skipped",
+    "message": "stories/en/2026-12-08/story.json.levels.B2: required",
+    "precedingPublishedBytesPreserved": true
+  },
+  "catalog": {
+    "checkedAt": "2026-12-08T20:22:33.830Z",
+    "run": {
+      "id": 48152720285,
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "85e1539a08ee578c2bd028f22070ac5e7476597e",
+      "createdAt": "2026-12-08T20:21:00Z",
+      "completedAt": "2026-12-08T20:21:33Z",
+      "event": "workflow_dispatch",
+      "title": "Validate and publish content",
+      "url": "https://github.com/voylenkong/de-geschiedenis-van-de-dag-content/actions/runs/48152720285"
+    },
+    "artifact": {
+      "id": 16210762950,
+      "digest": "sha256:0d9355713b0d9140402f2afa82c70b61d35bb0f6219669a5f06092d3ec322734"
+    },
+    "verification": {
+      "baseUrl": "https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/",
+      "generatedAt": "2026-12-08T20:21:12.200Z",
+      "files": [
+        {
+          "path": "config/app.json",
+          "sha256": "436766ee0380a4c4bd376840c39d127ee9a3cac7fe1f8fb4e42ec38e8c30706c",
+          "milliseconds": 306,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "manifest.json",
+          "sha256": "3dff9239b37188e2a9d1c1229f9cca244cc104092ad1ee5b789fd41344ac528f",
+          "milliseconds": 151,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/pages-check-image.webp",
+          "sha256": "059e1df3025c93407135d78954f397c1042424b98cdb02c943dd79e6002e64d9",
+          "milliseconds": 143,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/story.json",
+          "sha256": "d1e110cff96163c2cb414fe764fe7c5f2945055538560b1e0176f11d27552c47",
+          "milliseconds": 145,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/image.webp",
+          "sha256": "1821e82dab0cf917ba12116f4ca65142ccd507279ff79d6d0011112a95272108",
+          "milliseconds": 190,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/story.json",
+          "sha256": "7b17cbb2dea8465bfaf7c9156f62a90d351f6683b99ee31c5d7369a85dcbc530",
+          "milliseconds": 148,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/image.webp",
+          "sha256": "2e33ddd3113d3b7a4b410d5ae63ad3678f56f2c1e44e3746eaa5500cc17816cb",
+          "milliseconds": 180,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/story.json",
+          "sha256": "9dd3180b1f6526af1a494a3bddb31123a81320acbcf1c6fb4bcf40d3d7ac5474",
+          "milliseconds": 155,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/image.webp",
+          "sha256": "ee09df7e28b1dc4d62b2fbf373bb1cf9b1ba1f703f641b02190aef11716a3aa3",
+          "milliseconds": 151,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/story.json",
+          "sha256": "bf6f52e662e13d27caea345476dd85e705120a3c13674bb6d29dfcb475bc6c2a",
+          "milliseconds": 121,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        }
+      ]
+    },
+    "excluded": [
+      {
+        "path": "README.md",
+        "status": 404
+      },
+      {
+        "path": "scripts/validate.mjs",
+        "status": 404
+      },
+      {
+        "path": ".git/config",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/language.json",
+        "status": 404
+      },
+      {
+        "path": "tests/fixtures.mjs",
+        "status": 404
+      }
+    ]
+  },
+  "catalogResources": {
+    "mode": "catalog",
+    "checkedAt": "2026-12-08T20:22:40.240Z",
+    "generatedAt": "2026-12-08T20:21:12.200Z",
+    "languages": [
+      {
+        "code": "fr",
+        "name": "Français",
+        "dates": []
+      },
+      {
+        "code": "nl",
+        "name": "Nederlands (controle)",
+        "dates": [
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07",
+          "2026-12-08"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "path": "stories/en/2026-12-08/story.json",
+        "status": 404
+      },
+      {
+        "path": "stories/en/2026-12-08/image.webp",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/2026-12-04/story.json",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/2026-12-04/image.webp",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/2026-12-05/image.webp",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/2026-12-05/pages-check-image.webp",
+        "status": 200
+      }
+    ]
+  },
+  "restored": {
+    "checkedAt": "2026-12-08T20:24:07.262Z",
+    "run": {
+      "id": 48153051249,
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "85e1539a08ee578c2bd028f22070ac5e7476597e",
+      "createdAt": "2026-12-08T20:22:42Z",
+      "completedAt": "2026-12-08T20:23:19Z",
+      "event": "workflow_dispatch",
+      "title": "Validate and publish content",
+      "url": "https://github.com/voylenkong/de-geschiedenis-van-de-dag-content/actions/runs/48153051249"
+    },
+    "artifact": {
+      "id": 16209064845,
+      "digest": "sha256:a82ca8d005925fd3d115f738241f67cbee926f4295ce1fed5635c1f7bd3d8c77"
+    },
+    "verification": {
+      "baseUrl": "https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/",
+      "generatedAt": "2026-12-08T20:22:59.561Z",
+      "files": [
+        {
+          "path": "config/app.json",
+          "sha256": "436766ee0380a4c4bd376840c39d127ee9a3cac7fe1f8fb4e42ec38e8c30706c",
+          "milliseconds": 224,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "manifest.json",
+          "sha256": "06cedd8316d96ae95d7b7779377c04b02534932803b41606da4087b382547aa4",
+          "milliseconds": 146,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/en/2026-12-08/image.webp",
+          "sha256": "a88e43ace3195cd333141f4a3ff8d80a8a35ccbadeea99d69c0091bd93deb209",
+          "milliseconds": 320,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/en/2026-12-08/story.json",
+          "sha256": "4911cbaf4a9ea55d85c74d9af42b6f0d7467f66c04a2589bc8072b8df4aac07d",
+          "milliseconds": 130,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-04/image.webp",
+          "sha256": "878852b9f8342b6bd29c28c7c6c299a7102c4a4b9c79043e1735b7e67954d48e",
+          "milliseconds": 160,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-04/story.json",
+          "sha256": "3a11530c1da741cdcf9cd6abe83f7c4536b4ed40fa68268fb3acbcd88218729e",
+          "milliseconds": 126,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/image.webp",
+          "sha256": "059e1df3025c93407135d78954f397c1042424b98cdb02c943dd79e6002e64d9",
+          "milliseconds": 156,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-05/story.json",
+          "sha256": "c997a44f36214f4512d6f924b65e07bcf6045819f0004449aab5daaec0500d2e",
+          "milliseconds": 122,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/image.webp",
+          "sha256": "1821e82dab0cf917ba12116f4ca65142ccd507279ff79d6d0011112a95272108",
+          "milliseconds": 163,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-06/story.json",
+          "sha256": "7b17cbb2dea8465bfaf7c9156f62a90d351f6683b99ee31c5d7369a85dcbc530",
+          "milliseconds": 137,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/image.webp",
+          "sha256": "2e33ddd3113d3b7a4b410d5ae63ad3678f56f2c1e44e3746eaa5500cc17816cb",
+          "milliseconds": 258,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-07/story.json",
+          "sha256": "9dd3180b1f6526af1a494a3bddb31123a81320acbcf1c6fb4bcf40d3d7ac5474",
+          "milliseconds": 136,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/image.webp",
+          "sha256": "ee09df7e28b1dc4d62b2fbf373bb1cf9b1ba1f703f641b02190aef11716a3aa3",
+          "milliseconds": 147,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        },
+        {
+          "path": "stories/nl/2026-12-08/story.json",
+          "sha256": "bf6f52e662e13d27caea345476dd85e705120a3c13674bb6d29dfcb475bc6c2a",
+          "milliseconds": 148,
+          "cacheControl": "max-age=600",
+          "age": "0",
+          "cors": "*"
+        }
+      ]
+    },
+    "excluded": [
+      {
+        "path": "README.md",
+        "status": 404
+      },
+      {
+        "path": "scripts/validate.mjs",
+        "status": 404
+      },
+      {
+        "path": ".git/config",
+        "status": 404
+      },
+      {
+        "path": "stories/nl/language.json",
+        "status": 404
+      },
+      {
+        "path": "tests/fixtures.mjs",
+        "status": 404
+      }
+    ]
+  },
+  "restoredResources": {
+    "mode": "normal",
+    "checkedAt": "2026-12-08T20:24:12.733Z",
+    "generatedAt": "2026-12-08T20:22:59.561Z",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English",
+        "dates": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "code": "nl",
+        "name": "Nederlands",
+        "dates": [
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07",
+          "2026-12-08"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "path": "stories/en/2026-12-08/story.json",
+        "status": 200
+      },
+      {
+        "path": "stories/en/2026-12-08/image.webp",
+        "status": 200
+      },
+      {
+        "path": "stories/nl/2026-12-04/story.json",
+        "status": 200
+      },
+      {
+        "path": "stories/nl/2026-12-04/image.webp",
+        "status": 200
+      },
+      {
+        "path": "stories/nl/2026-12-05/image.webp",
+        "status": 200
+      },
+      {
+        "path": "stories/nl/2026-12-05/pages-check-image.webp",
+        "status": 404
+      }
+    ]
+  },
+  "sourceStoriesAndConfigUnchanged": true
+}

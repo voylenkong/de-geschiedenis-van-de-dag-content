@@ -264,9 +264,9 @@ Public output contains config/app.json, manifest.json, story JSON and referenced
 images. Scripts, workflows, README and language.json are not needed by the client
 and are excluded from the generated public snapshot. Keep generated output out of Git.
 
-The prepared workflow checks pull requests and publishes only from main after
-successful validation, tests and generation. Preparation does not establish a
-successful public deployment; see docs/PUBLISHING.md for pending cloud checks.
+The workflow checks pull requests and publishes only from main after successful
+validation, tests and generation. Pages publication and controlled failure/catalog
+checks were verified on 8 December 2026; see docs/PAGES_ACCEPTANCE.md.
 
 ## 9. Schema compatibility
 
@@ -314,11 +314,13 @@ their recorded snapshots and do not establish correctness of later revisions.
 - **T-01:** Structural compatibility of the six audited editions was checked on
   8 December 2026. Remaining Skill contract differences and editorial limitations
   are recorded in the compatibility report.
-- **T-02:** Tool compatibility is defined in package.json. An origin remote is
-  configured; public Pages configuration, URL and successful execution still need
-  target-host verification.
-- **T-03:** Local HTTP regression checks exist. Actual Pages/CDN propagation,
-  JSON freshness and renamed-image behaviour remain pending; see the publishing guide.
+- **T-02 — content complete, 8 December 2026:** Tooling is defined in package.json.
+  The repository is public, origin is configured and GitHub Actions publishes through
+  Pages at https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/.
+- **T-03 — content complete for recorded checks, 8 December 2026:** Exact artifact
+  bytes, HTTPS/MIME/CORS, no-store JSON requests, observed CDN headers, catalog
+  changes, a new image filename, rejection and restoration were checked on Pages.
+  See docs/PAGES_ACCEPTANCE.md for run links and propagation limits.
 
 T-04 concerns the separate application's physical Telegram integration and is not
 a Content Repository acceptance check. No Telegram implementation is required here.

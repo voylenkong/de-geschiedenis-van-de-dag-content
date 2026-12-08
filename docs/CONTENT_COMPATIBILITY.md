@@ -101,6 +101,7 @@ uniqueness of correct answers, text/image reuse rights and availability of exter
 sources were not re-established in this audit. Attribution was preserved from the
 source files; this is not a new confirmation of licences.
 
-Public deployment and Pages/CDN were not checked here. An origin remote is now configured; this does not verify publication. Publication instructions and pending cloud acceptance checks:
-[PUBLISHING.md](PUBLISHING.md).
+This structural audit did not itself verify deployment. Subsequent public Pages
+acceptance completed on 8 December 2026: see [PAGES_ACCEPTANCE.md](PAGES_ACCEPTANCE.md).
+Publication instructions remain in [PUBLISHING.md](PUBLISHING.md).
 This audit replaces the old report covering four Dutch samples from 4–7 December.
