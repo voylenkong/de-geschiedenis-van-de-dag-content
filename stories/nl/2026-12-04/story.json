@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-04",
+  "title": "De gevangene die niet door de open deur kon",
+  "description": "Op 4 december 1371 overleed Reinoud III, hertog van Gelre. Tijdens zijn gevangenschap verbleef hij onder meer in kasteel Nijenbeek bij het huidige Voorst. Het verhaal over de open deur is een legende; de precieze datum van dat voorval is onbekend. De afbeelding is een ets van kasteel Nijenbeek uit 1893, gemaakt door jonkheer Barthold Willem Floris van Riemsdijk. Zij toont de locatie ruim vijf eeuwen later, niet het voorval met de deur. Voor mobiele weergave is een uitsnede rond het kasteel gemaakt; brede papierranden, veel lege lucht en een deel van het landschap zijn weggelaten.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "B.W.F. van Riemsdijk, Gezicht op de ruïne van Kasteel Nijenbeek, 1893. Rijksmuseum, RP-P-1918-598. Publiek domein. Bijgesneden en verkleind tot 1200 × 900 pixels; omgezet naar WebP.",
+    "url": "https://id.rijksmuseum.nl/200441335"
+  },
+  "sources": [
+    {
+      "title": "Rijksmuseum — Kasteel Nijenbeek: beschrijving bij NG-1991-2-24 als bron voor de overlevering van de open deur; zelfstandig naverteld. De foto van Jannes Linders op deze bronpagina is auteursrechtelijk beschermd en wordt niet gebruikt.",
+      "url": "https://www.rijksmuseum.nl/nl/collectie/object/Kasteel-Nijenbeek--3ad60cd911d55fe74ba5cff721aa2109"
+    },
+    {
+      "title": "H.G.A. Obreen — Reinald III, hertog van Gelre. Nieuw Nederlandsch biografisch woordenboek, deel 2 (1912), kol. 1188–1189: gevangenschap, terugkeer en sterfdatum; geraadpleegd via DBNL (KB, nationale bibliotheek). Alleen historische feiten gebruikt; geen citaten of overgenomen passages. DBNL vermeldt mogelijk auteursrechtelijke bescherming; geen vrije licentie verondersteld.",
+      "url": "https://www.dbnl.org/tekst/molh003nieu02_01/molh003nieu02_01_2029.php"
+    },
+    {
+      "title": "Afbeelding: jonkheer Barthold Willem Floris van Riemsdijk — Gezicht op de ruïne van Kasteel Nijenbeek (1893), zinkets, plaattoon en droge naald. Rijksmuseum, RP-P-1918-598. Publiek domein. Bronvermelding bij weergave aanbevolen: B.W.F. van Riemsdijk, Gezicht op de ruïne van Kasteel Nijenbeek, 1893. Rijksmuseum, RP-P-1918-598. Publiek domein.",
+      "url": "https://id.rijksmuseum.nl/200441335"
+    },
+    {
+      "title": "Digitale reproductie van RP-P-1918-598, rechtstreeks van Rijksmuseum via IIIF; publiek domein. Voor mobiel bijgesneden rond het kasteel en verkleind van 3888 × 2754 naar 1200 × 900 pixels. Opnieuw opgeslagen als WebP; geen inhoudelijke retouche.",
+      "url": "https://iiif.micr.io/soggk/full/max/0/default.webp"
+    },
+    {
+      "title": "Rechtenverklaring bij de digitale reproductie: Public Domain Mark 1.0 — geen bekende auteursrechtelijke beperkingen.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "Rijksmuseum — Informatie- en databeleid: bronvermelding wordt ook bij publiek domein verzocht. Voor deze PDM-reproductie is geen opschrift of watermerk op de afbeelding vereist; bronvermelding kan naast of onder de afbeelding staan.",
+      "url": "https://data.rijksmuseum.nl/policy/"
+    },
+    {
+      "title": "Rijksmuseum — Open collectiegegevens van Kasteel Nijenbeek (NG-1991-2-24), inclusief de beschrijving van de legende: de gegevensrecord is beschikbaar onder CC0 1.0. Deze rechtenvermelding geldt niet voor de foto van Jannes Linders.",
+      "url": "https://data.rijksmuseum.nl/200421344?_profile=la-framed"
+    },
+    {
+      "title": "Rijksmuseum — Open collectiegegevens van RP-P-1918-598: de bijbehorende digitale reproductie met beeldcode soggk is uitdrukkelijk aangeduid met Public Domain Mark 1.0; de metadatarecord zelf is CC0 1.0.",
+      "url": "https://data.rijksmuseum.nl/200441335?_profile=la-framed"
+    },
+    {
+      "title": "Creative Commons — CC0 1.0: voorwaarden bij de open metadatarecords van het Rijksmuseum, inclusief de geraadpleegde beschrijving van de legende. Geen verplichte naamsvermelding; herkomst is hier wel vermeld.",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "title": "DBNL (KB, nationale bibliotheek) — Gebruiksvoorwaarden: beperkingen op verspreiding van beschermde teksten; bronvermelding bij citaten. Deze uitgave bevat een zelfstandig geschreven verhaal op basis van feiten en een als legende aangeduide overlevering, geen herpublicatie van de DBNL-tekst.",
+      "url": "https://www.dbnl.org/overdbnl/copyright.php"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "De deur is open",
+      "text": "Reinoud is een hertog: een baas. Zijn broer heet Eduard. De broers maken ruzie. Eduard sluit Reinoud op. Later zit hij in Nijenbeek.\n\nEr is een oude legende. Daarin wordt Reinoud heel dik. Hij past niet door de deur. De bewakers laten de deur open. Toch kan hij niet weg.\n\nEen open deur. Een gevangen man. Het slot heeft vakantie!\n\nIn 1371 komt Reinoud vrij.",
+      "moral": "De deur is open. Het systeem zegt nee.",
+      "quiz": [
+        {
+          "question": "Hoe heet de broer van Reinoud?",
+          "options": [
+            "Willem",
+            "Hendrik",
+            "Eduard",
+            "Jan"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarom kan Reinoud volgens de legende niet weg?",
+          "options": [
+            "De deur is op slot.",
+            "Hij past niet door de deur.",
+            "Hij kan de deur niet vinden.",
+            "Hij wacht op zijn broer."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat doen de bewakers in de legende?",
+          "options": [
+            "Ze maken de deur breder.",
+            "Ze geven Reinoud een sleutel.",
+            "Ze sluiten de deur.",
+            "Ze laten de deur open."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A1": {
+      "title": "Een deur zonder werk",
+      "text": "Reinoud is hertog van Gelre. Zijn broer Eduard wil ook de macht. In 1361 wint Eduard de strijd en neemt Reinoud gevangen. Later zit Reinoud in kasteel Nijenbeek.\n\nOver die tijd bestaat een legende. Reinoud wordt heel dik. Hij past niet meer door de deur. De bewakers laten de deur open. Toch kan hij niet weg. Een deur zonder werk, een man zonder vrijheid!\n\nIn 1371 sterft Eduard. Reinoud komt vrij en wordt opnieuw hertog.",
+      "moral": "Ook op kantoor kan alles open zijn. Behalve de toegang.",
+      "quiz": [
+        {
+          "question": "Wat gebeurt er in 1361?",
+          "options": [
+            "Eduard neemt Reinoud gevangen.",
+            "Reinoud wordt opnieuw hertog.",
+            "Eduard sterft.",
+            "Reinoud krijgt zijn vrijheid terug."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Waarom kunnen de bewakers volgens de legende de deur openlaten?",
+          "options": [
+            "Reinoud wil in het kasteel blijven.",
+            "Eduard staat buiten de deur.",
+            "Reinoud past niet door de deur.",
+            "De sleutel is verdwenen."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wanneer wordt Reinoud opnieuw hertog?",
+          "options": [
+            "In 1343.",
+            "In 1361.",
+            "In 1366.",
+            "In 1371."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A2": {
+      "title": "Een gevangenis met een open deur",
+      "text": "Twee broers willen de baas zijn in Gelre: Reinoud en Eduard. In 1361 verliest Reinoud een veldslag bij Tiel. Zijn broer neemt hem gevangen. Eerst zit hij in Rosendael, later in Nijenbeek.\n\nDaar speelt een oude legende zich af. Volgens die legende wordt Reinoud steeds dikker. Uiteindelijk past hij niet meer door de deur. Zijn bewakers kunnen de deur gewoon openlaten. De uitgang is open, maar vertrekken lukt niet. Het slot kan met pensioen: de opening doet al het werk!\n\nIn 1371 sterft Eduard. Reinoud komt vrij en wordt opnieuw hertog. De legende vertelt zo over een gevangenis die zelfs met een open deur werkt.",
+      "moral": "Een open deur is nog geen goede service. Vraag het maar aan de klantenservice.",
+      "quiz": [
+        {
+          "question": "In welke volgorde verblijft Reinoud in de kastelen?",
+          "options": [
+            "Eerst Nijenbeek, daarna Rosendael.",
+            "Eerst Rosendael, daarna Nijenbeek.",
+            "Eerst Rosendael, daarna een kasteel in Tiel.",
+            "Eerst Nijenbeek, daarna een kasteel in Tiel."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat houdt Reinoud volgens de legende binnen?",
+          "options": [
+            "Een gesloten hek buiten het kasteel.",
+            "Een zware ketting in zijn kamer.",
+            "Een deur die niet opengaat.",
+            "Een opening waar hij niet doorheen past."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat gebeurt er na Eduards dood?",
+          "options": [
+            "Reinoud komt vrij en wordt opnieuw hertog.",
+            "Reinoud wordt naar Rosendael gebracht.",
+            "Reinoud verliest de veldslag bij Tiel.",
+            "Reinoud wordt door zijn broer gevangengenomen."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": "Het slot kon met pensioen",
+      "text": "Op 25 mei 1361 verliest Reinoud III, hertog van Gelre, een veldslag bij Tiel tegen zijn broer Eduard. Die neemt hem gevangen. Eerst zit Reinoud in Rosendael, later in Nijenbeek.\n\nOver zijn verblijf daar bestaat een legende. Volgens dat verhaal wordt hij zo dik dat hij niet meer door de deur past. Zijn bewakers kunnen de deur openlaten: de uitgang zelf houdt hem binnen. De deur hoeft niet dicht, het slot kan met pensioen. Een gevangenis met volledige openstelling en toch geen uitweg!\n\nIn 1371 sterft Eduard. Reinoud komt vrij en wordt opnieuw hertog. Zijn tweede regering duurt slechts enkele maanden: hij overlijdt op 4 december 1371. Zijn land krijgt hij terug; de legende bewaart vooral die ene onbruikbare uitgang.",
+      "moral": "Een systeem kan volledig open zijn en je toch buitensluiten. Vraag maar eens een nieuw wachtwoord aan.",
+      "quiz": [
+        {
+          "question": "Welke gebeurtenis vond plaats op 25 mei 1361?",
+          "options": [
+            "Reinoud keerde terug als hertog.",
+            "Reinoud overleed.",
+            "Reinoud verloor de veldslag bij Tiel.",
+            "Eduard stierf."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Welke uitspraak wordt als onderdeel van de legende verteld?",
+          "options": [
+            "Reinoud kon niet meer door de deuropening.",
+            "Reinoud was hertog van Gelre.",
+            "Eduard was Reinouds broer.",
+            "Reinoud kreeg in 1371 zijn macht terug."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Hoe lang duurde Reinouds tweede regering?",
+          "options": [
+            "Ongeveer tien jaar.",
+            "Slechts enkele maanden.",
+            "Ruim twee jaar.",
+            "Meer dan twintig jaar."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een open deur zonder uitweg",
+      "text": "Een hertog regeert over een gebied, maar volgens een oude legende kon Reinoud III van Gelre uiteindelijk zijn eigen kamer niet uit. Op 25 mei 1361 verloor hij bij Tiel een veldslag tegen zijn broer Eduard. Die liet hem eerst in Rosendael opsluiten; later volgde Nijenbeek.\n\nAan zijn verblijf daar is de legende verbonden dat Reinoud zo dik werd dat hij niet meer door de deuropening paste. Zijn bewakers konden de deur dus openlaten. Het slot was overbodig geworden: het open gedeelte van de muur deed het werk. Zelfs Sesam, open u zou niets hebben opgelost. Open was de deur immers al.\n\nIn 1371 stierf Eduard. Reinoud kwam vrij en werd opnieuw hertog, maar overleed enkele maanden later, op 4 december. Hij kreeg zijn grondgebied terug; in de legende blijft juist de kleinste grens onverzettelijk: de drempel van zijn kamer.",
+      "moral": "Open toegang klinkt prachtig, totdat blijkt dat jij niet aan de systeemeisen voldoet.",
+      "quiz": [
+        {
+          "question": "Wat veranderde er voor Reinoud na de nederlaag bij Tiel?",
+          "options": [
+            "Hij nam het bestuur van zijn vader over.",
+            "Hij werd naar Gelre teruggeroepen als hertog.",
+            "Hij kreeg het toezicht over zijn broer.",
+            "Hij werd gevangengenomen en verloor zijn bewegingsvrijheid."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Waarom zou Sesam, open u volgens de schrijver niet helpen?",
+          "options": [
+            "Omdat Reinoud de woorden niet kende.",
+            "Omdat de deur al openstond.",
+            "Omdat de bewakers geen bevelen aannamen.",
+            "Omdat het slot alleen van buiten werkte."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarom was Reinouds herstelde bewind kort?",
+          "options": [
+            "Hij droeg de macht opnieuw aan Eduard over.",
+            "Hij verloor kort daarna opnieuw een veldslag.",
+            "Hij overleed enkele maanden na zijn terugkeer.",
+            "Hij vertrok vrijwillig uit het hertogdom."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  }
+}

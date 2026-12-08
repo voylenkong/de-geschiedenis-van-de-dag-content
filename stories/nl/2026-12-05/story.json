@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-05",
+  "title": "De keizer die zijn eigen bruiloft niet kende",
+  "description": "Op 5 december 1244 overleed Johanna van Constantinopel, gravin van Vlaanderen en Henegouwen. Dat is de kalenderverbinding van deze uitgave van 5 december 2026. Het verhaal over haar vermeende teruggekeerde vader speelt in 1225, niet op haar sterfdag. De opkomst van de valse Boudewijn is historisch gedocumenteerd; de scène met de persoonlijke vragen is overgeleverd door kroniekschrijvers en wordt hier als hun relaas verteld. We volgen het gemeenschappelijke verhaal van de vragen over zijn eigen leven en zijn daaropvolgende vlucht, zonder verzonnen gesprekken of details uit andere versies samen te voegen. De afbeelding is een voorstelling van Johanna te paard door Félix de Vigne, uit Album du cortége des Comtes de Flandre (1849). Het is een negentiende-eeuwse verbeelding, geen portret uit haar eigen tijd en geen afbeelding van het verhoor. Voor mobiele weergave zijn alleen de buitenranden bijgesneden; Johanna, haar paard en de heraldische details zijn behouden.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Félix de Vigne, Johanna van Constantinopel te paard, uit Album du cortége des Comtes de Flandre, 1849. Wikimedia Commons. Publiek domein (Public Domain Mark). Buitenranden bijgesneden tot 431 × 410 pixels; omgezet naar WebP.",
+    "url": "https://commons.wikimedia.org/wiki/File:Jeanne_Flanders%C3%97.jpg"
+  },
+  "sources": [
+    {
+      "title": "Musée de l'Hospice Comtesse, Lille — Héros et héroïnes lillois.es, onderdeel Jeanne, Comtesse de Flandre et de Hainaut: Johanna's vader, haar grafelijke positie en overlijden op 5 december 1244. Alleen feiten gebruikt; geen museumtekst of museumfoto overgenomen.",
+      "url": "https://mhc.lille.fr/heros-et-heroines-lilloises"
+    },
+    {
+      "title": "John Giebfried — The Holy Forgery of Bromholm, Anastasis XI/1 (2024), pp. 23–24, DOI 10.35218/armca.2024.1.01: opkomst van de pretendent, Johanna's hulpvraag, de persoonlijke vragen en de nachtelijke vlucht. Zelfstandig verteld op basis van de besproken geschiedenis, geen vertaling of overname van artikeltekst.",
+      "url": "https://anastasis-review.ro/wp-content/uploads/ARMCA-2024-XI-1-01_John-Giebfried.pdf"
+    },
+    {
+      "title": "Edward Le Glay — Jeanne de Constantinople: Comtesse de Flandre et de Hainaut, Lille/Parijs, J. Lefort, 1879, hoofdstuk III, pp. 130–136: de overgeleverde ondervraging in Péronne en vlucht. Historische vertelling met aangehaalde kronieken; gebruikt naast modern onderzoek. Auteur overleden in 1894; oorspronkelijke tekst publiek domein. Geen dialogen of bijkomende diefstalverhalen overgenomen.",
+      "url": "https://www.gutenberg.org/cache/epub/51312/pg51312-images.html"
+    },
+    {
+      "title": "Pierre Kluyskens — Johanna van Constantinopol, artikel uit 1958, herdrukt in Ghendtsche Tydinghen, pp. 96–100: Johanna en de politieke steun voor de valse Boudewijn in 1225. Alleen historische feiten gebruikt; geen beschermde formuleringen overgenomen.",
+      "url": "https://openjournals.ugent.be/gt/article/67676/galley/191927/download/"
+    },
+    {
+      "title": "Musée de l'Hospice Comtesse — gebruiksvoorwaarden: auteursrecht voor teksten en foto's voorbehouden. De museumpublicatie is uitsluitend als feitenbron gebruikt.",
+      "url": "https://mhc.lille.fr/mentions-legales"
+    },
+    {
+      "title": "Anastasis — Rights, Permissions and Publication Ethics: auteurs behouden hun rechten; artikelteksten onder CC BY-NC. De uitgave gebruikt zelfstandig geformuleerde feiten, geen overgenomen tekst of illustraties uit het artikel.",
+      "url": "https://anastasis-review.ro/rights-and-permissions/"
+    },
+    {
+      "title": "Afbeelding: Félix de Vigne — Johanna van Constantinopel te paard, uit Album du cortége des Comtes de Flandre (1849), digitale reproductie via Wikimedia Commons, bestand Jeanne Flanders×.jpg. Werk en reproductie aangeduid als publiek domein, Public Domain Mark. JPEG omgezet naar WebP; voor mobiel zijn buitenranden bijgesneden van 471 × 428 naar 431 × 410 pixels en is het bestand opnieuw gecomprimeerd. Geen inhoudelijke retouche. Bronvermelding: Félix de Vigne, 1849, Wikimedia Commons; geen verplichte opdruk op het beeld vastgesteld.",
+      "url": "https://commons.wikimedia.org/wiki/File:Jeanne_Flanders%C3%97.jpg"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0: rechtenverklaring van de gebruikte digitale reproductie.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "De man kent zijn bruiloft niet",
+      "text": "Johanna is de baas. Ze woont in Vlaanderen. Haar vader heet Boudewijn. Hij komt niet terug.\n\nIn 1225 verschijnt een man. Hij noemt zich Boudewijn. Veel mensen geloven hem. Johanna vraagt de koning om hulp.\n\nEen oud boek vertelt dit. De man krijgt vragen. Waar is hij getrouwd? Hij weet het niet. Hij vlucht in de nacht.\n\nEen heel land? Ja! Zijn eigen bruiloft? Geen idee!",
+      "moral": "Een nieuwe baan? Eerst je eigen naam!",
+      "quiz": [
+        {
+          "question": "Hoe heet Johanna's vader?",
+          "options": [
+            "Lodewijk.",
+            "Boudewijn.",
+            "Filips.",
+            "Ferrand."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat weet de man in het oude verhaal niet?",
+          "options": [
+            "Waar hij getrouwd is.",
+            "Waar Johanna woont.",
+            "Hoe zijn vader heet.",
+            "In welk jaar hij leeft."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat doet de man daarna?",
+          "options": [
+            "Hij schrijft een antwoord.",
+            "Hij blijft bij de koning.",
+            "Hij vlucht in de nacht.",
+            "Hij vraagt om een nieuw gesprek."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "A1": {
+      "title": "Een vader met een probleem",
+      "text": "In 1225 regeert Johanna over Vlaanderen. Haar vader Boudewijn is verdwenen. Een man beweert dat hij Boudewijn is. Veel mensen geloven hem. Johanna niet. Ze vraagt de Franse koning om hulp.\n\nOude kronieken vertellen wat volgt. Dat zijn oude boeken over gebeurtenissen. Bij de koning krijgt de man vragen over zijn eigen leven. Waar is hij getrouwd? Hij kan geen goed antwoord geven. In de nacht vlucht hij.\n\nHij wil een land besturen. Maar zijn eigen verhaal kent hij niet!",
+      "moral": "Een nieuwe baan? Oefen eerst de vragen over jezelf!",
+      "quiz": [
+        {
+          "question": "Wie zegt de man dat hij is?",
+          "options": [
+            "Hij zegt dat hij Johanna's echtgenoot is.",
+            "Hij zegt dat hij de Franse koning is.",
+            "Hij zegt dat hij een broer van Johanna is.",
+            "Hij zegt dat hij de teruggekeerde Boudewijn is."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wie vraagt de Franse koning om hulp?",
+          "options": [
+            "Boudewijns vrouw.",
+            "Johanna.",
+            "De man die vlucht.",
+            "De ridder die vragen stelt."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarover krijgt de man volgens de kronieken vragen?",
+          "options": [
+            "Over zijn eigen leven.",
+            "Over de volgende reis van Johanna.",
+            "Over de familie van de Franse koning.",
+            "Over een nieuw kasteel."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A2": {
+      "title": "Niet geslaagd voor zijn eigen leven",
+      "text": "In 1225 verschijnt een man in Vlaanderen. Hij beweert dat hij Boudewijn is, de verdwenen vader van gravin Johanna. Veel mensen geloven hem. Sommige machtige mensen steunen hem omdat ze tegen Johanna zijn.\n\nJohanna vraagt de Franse koning om hulp. Volgens oude kronieken krijgt de man daar vragen over zijn verleden. Waar en wanneer is hij getrouwd? Wie heeft hem ridder gemaakt? Hij kan geen goed antwoord geven. In de nacht vlucht hij.\n\nHij wil een heel land besturen, maar kent zijn eigen leven niet. Een belangrijke functie lijkt hem prima. Alleen het gesprek over zijn ervaring valt tegen.",
+      "moral": "Een gesprek voor een nieuwe baan? Lees eerst je eigen cv!",
+      "quiz": [
+        {
+          "question": "Waarom steunen sommige machtige mensen de man?",
+          "options": [
+            "Ze willen dat Johanna met hem trouwt.",
+            "Ze denken dat hij koning van Frankrijk wordt.",
+            "Ze zijn tegen Johanna.",
+            "Ze willen met hem naar een ver land reizen."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Welke vraag hoort volgens de kronieken bij de controle?",
+          "options": [
+            "Waar en wanneer hij getrouwd is.",
+            "Waar Johanna haar kasteel wil bouwen.",
+            "Wanneer Lodewijk naar Vlaanderen reist.",
+            "Hoeveel kinderen de Franse koning heeft."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat gebeurt er na de vragen?",
+          "options": [
+            "Johanna erkent hem meteen als haar vader.",
+            "Hij vraagt de koning om hem ridder te maken.",
+            "Hij gaat opnieuw trouwen.",
+            "Hij vlucht in de nacht."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "De keizer zakt voor de controlevragen",
+      "text": "Gravin Johanna bestuurde Vlaanderen toen in 1225 een man beweerde haar verdwenen vader Boudewijn te zijn. De echte Boudewijn was in 1205 gevangengenomen en nooit naar huis teruggekeerd. Veel mensen geloofden de nieuwkomer. Ontevreden edelen zagen in hem een tegenstander van Johanna.\n\nJohanna vroeg de Franse koning Lodewijk VIII om hulp. Volgens de kroniekschrijvers moest de man daar vragen over zijn eigen verleden beantwoorden. Waar was hij getrouwd? Wie had hem tot ridder gemaakt? Zijn antwoorden waren onbevredigend. Nog die nacht vluchtte hij.\n\nVoor een heel graafschap had hij al aanhangers gevonden. Voor zijn eigen biografie bleek hij minder goed voorbereid. De functie van heerser had hij zichzelf alvast gegeven; het kennismakingsgesprek kwam blijkbaar pas daarna.",
+      "moral": "Bereid je voor op je sollicitatie. Lees minstens je eigen cv.",
+      "quiz": [
+        {
+          "question": "Waarom was de pretendent voor sommige edelen aantrekkelijk?",
+          "options": [
+            "Hij wilde Johanna helpen bij haar bestuur.",
+            "Hij kon een tegenstander van Johanna worden.",
+            "Hij vertegenwoordigde de Franse koning als rechter.",
+            "Hij wilde Johanna's vader gaan zoeken."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat onderzochten de vragen volgens de kroniekschrijvers?",
+          "options": [
+            "Of de man geld had om een leger te betalen.",
+            "Of hij Johanna tot opvolger wilde benoemen.",
+            "Of hij werkelijk de persoon kon zijn die hij beweerde te zijn.",
+            "Of hij met de Franse koning verwant wilde worden."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Welke gebeurtenis volgt in het verhaal op de onbevredigende antwoorden?",
+          "options": [
+            "De man trouwt opnieuw met Maria.",
+            "De koning maakt hem alsnog ridder.",
+            "Johanna draagt haar macht aan hem over.",
+            "De man vlucht nog die nacht."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een keizer met een onvolledig geheugen",
+      "text": "In 1225 kreeg gravin Johanna van Vlaanderen concurrentie van haar verdwenen vader. Althans, van iemand die beweerde die vader te zijn: Boudewijn, ooit graaf en keizer van Constantinopel. Sommigen geloofden hem; ontevreden edelen zagen vooral een bruikbare tegenstander van Johanna.\n\nDe gravin zocht steun bij koning Lodewijk VIII van Frankrijk. Volgens kroniekschrijvers moest de pretendent daar zijn identiteit staven met herinneringen uit zijn eigen leven. Waar had hij hulde gebracht aan Filips Augustus? Wie had hem tot ridder geslagen? Waar was hij met Maria van Champagne getrouwd?\n\nZijn antwoorden voldeden niet. Nog die nacht vluchtte hij. Hij had mensen overtuigd van zijn recht op een graafschap, maar kende de bijbehorende biografie onvoldoende. De kroon kon hij claimen; de kleine lettertjes van zijn eigen verleden bleken lastiger. Een indrukwekkende kandidaat, zolang niemand naar ervaring vroeg.",
+      "moral": "Wie solliciteert naar de functie van keizer, moet minstens zijn eigen cv kennen.",
+      "quiz": [
+        {
+          "question": "Welke verklaring geeft de tekst voor de steun aan de pretendent?",
+          "options": [
+            "Iedereen had hem persoonlijk als Boudewijn gekend.",
+            "De koning had zijn identiteit vooraf schriftelijk bevestigd.",
+            "Verschillende groepen steunden hem uit overtuiging of politiek belang.",
+            "Johanna had hem zelf als haar opvolger aangewezen."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarop richtten de overgeleverde controlevragen zich?",
+          "options": [
+            "Op zijn plannen voor nieuwe belastingen en oorlogen.",
+            "Op gebeurtenissen die de echte Boudewijn zelf had meegemaakt.",
+            "Op de toekomst van Johanna's huwelijk.",
+            "Op de identiteit van zijn politieke tegenstanders."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waar situeert de tekst de ironie van het voorval?",
+          "options": [
+            "In de tegenstelling tussen zijn publieke succes en zijn gebrek aan kennis van zijn eigen vermeende leven.",
+            "In de tegenstelling tussen Johanna's afkomst en haar kennis van Frankrijk.",
+            "In het feit dat de koning geen persoonlijke vragen wilde stellen.",
+            "In het feit dat niemand de pretendent wilde steunen."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+}

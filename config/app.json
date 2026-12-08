@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "app": {
+    "name": "History of the Day",
+    "defaultLocale": "en"
+  },
+  "learning": {
+    "availableLevels": [
+      "A0",
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "defaultLevel": "A1"
+  },
+  "features": {
+    "archive": true,
+    "quiz": true,
+    "pullToRefresh": true,
+    "sources": true,
+    "fontSizeControl": true
+  },
+  "appearance": {
+    "theme": "auto",
+    "defaultFontSize": "medium",
+    "fontSizes": {
+      "small": 14,
+      "medium": 16,
+      "large": 20
+    }
+  },
+  "network": {
+    "requestTimeoutMs": 10000,
+    "retryAttempts": 2
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "The application is temporarily unavailable."
+  }
+}

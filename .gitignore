@@ -1,0 +1,22 @@
+# Generated output and staging/backup directories
+/dist/
+/.dist-*/
+node_modules/
+
+# Logs and local environment (keep shareable templates)
+/logs/
+*.log
+.env
+.env.*
+!.env.example
+
+# Local editor settings
+.idea/
+.vscode/
+*.iml
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

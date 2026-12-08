@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-06",
+  "title": "Een stoel uit de hemel",
+  "description": "Louis Joseph Gay-Lussac werd geboren op 6 december 1778; zijn geboortedag verbindt deze geschiedenis met de datum van dit nummer. De ballonreis vond plaats op 16 september 1804 boven Frankrijk. De vlucht is historisch gedocumenteerd; het voorval met de stoel behandelen we als een overgeleverde anekdote, niet als onafhankelijk vastgesteld feit. We volgen François Arago, die zegt het verhaal van zijn vriend Gay-Lussac te kennen. De gravure uit 1884 toont Gay-Lussac en Biot tijdens hun eerdere gezamenlijke ballonreis van augustus 1804, niet de solovlucht of het vallen van de stoel.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "E. Deschamps, Gay-Lussac en Biot tijdens hun ballonreis van augustus 1804. Gravure in John Howard Appleton, Chemistry, 1884, figuur 12, p. 79. Courtesy of Science History Institute. Public Domain Mark 1.0. Bijgesneden en verkleind tot 757 × 1000 pixels; omgezet naar WebP.",
+    "url": "https://digital.sciencehistory.org/works/ldg0a5b"
+  },
+  "sources": [
+    {
+      "title": "Assemblée nationale, Sycomore: Louis, Joseph Gay-Lussac — geboortedatum 6 december 1778. Alleen de biografische datum gebruikt; zelfstandig geschreven verhaal.",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/16761?legislature=16"
+    },
+    {
+      "title": "François Arago, Gay-Lussac, hoofdstuk III, Œuvres complètes, deel 3, redactie Jean-Augustin Barral, Parijs: Gide et J. Baudry / T. O. Weigel, 1854, pp. 10–17, vooral 15–16 — solovlucht op 16 september 1804; anekdote over de stoel, het meisje met schapen, twijfel aan de grove afwerking en de verklaring in de kranten. Arago zegt het verhaal van zijn vriend te kennen. Oorspronkelijk negentiende-eeuws werk in het publieke domein; vrij en zelfstandig naverteld, zonder moderne toelichtingen over te nemen.",
+      "url": "https://fr.wikisource.org/wiki/Gay-Lussac_(Arago)/03"
+    },
+    {
+      "title": "François Arago, auteursgegevens en bibliografie op Wikisource — 1786–1853; biografische voordracht over Gay-Lussac in 1852, uitgave van het derde deel in 1854. De oorspronkelijke tekst is publiek domein; de website vermeldt afzonderlijk CC BY-SA voor eigen bijdragen.",
+      "url": "https://fr.wikisource.org/wiki/Auteur:Fran%C3%A7ois_Arago"
+    },
+    {
+      "title": "Afbeelding: E. Deschamps, gravure, figuur 12 in John Howard Appleton, Chemistry, Developed by Facts and Principles Drawn Chiefly from the Non-Metals (1884), p. 79. Gay-Lussac en Biot tijdens hun gezamenlijke ballonreis van augustus 1804. Courtesy of Science History Institute. Public Domain Mark 1.0. Mobiele uitsnede: uit de scan van 2880 × 3381 px het kader (375, 555)–(2060, 2780), met de volledige gravure en zonder boekmarges en ondertekst; verkleind en omgezet van JPEG naar WebP, 757 × 1000 px, 194158 bytes. Dit is geen afbeelding van het stoelincident.",
+      "url": "https://digital.sciencehistory.org/works/ldg0a5b"
+    },
+    {
+      "title": "Creative Commons, Public Domain Mark 1.0 — rechtenverklaring van Science History Institute: kopiëren, verspreiden en bewerken toegestaan, ook commercieel.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Een stoel uit de lucht",
+      "text": "In 1804 vliegt Gay-Lussac in een ballon. Een oud verhaal vertelt dit: hij wil hoger. Hij gooit een stoel weg.\n\nDe stoel valt bij een meisje. Zij ziet geen ballon. Komt die stoel uit de hemel? Maar hij is slecht gemaakt. Maken ze daar zulke stoelen?\n\nDan komt het nieuws: de stoel komt uit de ballon. Het is geen wonder. Alleen een stoel.",
+      "moral": "Bestel je een stoel? Kijk eerst wie hem bezorgt.",
+      "quiz": [
+        {
+          "question": "Waar zit Gay-Lussac?",
+          "options": [
+            "In een ballon.",
+            "In een boot.",
+            "In een koets.",
+            "Op een paard."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Waar valt de stoel?",
+          "options": [
+            "Bij een huis.",
+            "Bij een meisje.",
+            "In een rivier.",
+            "Op een weg."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waar komt de stoel echt vandaan?",
+          "options": [
+            "Uit een huis.",
+            "Uit een boom.",
+            "Uit de ballon.",
+            "Van een wagen."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "A1": {
+      "title": "De hemel heeft een stoel verloren",
+      "text": "In 1804 vliegt Gay-Lussac alleen in een ballon boven Frankrijk. Volgens een oud verhaal wil hij nog hoger. Daarom gooit hij een houten stoel weg.\n\nDe stoel valt in een struik, vlak bij een meisje met schapen. Zij kan de ballon niet zien. Komt de stoel uit de hemel? Niet iedereen gelooft dat: de stoel is erg slecht gemaakt. Kunnen ze in de hemel niet beter werken?\n\nLater vertellen de kranten over de ballonreis. Het wonder heeft gewoon vier poten.",
+      "moral": "Gratis bezorging is fijn. Maar graag via de deur, niet uit de lucht.",
+      "quiz": [
+        {
+          "question": "Waarom gooit Gay-Lussac de stoel weg?",
+          "options": [
+            "Hij wil lager vliegen.",
+            "Hij wil de schapen zien.",
+            "Hij wil landen bij het meisje.",
+            "Hij wil nog hoger vliegen."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Waarom twijfelen mensen aan een hemelse stoel?",
+          "options": [
+            "De stoel is slecht gemaakt.",
+            "De stoel heeft geen poten.",
+            "De stoel is veel te groot.",
+            "De stoel is van metaal."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Hoe komt er later uitleg over de stoel?",
+          "options": [
+            "Via een brief van het meisje.",
+            "Via berichten in de kranten.",
+            "Via de eigenaar van de schapen.",
+            "Via een bezoek van een meubelmaker."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "Een wonder met vier poten",
+      "text": "Op 16 september 1804 vliegt de Franse onderzoeker Gay-Lussac alleen in een ballon. Volgens een anekdote van François Arago gooit hij een houten stoel weg om hoger te komen.\n\nDe stoel belandt in een struik, vlak bij een meisje dat schapen bewaakt. Zij ziet de ballon niet. Daardoor lijkt de stoel uit de hemel te komen. Maar sommige mensen twijfelen: de stoel is zo slecht gemaakt! De mensen die in de hemel meubels maken, kunnen toch beter werken?\n\nKranten leggen later uit wat er tijdens de ballonreis gebeurde. De stoel komt gewoon uit een ballon. Het wonder verdwijnt; de slechte stoel blijft.",
+      "moral": "Ook bij hemelse bezorging wil je een goede stoel. Bewaar dus altijd je bon.",
+      "quiz": [
+        {
+          "question": "Hoe probeert Gay-Lussac volgens de anekdote hoger te komen?",
+          "options": [
+            "Hij neemt een grotere ballon.",
+            "Hij landt om zijn stoel achter te laten.",
+            "Hij gooit een houten stoel uit de ballon.",
+            "Hij vraagt een andere onderzoeker uit te stappen."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarom lijkt de stoel uit de hemel te komen?",
+          "options": [
+            "Het meisje herkent een religieus teken.",
+            "De stoel heeft een onbekende vorm.",
+            "Een meubelmaker zegt dat hij hem niet maakte.",
+            "Het meisje ziet de ballon niet."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat verklaart later de vreemde gebeurtenis?",
+          "options": [
+            "Kranten berichten over de ballonreis.",
+            "Het meisje vindt een naam op de stoel.",
+            "Gay-Lussac haalt de stoel zelf op.",
+            "De stoel blijkt van een dorpsbewoner te zijn."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": "Slecht werk uit het paradijs",
+      "text": "Op 16 september 1804 onderzocht Gay-Lussac de lucht boven Frankrijk vanuit een ballon. Om nog hoger te stijgen, moest hij gewicht kwijtraken. François Arago vertelt daarover een anekdote: Gay-Lussac gooide onder meer een houten stoel overboord.\n\nDie belandde in een struik naast een meisje dat schapen bewaakte. Omdat de ballon onzichtbaar bleef, leek het meubel rechtstreeks uit de hemel te komen. Toch overtuigde dat niet iedereen. De stoel was namelijk nogal grof gemaakt. Zouden de meubelmakers in het paradijs werkelijk zulk slecht werk afleveren?\n\nDe discussie eindigde pas toen de kranten over Gay-Lussacs vlucht berichtten. Een wetenschappelijke ballonreis had beneden een heel ander onderzoek veroorzaakt: kon een hemelstoel werkelijk zo slecht gemaakt zijn?",
+      "moral": "Zelfs een wonder krijgt tegenwoordig maar één ster als de stoel slecht is afgewerkt.",
+      "quiz": [
+        {
+          "question": "Waarom moest Gay-Lussac gewicht kwijtraken?",
+          "options": [
+            "Om zijn instrumenten te kunnen gebruiken.",
+            "Om nog hoger te stijgen.",
+            "Om naast het meisje te landen.",
+            "Om de ballon naar Frankrijk te sturen."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welk bezwaar hadden de sceptici tegen de hemelse herkomst?",
+          "options": [
+            "De stoel was te zwaar om te vliegen.",
+            "Het meisje had geen schapen bij zich.",
+            "Het meubel was wel erg grof gemaakt.",
+            "Er stond een adres op het meubel."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waardoor eindigde de discussie over het wonder?",
+          "options": [
+            "De stoel werd teruggebracht naar de maker.",
+            "De ballon landde naast de struik.",
+            "De stoel verdween uit het dorp.",
+            "Kranten legden Gay-Lussacs vlucht uit."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een slechte beoordeling voor de hemel",
+      "text": "Gay-Lussac wilde op 16 september 1804 vooral hoger vliegen, maar veroorzaakte volgens een anekdote van François Arago onbedoeld een discussie over de kwaliteit van hemels meubilair. Om zijn wetenschappelijke ballon lichter te maken, gooide hij overbodige spullen overboord, waaronder een eenvoudige houten stoel.\n\nHet meubel belandde in een struik, vlak bij een meisje dat schapen hoedde. De ballon kon zij niet zien. Een stoel die zomaar uit de lucht kwam vallen, leek dus een voorwerp uit het paradijs. Alleen de afwerking paste niet bij die verheven herkomst. Sceptici betwijfelden of de ambachtslieden daarboven werkelijk zo onhandig konden zijn.\n\nPas toen kranten de bijzonderheden van Gay-Lussacs reis publiceerden, kreeg de stoel zijn aardse verklaring. Het vermeende wonder verdween; over bleef een afgedankt meubel waarmee de hemel ten onrechte een slechte beoordeling had gekregen.",
+      "moral": "Een hemelse bezorging helpt weinig als de afwerking tegenvalt. Ook het paradijs ontsnapt kennelijk niet aan klantenreviews.",
+      "quiz": [
+        {
+          "question": "Welke praktische bedoeling had het weggooien van de stoel?",
+          "options": [
+            "De ballon lichter maken om hoger te vliegen.",
+            "Een landing op een zachte ondergrond voorbereiden.",
+            "De aandacht van mensen op de grond trekken.",
+            "Nagaan of houten meubels een val overleven."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Waarop baseerden sceptici hun twijfel aan de hemelse herkomst?",
+          "options": [
+            "Op de hoogte die de ballon had bereikt.",
+            "Op het onbeholpen vakmanschap van het meubel.",
+            "Op een verklaring van de onderzoeker zelf.",
+            "Op de houtsoort die alleen lokaal voorkwam."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welke rol vervulden de krantenberichten in het verhaal?",
+          "options": [
+            "Ze bewezen dat het meisje de ballon had gezien.",
+            "Ze gaven advies over de reparatie van de stoel.",
+            "Ze vervingen de bovennatuurlijke verklaring door een aardse.",
+            "Ze bevestigden dat het meubel voor de herderin bestemd was."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  }
+}

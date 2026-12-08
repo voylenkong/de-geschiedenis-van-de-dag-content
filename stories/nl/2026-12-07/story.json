@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-07",
+  "title": "De dokter die konijnengeboorten liet drukken",
+  "description": "Op 7 december 1726 bekende Mary Toft in Londen dat haar vermeende konijnengeboorten bedrog waren. Die bekentenis vormt de kalenderverbinding. De zaak begon eerder dat najaar in Godalming en Guildford, Engeland. Sommige artsen geloofden haar, andere vermoedden bedrog; de bekentenis werd onder druk verkregen. De rol van medeplichtigen en haar motieven zijn niet in alle bijzonderheden zeker. De illustratie is een uitsnede uit William Hogarths satire Cunicularii uit december 1726, geen getrouwe registratie van een onderzoek: Hogarth stelt ook sceptische bezoekers als goedgelovig voor.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "William Hogarth, Cunicularii, or the Wise Men of Godliman in Consultation, 22 december 1726. Wellcome Collection, 17342i; digitale reproductie L0015528. Publiek domein (Public Domain Mark). Uitsnede, verkleind tot 750 × 615 pixels; omgezet naar WebP.",
+    "url": "https://wellcomecollection.org/works/k3zyn6tm"
+  },
+  "sources": [
+    {
+      "title": "University of Glasgow Library, Special Collections, The Curious Case of Mary Toft (augustus 2009), met reproductie van Hunter D324: eerste bekentenis van 7 december 1726; publicatie van St Andrés boekje op 3 december, uiteenlopende reacties van artsen, het binnensmokkelen van een konijn en de bedreiging met een ingreep. Gebruikt als archiefbeschrijving voor zelfstandig geschreven feitelijk verhaal; geen moderne tekst of afbeeldingen overgenomen.",
+      "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2009.html"
+    },
+    {
+      "title": "Rhiannon Jones / Godalming Museum, Mary Tofts (1703–1763) — onafhankelijke institutionele controle van de data 3 en 7 december 1726 en de rol van de koninklijke artsen. Feiten zelfstandig naverteld; geen tekstovername.",
+      "url": "https://www.godalmingmuseum.co.uk/articles/mary-tofts"
+    },
+    {
+      "title": "Karen Harvey, What Mary Toft Felt: Women's Voices, Pain, Power and the Body, History Workshop Journal 80 (2015), pp. 33–51, DOI 10.1093/hwj/dbv029. CC BY 4.0. Historische duiding van de onder druk afgelegde bekentenissen en onzekerheid over Mary's eigen rol en motieven; feiten samengevat in eigen woorden, geen citaten overgenomen.",
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/114796567/HarveyK2015What.pdf"
+    },
+    {
+      "title": "Richard Manningham, An exact diary ... Mary Toft, the pretended rabbet-breeder (Londen, 1726), Wellcome Collection — catalogus en publiekdomeinuitgave van het contemporaine verslag met de bekentenis. De catalogus en rechtenverklaring zijn geraadpleegd; de scan is niet volledig uitgelezen.",
+      "url": "https://wellcomecollection.org/works/dvqrvszx"
+    },
+    {
+      "title": "Afbeelding: William Hogarth, Cunicularii, or the Wise Men of Godliman in Consultation, 22 december 1726, ets, staat II, Wellcome Collection 17342i. Satirische voorstelling van Mary Toft en de onderzoekers. Digitale reproductie L0015528: Public Domain Mark. Uitsnede uit 1588 × 1202 px: (275, 190)–(1300, 1030), met Mary, drie onderzoekers en de konijnen; randfiguren en ondertekst weggelaten. Omgezet van JPEG naar WebP, 750 × 615 px, 198808 bytes. Geen verplichte licentiecaption of watermerk; herkomstvermelding: William Hogarth / Wellcome Collection.",
+      "url": "https://wellcomecollection.org/works/k3zyn6tm"
+    },
+    {
+      "title": "Wellcome Collection, digitale reproductie L0015528 — het metadatarecord van 17342i markeert deze reproductie als Public Domain Mark; gebruikt als bron voor de mobiele uitsnede.",
+      "url": "https://iiif.wellcomecollection.org/image/L0015528/full/2000,/0/default.jpg"
+    },
+    {
+      "title": "Creative Commons, Public Domain Mark 1.0 — geen bekende auteursrechtelijke beperkingen; ook bewerking en commercieel hergebruik toegestaan.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Baby's met lange oren",
+      "text": "Mary Toft woont in Engeland. In 1726 zegt ze dat ze konijnen krijgt. Geen gewone baby's: konijnen! Sommige dokters geloven haar. Eén dokter schrijft er zelfs over.\n\nMaar iemand brengt stiekem een konijn naar haar kamer. Op 7 december zegt Mary dat het bedrog is. De konijnen zijn gewoon gebracht.\n\nEr zijn geen bijzondere baby's. Wel een dokter met een heel vreemd verhaal.",
+      "moral": "Ook op internet is een konijn nog geen baby.",
+      "quiz": [
+        {
+          "question": "Waar woont Mary Toft?",
+          "options": [
+            "In Engeland.",
+            "In Frankrijk.",
+            "In Spanje.",
+            "In Italië."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat zegt Mary dat ze krijgt?",
+          "options": [
+            "Katten.",
+            "Konijnen.",
+            "Honden.",
+            "Schapen."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat zegt Mary op 7 december?",
+          "options": [
+            "Dat ze naar huis gaat.",
+            "Dat ze een boek schrijft.",
+            "Dat het bedrog is.",
+            "Dat ze dokter wordt."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "A1": {
+      "title": "De dokter en de konijnen",
+      "text": "Mary Toft woont in Engeland. In 1726 heeft ze een vreemd verhaal. Volgens haar krijgt ze konijnen als baby's. Sommige dokters geloven haar. De koning stuurt mensen om dit te onderzoeken. Dokter St André schrijft zelfs een boekje over de bijzondere geboorten.\n\nIn Londen probeert iemand stiekem een konijn naar Mary's kamer te brengen. Op 7 december bekent ze onder druk dat het bedrog is. De dieren zijn van buitenaf aangevoerd.\n\nHet medische wonder verdwijnt. Helaas voor St André is zijn boekje al gedrukt.",
+      "moral": "Zet je ontdekking online? Kijk eerst waar de konijnen vandaan komen.",
+      "quiz": [
+        {
+          "question": "Wie stuurt mensen om Mary's verhaal te onderzoeken?",
+          "options": [
+            "Haar buurman.",
+            "Een schrijver.",
+            "Haar man.",
+            "De koning."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat schrijft dokter St André?",
+          "options": [
+            "Een boekje over de bijzondere geboorten.",
+            "Een brief om een konijn te bestellen.",
+            "Een boek over de koning.",
+            "Een verhaal over gewone baby's."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat is al gebeurd als Mary het bedrog bekent?",
+          "options": [
+            "De koning is bij haar op bezoek geweest.",
+            "Het boekje van St André is gedrukt.",
+            "Mary heeft een eigen boek uitgegeven.",
+            "Alle dokters zijn naar huis gegaan."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "Het wonder was al gedrukt",
+      "text": "In 1726 beweert de Engelse Mary Toft dat ze konijnen heeft gebaard. Ze krijgt bezoek van artsen die de koning stuurt. Niet iedereen gelooft haar, maar St André, een arts van de koning, wel. Hij schrijft een boekje over deze bijzondere geboorten. Het verschijnt op 3 december.\n\nMary wordt in Londen onderzocht. Daar wordt iemand betrapt die een konijn naar haar kamer probeert te smokkelen. Op 7 december geeft Mary onder druk toe dat alles bedrog is. De dieren zijn van buitenaf aangevoerd.\n\nDe arts had een medische ontdekking willen beschrijven. Vier dagen na publicatie blijkt zijn boekje vooral bewijs van zijn eigen goedgelovigheid.",
+      "moral": "Een dokter op je scherm zegt het ook? Controleer toch even of er achter de camera konijnen worden bezorgd.",
+      "quiz": [
+        {
+          "question": "Hoe reageren de artsen op Mary's verhaal?",
+          "options": [
+            "Ze geloven haar allemaal.",
+            "Ze geloven haar geen van allen.",
+            "Sommigen twijfelen, maar St André gelooft haar.",
+            "Ze weigeren haar te onderzoeken."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat gebeurt er met een konijn in Londen?",
+          "options": [
+            "Het ontsnapt uit de kamer van een arts.",
+            "Het wordt als cadeau naar de koning gestuurd.",
+            "Het wordt voor het boekje getekend.",
+            "Iemand probeert het naar Mary's kamer te smokkelen."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Hoeveel dagen na de publicatie bekent Mary het bedrog?",
+          "options": [
+            "Vier dagen.",
+            "Twee dagen.",
+            "Een week.",
+            "Een maand."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": "Een medische ontdekking met een leverancier",
+      "text": "Mary Toft uit het Engelse Godalming beweerde in 1726 dat ze konijnen baarde. De koning stuurde onderzoekers, onder wie hofchirurg Nathanael St André. Hoewel sommige artsen bedrog vermoedden, geloofde St André het verhaal. Op 3 december publiceerde hij een boekje over de bijzondere geboorten.\n\nIntussen werd Mary in Londen nauwlettend onderzocht. Daar betrapte men iemand die een konijn naar haar kamer probeerde te smokkelen. Op 7 december bekende zij, onder druk en bedreiging met een pijnlijke ingreep, dat het om bedrog ging. De dieren waren van buitenaf aangevoerd.\n\nHet wonder was daarmee verdwenen, maar het gedrukte verslag bleef bestaan. St André had geen nieuw natuurverschijnsel vastgelegd; hij had zijn eigen goedgelovigheid laten drukken.",
+      "moral": "Je rapport is pas af als de konijnenleverancier het ook heeft nagekeken.",
+      "quiz": [
+        {
+          "question": "Wat maakt St Andrés publicatie achteraf zo ongelukkig?",
+          "options": [
+            "Hij had de konijnen niet in zijn boekje genoemd.",
+            "Hij presenteerde bedrog als een bijzondere geboorte.",
+            "Hij schreef het boekje pas na Mary's bekentenis.",
+            "Hij schreef dat alle artsen de zaak afwezen."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welke druk wordt op Mary uitgeoefend?",
+          "options": [
+            "Ze wordt verplicht zelf een boekje te schrijven.",
+            "Ze moet een konijn voor de koning kopen.",
+            "Ze wordt bedreigd met een pijnlijke ingreep.",
+            "Ze moet onmiddellijk naar Godalming terugkeren."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat verklaart de aanwezigheid van de dieren?",
+          "options": [
+            "Ze zijn spontaan in de onderzoekskamer verschenen.",
+            "Ze zijn door de koning naar Londen gestuurd.",
+            "Ze zijn tijdens een echte zwangerschap ontstaan.",
+            "Ze zijn van buitenaf aangevoerd."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Goedgelovigheid, gedrukt en uitgegeven",
+      "text": "In 1726 beweerde Mary Toft uit Godalming dat zij konijnen ter wereld bracht. Koning George I liet de zaak onderzoeken; hofchirurg Nathanael St André raakte overtuigd van de echtheid. Andere artsen vermoedden juist bedrog, maar op 3 december verscheen zijn boekje over de buitengewone geboorten.\n\nTerwijl Mary in Londen onder toezicht stond, werd iemand betrapt die een konijn naar haar kamer probeerde te smokkelen. Op 7 december bekende zij onder druk, na bedreiging met een pijnlijke ingreep, dat de geboorten waren nagebootst. De dieren waren niet in haar lichaam ontstaan, maar van buitenaf aangevoerd.\n\nVoor St André kwam die verklaring vier dagen te laat: zijn verslag was al openbaar. De konijnen verdwenen uit de verloskunde, zijn naam niet uit de spotprenten. Zijn haast om een wonder te publiceren had een heel ander resultaat opgeleverd: een gedocumenteerde demonstratie van goedgelovigheid.",
+      "moral": "Een indrukwekkende titel boven je bericht is geen bronvermelding. Zeker niet als de echte bron met een konijn door de achterdeur komt.",
+      "quiz": [
+        {
+          "question": "Waarin verschilde St André van sommige andere artsen?",
+          "options": [
+            "Hij geloofde in de echtheid, terwijl zij bedrog vermoedden.",
+            "Hij weigerde de zaak te onderzoeken, terwijl zij haar onderzochten.",
+            "Hij wachtte op de bekentenis, terwijl zij al publiceerden.",
+            "Hij onderzocht alleen gewone geboorten, terwijl zij konijnen onderzochten."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Waarom kwam Mary's verklaring voor St André vier dagen te laat?",
+          "options": [
+            "Zijn onderzoek was al door de koning stopgezet.",
+            "Zijn verslag over de geboorten was al gepubliceerd.",
+            "Zijn patiënten hadden al een nieuw verslag ontvangen.",
+            "Zijn drukker had zijn manuscript al vernietigd."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welk onverwacht resultaat had zijn haast om het wonder te publiceren?",
+          "options": [
+            "De twijfel van zijn collega's verdween definitief.",
+            "De konijnen werden een erkend medisch verschijnsel.",
+            "Hij legde vooral zijn eigen goedgelovigheid vast.",
+            "Zijn verslag voorkwam dat de zaak werd bespot."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  }
+}
