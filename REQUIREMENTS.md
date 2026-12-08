@@ -108,6 +108,11 @@ native language name. Do not add country flags, sorting priorities or level list
 | levels | Object with all keys A0, A1, A2, B1 and B2 |
 
 All fields except `imageCredit` are required.
+Titles, description, text, moral, question/option strings and source titles must
+be nonempty. Source URLs and optional credit URLs must be HTTP/HTTPS without
+embedded credentials. image is a single safe local filename (no paths or URLs),
+with a webp, png, jpg, jpeg, gif, svg or avif extension. Required attribution must
+be preserved; optional imageCredit requires nonempty text when present.
 
 ```typescript
 interface StoryLevel {
@@ -215,20 +220,17 @@ The `content` group with `hideFutureStories` was removed: future hiding is
 unconditional. Configuration does not change question/option counts, scoring,
 navigation, component structure or supported contract versions.
 
-### 7.2. Loading and application
+### 7.2. Configuration meaning and responsibility
 
-Load configuration at startup and feed refresh through a shared access mechanism,
-without duplicating component values. Publication/client checks are required.
-Startup without valid configuration shows an error and Retry. Failed refresh keeps
-the previous valid dataset. Public configuration contains no secrets or credentials.
+Public configuration contains no secrets or credentials. Validate it as a whole
+before publication. Feature flags describe the separate application's available
+archive, quiz, refresh, historical-source and font-control features; they do not
+remove content fields or change this repository's validation rules. In particular,
+sources=false never permits removing required image attribution.
 
-Disabling archive hides date controls and returns the feed to today. Other flags
-hide quiz, historical sources, font controls or Pull to refresh as appropriate.
-A saved font-size choice still applies; image attribution remains visible.
-
-Maintenance displays a separate screen with plain-text message and Retry, blocking
-other screens. Apply changes at startup or successful feed refresh. Do not force
-configuration updates during reading/quizzes, so those activities are not interrupted.
+Appearance fields configure the consumer's presentation, network fields configure
+its requests, and maintenance supplies an enabled flag and a plain-text message.
+The application owns loading, applying these values and its user-facing states.
 
 ## 8. Validation and publication — Q-14
 

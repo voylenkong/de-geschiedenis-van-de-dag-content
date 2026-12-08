@@ -6,6 +6,8 @@ Completed on 8 December 2026. This is target-host evidence, not a local simulati
 - Base URL: https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/
 - [Published manifest](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/manifest.json).
 - [Published configuration](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/config/app.json).
+- [Example English story JSON](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/en/2026-12-08/story.json).
+- [Example English image](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/en/2026-12-08/image.webp).
 - Source revision for the controlled checks: `85e1539a08ee578c2bd028f22070ac5e7476597e`.
 
 The user explicitly approved making the repository public after GitHub rejected
@@ -113,3 +115,48 @@ change source editions, the Skill contract or the application contract.
 
 Content portions of T-02/T-03 and iteration 13 are complete for these recorded
 checks. Application publication belongs to iteration 14; Telegram checks remain T-04.
+
+## Read-only resource recheck — 8 December 2026, 20:44:58 UTC
+
+The live manifest reported generatedAt `2026-12-08T20:28:36.286Z`. Its language names
+and dates matched current sources. All 14 expected resources returned HTTP 200 with
+correct MIME, CORS `*` and Cache-Control `max-age=600`. Configuration, all six story
+JSON files and all six images matched the current generated source snapshot bytes.
+
+This was a source comparison, not another downloaded-artifact acceptance: the live
+manifest was used in a temporary reference directory after comparing its catalog
+with the local build. Its timestamp was not compared with a new local generatedAt.
+The earlier run/artifact records above and in PAGES_ACCEPTANCE.json remain historical
+evidence; they were not replaced by this check.
+
+The current edition links below were checked through the full resource comparison:
+
+| Language/date | Story JSON | Image |
+| --- | --- | --- |
+| en / 2026-12-08 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/en/2026-12-08/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/en/2026-12-08/image.webp) |
+| nl / 2026-12-04 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-04/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-04/image.webp) |
+| nl / 2026-12-05 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-05/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-05/image.webp) |
+| nl / 2026-12-06 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-06/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-06/image.webp) |
+| nl / 2026-12-07 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-07/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-07/image.webp) |
+| nl / 2026-12-08 | [story.json](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-08/story.json) | [image.webp](https://voylenkong.github.io/de-geschiedenis-van-de-dag-content/stories/nl/2026-12-08/image.webp) |
+
+HEAD requests confirmed 404 for README.md, stories/en/language.json,
+scripts/validate.mjs, tests/fixtures.mjs, .git/config, the temporary French story
+path, and stories/nl/2026-12-05/pages-check-image.webp. These negative checks are
+intentional; they are not broken links to add to the published catalog.
+
+The content base has no index.html. Use manifest/config/story URLs as health checks,
+not the site root. Keep the repository path in every resource URL. The current
+manifest remains the catalog authority; this table records the checked snapshot.
+
+The review also corrected local CRLF/LF differences in story JSON and added
+`*.json text eol=lf` to .gitattributes. Story values and committed story blobs did
+not change. This prevents Windows checkout conversion from producing spurious
+byte mismatches against Linux-built Pages artifacts. For older checkouts, normalize
+JSON line endings before comparing local source bytes; use the exact downloaded
+artifact for deployment acceptance.
+
+Local validation, all 36 tests and build passed. Workflow references were pinned to
+verified official SHAs, upload-pages-artifact was updated to v4, and weekly Actions
+updates were configured in Dependabot. These local workflow edits have not been
+executed on GitHub in this review. No controlled catalog deployment was repeated.
