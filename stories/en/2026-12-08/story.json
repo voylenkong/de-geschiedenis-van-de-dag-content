@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-08",
+  "title": "A Christmas Prince with a Real Budget",
+  "description": "This edition, dated 8 December 2026, concerns the Christmas Prince festivities at St John's College, Oxford, in 1607–1608. The calendar connection is the documented festive cycle recorded in MS 52, which the college library dates from 31 October 1607 to 13 February 1608. It includes 8 December; this is not a claim that Tucker's election or the tax act occurred on that day. The act discussed in scholarship is dated 7 November 1607. The mock government organized college entertainment; its taxes and subsidies were contributions to that programme, not sovereign state taxation. The illustration is an undated wood engraving of the college from its garden, not a depiction of Tucker or the 1607 festivities. Its artist and production date are not identified in the Wellcome catalogue. The upper view has been cropped from a sheet containing two views and resized for mobile display.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Unknown artist, St. John's College, Oxford: from the garden. Undated wood engraving. Wellcome Collection, 20824i; digital image V0014172. Public Domain Mark. Upper view cropped and resized; delivered as a 721 × 680 pixel WebP.",
+    "url": "https://wellcomecollection.org/works/npg4t87z"
+  },
+  "sources": [
+    {
+      "title": "St John's College Library, Oxford — Language and Literature, MS 52: the seventeenth-century manuscript records the Christmas Prince celebrations from 31 October 1607 to 13 February 1608. Used for the festive-period connection; no individual event is assigned to 8 December.",
+      "url": "https://stjohnscollegelibraryoxford.org/digital-library/western-post-1500-manuscripts/language-and-literature/"
+    },
+    {
+      "title": "Oxford University Press — Oxford Drama in the Late Tudor and Early Stuart Periods, section Drama at St. John's College: The Christmas Prince Cycle: quarrels during planning, election of Thomas Tucker, duties and mock officers including a treasurer and chamberlain. Facts independently retold; no quotations or adaptation of the article's prose.",
+      "url": "https://academic.oup.com/edited-volume/43514/chapter/364253789"
+    },
+    {
+      "title": "University of Washington, doctoral thesis by Rygh (2014), printed p. 186: Tucker's council, funding levy and the document dated 7 November 1607 that claims to renew an earlier act for taxes and subsidies. The relevant passage was available through indexed text; no protected wording is reproduced.",
+      "url": "https://digital.lib.washington.edu/researchworks/bitstreams/dd8c40bd-c092-4b5f-b443-053f60bf18dd/download#page=197"
+    },
+    {
+      "title": "William Sandys — Christmastide: Its History, Festivities, and Carols, pp. 108–109: Tucker's Christmas Prince festivities at St John's in 1607, appointment of a court and festive entertainments. Historical book consulted through Project Gutenberg; facts independently retold, no quotations or editorial material reused.",
+      "url": "https://www.gutenberg.org/files/47956/47956-h/47956-h.htm"
+    },
+    {
+      "title": "E.K. Chambers — The Elizabethan Stage, volume IV, The Christmas Prince, 1607–8: bibliographic account of the surviving narrative and college entertainments. Historical reference consulted through Project Gutenberg; no text reproduced.",
+      "url": "https://www.gutenberg.org/cache/epub/69371/pg69371-images.html"
+    },
+    {
+      "title": "Illustration: unknown artist, St. John's College, Oxford: from the garden, undated wood engraving. Wellcome Collection, 20824i, image V0014172. Catalogue record identifies the work; the digital image location is marked Public Domain Mark. Artist and production date are not supplied.",
+      "url": "https://wellcomecollection.org/works/npg4t87z"
+    },
+    {
+      "title": "Wellcome Collection catalogue API, work npg4t87z: verified digital reproduction, identifiers 20824i and V0014172, credit Wellcome Collection and Public Domain Mark rights statement. No separate on-image credit was required by the retrieved record.",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works/npg4t87z?include=items"
+    },
+    {
+      "title": "Digital reproduction V0014172: upper view cropped from the 2106 × 3924 pixel sheet at x=85, y=70, width=1875, height=1770; requested at width 720 through IIIF and converted to WebP using wsrv.nl. The delivered WebP measures 721 × 680 pixels. Original picture caption retained; no scene content added or retouched.",
+      "url": "https://iiif.wellcomecollection.org/image/V0014172/85,70,1875,1770/720,/0/default.jpg"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0, the rights designation attached by Wellcome Collection to this digital image.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "A prince for the party",
+      "text": "It is 1607. Students in Oxford want Christmas parties. They choose Thomas Tucker as their Christmas Prince. He has a court. One helper looks after the money.\n\nThe students need money for their fun. Their prince calls the payments taxes. This is a game, but the money is real.\n\nA party needs music and food. This one needs a government too!",
+      "moral": "For my birthday, I want a cake. Please do not bring a new boss.",
+      "quiz": [
+        {
+          "question": "Where are the students?",
+          "options": [
+            "In London.",
+            "In Oxford.",
+            "In York.",
+            "In Bristol."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Who becomes Christmas Prince?",
+          "options": [
+            "A teacher.",
+            "The money helper.",
+            "Thomas Tucker.",
+            "A visitor."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What is real in their game?",
+          "options": [
+            "The money.",
+            "A new country.",
+            "A royal family.",
+            "A new king of England."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "The party needs a treasurer",
+      "text": "In 1607, students at St John's College in Oxford want to celebrate Christmas. They choose Thomas Tucker as their Christmas Prince. He gets a court and helpers. One helper is a treasurer: he looks after the money.\n\nThe prince needs money for plays and parties. The group calls the payments taxes. They even use an old tax rule as their example.\n\nThe prince is only a holiday ruler. His kingdom is a game. His party bill, however, needs real money.",
+      "moral": "Our office party has a budget too. The manager is still waiting for his crown.",
+      "quiz": [
+        {
+          "question": "Why do the students need money?",
+          "options": [
+            "For plays and parties.",
+            "For a new college.",
+            "For a trip to London.",
+            "For a new library."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What does the treasurer do?",
+          "options": [
+            "He teaches the prince.",
+            "He writes all the plays.",
+            "He chooses the prince.",
+            "He looks after the money."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "What do they use as an example?",
+          "options": [
+            "A rule about lessons.",
+            "An old tax rule.",
+            "A rule about travel.",
+            "An old building plan."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "A party with its own government",
+      "text": "In 1607, students at St John's College in Oxford argue about their Christmas entertainment. They choose Thomas Tucker as Christmas Prince to organize it. Now a student has a court, a treasurer and other officers.\n\nThe celebrations need money. Tucker's group presents the payments as taxes and subsidies. They use an earlier tax act as their model. A college party now has its own government paperwork.\n\nThis is festive play, not a new independent country. The contributions pay for the celebrations. The royal titles are make-believe, but the money is real. To arrange some fun, the students have built a little monarchy.",
+      "moral": "Before booking a room for your party, check the guest list. A government needs more chairs than a DJ.",
+      "quiz": [
+        {
+          "question": "Why do the students choose Tucker as Christmas Prince?",
+          "options": [
+            "To build a new college.",
+            "To teach their classes.",
+            "To organize their Christmas entertainment.",
+            "To visit the king for them."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What do the contributions pay for?",
+          "options": [
+            "A new independent country.",
+            "The celebrations.",
+            "A permanent royal palace.",
+            "A journey for the officers."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which statement matches the story?",
+          "options": [
+            "The royal titles give Tucker a new country.",
+            "The festivities require no money.",
+            "The tax act comes from the king of England.",
+            "The titles are make-believe, but the money is real."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "The monarchy in the common room",
+      "text": "The students of St John's College, Oxford, needed Christmas entertainment in 1607. Their planning became quarrelsome, so they elected Thomas Tucker as their Christmas Prince. A student now had a court, with officers including a treasurer and a chamberlain.\n\nHis duty was to provide plays and other celebrations. His group also arranged their funding. Contributions appeared in the grand language of taxes and subsidies, through an act claiming to renew an earlier measure.\n\nThis was a holiday government, not an independent state. Yet the festivities needed actual money. The students had solved the problem of organizing a party by creating a monarchy. The prince's crown was a role; his budget was rather less imaginary.",
+      "moral": "The next time a team says it needs leadership for a party, hide the printer before someone drafts a tax code.",
+      "quiz": [
+        {
+          "question": "What problem leads the students to elect Tucker?",
+          "options": [
+            "They cannot agree where to build a palace.",
+            "Their plans for entertainment have become quarrelsome.",
+            "They need a permanent head for the university.",
+            "Their treasurer has left the college."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "How does the act present the funding arrangement?",
+          "options": [
+            "As a new national law from the king.",
+            "As payment for ordinary teaching.",
+            "As a renewal of an earlier measure.",
+            "As a loan to another college."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What is the contrast behind the story's final observation?",
+          "options": [
+            "The monarchy is festive play, but its budget requires real money.",
+            "The prince refuses money, but the students insist on paying.",
+            "The college is a country, but its taxes are imaginary.",
+            "The officers are real royal servants, but the plays never happen."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": "A constitutional approach to party planning",
+      "text": "In 1607, preparations for Christmas entertainment at St John's College, Oxford, descended into arguments. The students elected Thomas Tucker as Christmas Prince to organize the revels. His festive authority came with a mock government, including a treasurer and a chamberlain. Apparently, arranging a programme of entertainment required the machinery of a small state.\n\nThe administration also attended to revenue. Contributions towards the celebrations were presented as taxes and subsidies, in an act claiming to revive an earlier measure. The grand language made fundraising resemble an exercise of royal authority.\n\nTucker's reign belonged to a documented festive tradition, not a declaration of national independence. Nevertheless, the money required for the entertainments was real. The students could invent titles and imitate government, but somebody still had to fund the programme. Their monarchy was temporary; the need for a budget was entirely genuine.",
+      "moral": "Modern event planners have streamlined the process: the ceremonial titles are optional, but the invoice remains constitutionally inevitable.",
+      "quiz": [
+        {
+          "question": "What was Tucker's principal responsibility as Christmas Prince?",
+          "options": [
+            "To establish an independent state.",
+            "To replace the university's permanent government.",
+            "To write every performance himself.",
+            "To organize the college's festive entertainments."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "What effect did the language of taxes and subsidies create?",
+          "options": [
+            "It made fundraising resemble an exercise of royal authority.",
+            "It exempted the college from all future taxes.",
+            "It proved that the king had issued the document.",
+            "It converted voluntary roles into permanent government jobs."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Which distinction does the story explicitly preserve?",
+          "options": [
+            "Tucker's officers governed the whole of Oxford.",
+            "His festive authority was make-believe, while the funding needs were real.",
+            "The treasury funded ordinary teaching rather than entertainment.",
+            "The programme was imaginary, while the monarchy was sovereign."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    }
+  }
+}
