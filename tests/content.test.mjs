@@ -90,6 +90,10 @@ test('missing image, wrong path, invalid JSON/config/language and disabled corru
     async r => rename(join(r, 'stories/en/2026-12-04'), join(r, 'stories/en/2026-12-03')),
     async r => writeFile(join(r, 'stories/en/2026-12-04/story.json'), '{'),
     async r => edit(r, 'config/app.json', c => { c.network.requestTimeoutMs = 0; }),
+    async r => rm(join(r, 'config/telegram.json')),
+    async r => writeFile(join(r, 'config/telegram.json'), '{'),
+    async r => edit(r, 'config/telegram.json', c => { c.messageTemplate = '{unknown}'; }),
+    async r => edit(r, 'config/telegram.json', c => { c.buttonLabel = ''; }),
     async r => edit(r, 'stories/en/language.json', l => { l.code = 'nl'; }),
     async r => { await edit(r, 'stories/en/language.json', l => { l.enabled = false; }); await edit(r, 'stories/en/2026-12-04/story.json', s => { s.levels.A0.quiz = []; }); }
   ];

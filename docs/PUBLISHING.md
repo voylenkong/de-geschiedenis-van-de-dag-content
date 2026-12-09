@@ -24,10 +24,12 @@ the github.io domain root.
 
 1. Update stories/images, language.json or config/app.json. Follow REQUIREMENTS.md
    and preserve source attribution. Published image replacements need a new filename.
+   Telegram post wording and the button label are edited in config/telegram.json;
+   see [message configuration](TELEGRAM_ANNOUNCEMENTS.md#edit-the-post-text-and-button).
 2. Run npm run validate, npm test and npm run build with compatible Node.js.
 3. Review the diff. Before committing, apply the secret-check Skill and run
    bash scripts/check-staged-secrets.sh against staged files. Preserve existing hooks.
-4. Open a PR to main or push authorized changes to main. Check the build/deploy run
+4. Open a PR to protected main. Check the build/deploy run after merging
    and its github-pages deployment URL. PRs run checks without publication.
 5. Verify the published snapshot against that run's artifact as described below.
 
@@ -39,12 +41,16 @@ responses before deciding on recovery. There is no automatic HTTP rollback.
 
 Only manifest.json, config/app.json, active-language story JSON and referenced
 images are included. Scripts, tests, docs, language.json and repository internals
-are excluded. No backend, npm dependencies or frontend rebuild is involved.
+are excluded, as is publishing-only config/telegram.json. Invalid Telegram message
+configuration blocks validation/build even if announcements are disabled. No backend,
+npm dependencies or frontend rebuild is involved.
 
 ## Workflow maintenance
 
 The workflow uses read-only repository access during build, disables persisted
-checkout credentials, and grants pages:write/id-token:write only to deploy. PRs
+checkout credentials, and grants pages:write/id-token:write only to deploy. The
+optional post-deploy announce job alone receives contents:write for durable
+announcement marker tags; it receives no Pages write permission. PRs
 cannot deploy. The github-pages environment and needs:build dependency remain in
 place. Concurrency serializes runs for a ref without cancelling active publication.
 GitHub may replace a pending run with a newer pending run; this is not a queue of
@@ -89,6 +95,11 @@ they do not test what the application normally loads. Durations are observations
 at an edge, not guarantees of global propagation or atomic multi-file reads.
 
 ## Controlled acceptance and recovery
+
+All manual workflow_dispatch runs, including normal restoration, skip Telegram
+announcements. Normal push deployments can announce when explicitly enabled;
+see [Telegram setup and recovery](TELEGRAM_ANNOUNCEMENTS.md). Notification failure
+leaves the successful Pages publication intact and reports a separate failed job.
 
 workflow_dispatch accepts three modes. Push/PR builds always use normal.
 
