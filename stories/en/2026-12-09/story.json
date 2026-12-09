@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-09",
+  "title": "The Costumes That Could Never Wear Out",
+  "description": "This edition for 9 December 2026 connects with Seville’s Immaculate Conception octave, 8–15 December. Gonzalo Núñez de Sepúlveda endowed dances for this octave in 1655. The calendar anchor is the historical ritual, not a ruling supposedly issued on 9 December. The permission tied to the costumes’ survival and the replacement of individual sections belong to a legend recorded in the Spanish museum catalogue. Charles Davillier recorded a related tradition linking clothing and permission in 1867. No surviving papal decree is being cited. The cathedral instead records an actual 1657 provision for renewing costumes every eight years. The illustration is a historical engraving after Gustave Doré from L’Espagne (1874), showing the seises dancing in the cathedral. It depicts the ritual, not the legendary repairs. The downloaded digital reproduction, 692 × 1024 pixels, was resized without cropping to 550 × 814 pixels and converted to WebP; the caption and visible collection mark have been retained.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Gustave Doré, Seises de la Cathédrale de Séville dansant devant le Saint-Sacrement, from L’Espagne (1874). Digital reproduction: Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Resized to 550 × 814 pixels and converted to WebP; not cropped.",
+    "url": "https://commons.wikimedia.org/wiki/File:%22Seises_de_la_Cath%C3%A9drale_de_S%C3%A9ville_dansant_devant_le_Saint-Sacrement%22_(19929550522).jpg"
+  },
+  "sources": [
+    {
+      "title": "Museo de Artes y Costumbres Populares de Sevilla, CER.es, E04059/a — catalogue of a seises hat: legend about permission, the costumes’ lifespan and repairs to individual sections. Independently retold; no source wording reproduced.",
+      "url": "https://ceres.mcu.es/pages/Main?idt=129972&inventary=E04059%2Fa&museum=MACSE&table=FMUS"
+    },
+    {
+      "title": "Cabildo Catedral de Sevilla — Celebración de la Palabra y Adoración Eucarística con Baile de Seises (2023), historical account pp. 47–49: December octave endowed in 1655 and actual costume-renewal provision of 1657. Historical facts only.",
+      "url": "https://www.catedraldesevilla.es/wp-content/uploads/2023/02/SEISES.pdf"
+    },
+    {
+      "title": "Catedral de Sevilla — La danza de los seises: un tesoro vivo en la catedral de Sevilla (6 December 2025): octave calendar, 8–15 December. Calendar and ritual facts only.",
+      "url": "https://www.catedraldesevilla.es/la-danza-de-los-seises-un-tesoro-vivo-en-la-catedral-de-sevilla/"
+    },
+    {
+      "title": "Charles Davillier and Gustave Doré — Voyage en Espagne, Le Tour du monde 16 (1867), pp. 322–336: nineteenth-century description of the dance and a related costume-permission legend. Original public-domain text; no passages reproduced verbatim.",
+      "url": "https://fr.wikisource.org/wiki/Voyage_en_Espagne_(Dor%C3%A9_et_Davillier)/23"
+    },
+    {
+      "title": "Image: Gustave Doré — Seises de la Cathédrale de Séville dansant devant le Saint-Sacrement, L’Espagne, Hachette, Paris, 1874. Historical engraving in the public domain; digital reproduction by Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata, CC BY 2.0, via Wikimedia Commons. Downloaded reproduction 692 × 1024 pixels, resized without cropping to 550 × 814 and converted to WebP; no substantive retouching.",
+      "url": "https://commons.wikimedia.org/wiki/File:%22Seises_de_la_Cath%C3%A9drale_de_S%C3%A9ville_dansant_devant_le_Saint-Sacrement%22_(19929550522).jpg"
+    },
+    {
+      "title": "Source of the digital reproduction used — Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata, Flickr photo 19929550522; CC BY 2.0 as verified on the Commons file page.",
+      "url": "https://www.flickr.com/photos/fdctsevilla/19929550522/"
+    },
+    {
+      "title": "Creative Commons — Attribution 2.0 Generic: sharing and adaptation permitted with attribution and licence reference. Changes: resizing and WebP conversion. Credit is supplied through imageCredit and these sources; an on-image notice is not required.",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Old Clothes, More Dancing",
+      "text": "Boys dance in a church. They live in Seville, Spain. They wear hats and special clothes.\n\nHere is a legend. The boys can dance. But their clothes must last. No new clothes!\n\nThe clothes get old. People fix one part. Then they fix another part. The boys dance again. The old clothes stay! Each new part saves another dance.",
+      "moral": "Your old phone needs help. Change every part. Look: still no new phone!",
+      "quiz": [
+        {
+          "question": "Where do the boys dance?",
+          "options": [
+            "In a school",
+            "In a church",
+            "In a palace",
+            "In a garden"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What is not allowed in the legend?",
+          "options": [
+            "New hats only",
+            "New songs",
+            "New clothes",
+            "New boys"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What do people do with old clothes?",
+          "options": [
+            "They fix parts.",
+            "They sell them.",
+            "They hide them.",
+            "They throw them away."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "Clothes That Keep Going",
+      "text": "In Seville, Spain, boys dance in the cathedral, a big church. They wear special clothes and hats.\n\nThere is a legend about their clothes. Church leaders let the boys dance while their clothes last. They cannot have new clothes. When the old clothes are finished, the dancing must stop.\n\nBut people find an answer. They replace one old part, then another. They never replace everything together. The clothes stay old, and the boys keep dancing. A new sleeve, another dance!",
+      "moral": "You want to keep an old bike? Change everything, one part at a time. Tell your family it is the same bike.",
+      "quiz": [
+        {
+          "question": "What must stop when the clothes wear out in the legend?",
+          "options": [
+            "The singing",
+            "The lessons",
+            "The church service",
+            "The dancing"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "How do people keep the clothes?",
+          "options": [
+            "They replace worn parts.",
+            "They wear them less.",
+            "They buy complete new costumes.",
+            "They keep them in a box."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What kind of story explains this rule?",
+          "options": [
+            "A school report",
+            "A legend",
+            "A letter from a boy",
+            "A shop advertisement"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "Permission Sewn into a Sleeve",
+      "text": "In Seville Cathedral, boys called seises perform religious dances. They wear special costumes and hats and play castanets, small instruments held in their hands.\n\nA legend explains how their dancing survived. Church authorities allowed it only while the existing costumes lasted. The boys could not receive completely new ones. Once the clothes wore out, the dancing would end.\n\nPeople therefore repaired the costumes piece by piece. They replaced a worn sleeve, then another damaged part, keeping each costume rather than replacing it completely. The boys could continue dancing. The permission lasted as long as someone could keep sewing.",
+      "moral": "Your computer is too old for an update? Replace its parts separately. Call it maintenance, and hope the software agrees.",
+      "quiz": [
+        {
+          "question": "What are castanets in the text?",
+          "options": [
+            "Pieces of clothing",
+            "Special church hats",
+            "Small musical instruments",
+            "Parts of the altar"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "According to the legend, how long could the boys dance?",
+          "options": [
+            "Until their costumes wore out",
+            "Until the cathedral closed",
+            "Until a new song was written",
+            "Until they learned another dance"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Why were damaged parts replaced separately?",
+          "options": [
+            "To change the costume colours",
+            "To avoid replacing a whole costume",
+            "To make the boys dance faster",
+            "To give each boy different clothes"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": "A Tradition Held Together by Thread",
+      "text": "The seises of Seville Cathedral are boys who perform religious dances wearing elaborate costumes and hats. Their clothes became the subject of a useful legend.\n\nAccording to that story, church authorities allowed the dances to continue only while the existing costumes remained in use. Completely new outfits were forbidden: once the old ones wore out, the tradition would end.\n\nThe response was to repair the clothes in sections. A damaged sleeve could be replaced without discarding the whole costume; other worn sections received the same treatment. The boys kept dancing in outfits that were continually repaired but never entirely replaced. The authorities had apparently left the future of religious dancing in the hands of whoever held the needle.",
+      "moral": "A company bans new equipment but approves repairs. Congratulations: the purchasing department has just become a repair shop with unlimited potential.",
+      "quiz": [
+        {
+          "question": "What condition is central to the legend?",
+          "options": [
+            "The dances must use new music.",
+            "The boys must stop wearing hats.",
+            "The existing costumes must survive.",
+            "The cathedral must employ more singers."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "How did the repairs address that condition?",
+          "options": [
+            "They replaced sections without discarding whole costumes.",
+            "They turned old costumes into everyday clothes.",
+            "They made all the costumes the same size.",
+            "They replaced every outfit on the same day."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What does the final sentence connect with the future of dancing?",
+          "options": [
+            "The length of the music",
+            "The number of spectators",
+            "The age of the cathedral",
+            "The work of repairing clothes"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "The Wardrobe That Outlived Its Deadline",
+      "text": "In Seville Cathedral, the seises perform solemn religious dances in ornate costumes and hats. A local legend makes the survival of this ceremony depend on an unexpectedly practical matter: how long its wardrobe could remain in service.\n\nAccording to the legend, ecclesiastical authorities permitted the dancing only for the lifetime of the existing costumes. Entirely new outfits were prohibited, so the disappearance of the old clothes would also end the performances.\n\nThe solution was continuous repair. Worn sections were replaced individually, preserving each costume instead of replacing it wholesale. A sleeve might be new, and another section newer still, yet the complete outfit remained, in principle, the old one. The boys continued dancing.\n\nWhat sounded like a deadline for the ceremony became a programme of textile maintenance. The tradition could survive on the distinction between buying a costume and repeatedly rebuilding one.",
+      "moral": "When the budget forbids replacement, request maintenance. With enough approved repairs, even the oldest office chair can enjoy a completely new identity.",
+      "quiz": [
+        {
+          "question": "What would end the dancing under the legendary condition?",
+          "options": [
+            "A change in the boys singing",
+            "The arrival of another church leader",
+            "The loss of the existing costumes through wear",
+            "The introduction of a new instrument"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Which distinction sustained the solution?",
+          "options": [
+            "Singing versus dancing",
+            "Repairing sections versus replacing whole outfits",
+            "Wearing hats versus carrying them",
+            "Old music versus modern music"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "How should the wardrobe condition be understood in this account?",
+          "options": [
+            "As an established modern law",
+            "As a surviving quotation from a papal decree",
+            "As a statement made by a named witness",
+            "As part of a local legend"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    }
+  }
+}
