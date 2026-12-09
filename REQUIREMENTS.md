@@ -1,14 +1,15 @@
 # History of the Day — Content Repository requirements
 
-Last updated: 8 December 2026.
+Last updated: 9 December 2026.
 
 ## 1. Scope
 
 This repository owns static stories, images, language metadata, administrative
 configuration, structural validation, manifest generation and content publication.
 The frontend and authoring Skill are maintained separately. Frontend screens,
-navigation, preferences, storage, visual design and Telegram integration are outside
-this repository's requirements. Consumer details below explain public data fields
+navigation, preferences, storage, visual design and Telegram Mini App integration
+are outside this repository's requirements. Post-deployment channel announcements
+are part of content publication tooling. Consumer details below explain public data fields
 and compatibility obligations only.
 
 This scope follows the request to keep this project relevant to content. It does
@@ -325,4 +326,48 @@ their recorded snapshots and do not establish correctness of later revisions.
   See docs/PAGES_ACCEPTANCE.md for run links and propagation limits.
 
 T-04 concerns the separate application's physical Telegram integration and is not
-a Content Repository acceptance check. No Telegram implementation is required here.
+a Content Repository acceptance check. Mini App implementation is not required here.
+
+## 14. Telegram publication announcements — approved 9 December 2026
+
+- The optional announcement job runs only after a successful normal main push
+  deployment. PRs, failed/skipped deployments and all manual acceptance/restoration
+  deployments must not announce. Enablement is explicit repository configuration.
+- First activation records the currently deployed active-language archive as its
+  baseline, without backfilling posts. This baseline includes editions first
+  deployed in that activation run. Later content-changing deployments announce
+  eligible editions outside that baseline that have no persistent claim.
+- An edition's identity is language/date. Corrections, image replacements, removals,
+  reintroductions of claimed editions and workflow reruns do not create new identities.
+  Documentation/configuration-only pushes must not post, including delayed backlog.
+- Only active-language editions no later than today in the configured publication
+  time zone are eligible. There is no scheduler; future/unannounced eligible editions
+  may be announced on a subsequent content-changing normal deployment.
+- Verify the exact deployed manifest generation/catalog and candidate story/image
+  bytes over ordinary Pages URLs before claiming or posting. Bounded read-only
+  retries permit CDN propagation; verification failure sends nothing.
+- Publish one plain-text channel post per edition using config/telegram.json
+  (independent schemaVersion 1, required nonempty messageTemplate and buttonLabel).
+  The template supports only {languageName}, {date} and {title}, substituted once
+  as data. The default retains language/date/title and the Read stories button.
+  Unknown or malformed placeholders fail validation. The template and rendered
+  message must not exceed 4096 characters; render every candidate before reserving
+  any send claim. The label is literal text and the button URL remains the configured
+  HTTPS application URL. No executable expressions or markup modes are added.
+- Validate this publishing-only configuration in validate/build and before sending,
+  including when notifications are disabled. Exclude it from public Pages output.
+  Editing only its text/label changes future messages without triggering or
+  duplicating a post. Public story/app/manifest contracts remain unchanged.
+- Persist claims outside public assets using atomic repository Git references,
+  scoped to channel and edition. Reserve before Telegram dispatch, with no automatic
+  Telegram retry. This is at-most-once dispatch, not exactly-once delivery: interruption
+  after reservation or an uncertain response can leave a missing message, requiring
+  manual reconciliation. Never automatically delete a claim to retry a send.
+- Secrets stay in GitHub Actions secrets; only the announcement job gets repository
+  write permission for its markers. Build/deploy permissions and main protection
+  remain intact. Notification failure does not roll back a successful publication.
+
+Setup and recovery are documented in [TELEGRAM_ANNOUNCEMENTS.md](docs/TELEGRAM_ANNOUNCEMENTS.md).
+Local tests use synthetic histories and mocked GitHub/Pages/Telegram responses.
+Live channel delivery and marker permissions must be checked after configuration;
+existing Pages acceptance does not establish Telegram acceptance.

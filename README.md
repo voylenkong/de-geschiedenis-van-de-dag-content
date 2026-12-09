@@ -19,7 +19,7 @@ Keep the repository path when constructing resource URLs.
 This is a data host. The base URL has no index.html and may return 404; use the
 resource URLs above to check publication. Documentation is read on GitHub, not Pages.
 
-The current corpus has six editions: nl on 4–8 December 2026 and en on 8 December.
+The corpus as of 9 December 2026 has eight editions: nl on 4–9 December and en on 8–9 December.
 Use the manifest for the current catalog rather than maintaining a manual date list.
 Each edition includes all five levels A0–B2, three questions per level, four options
 per question, sources and a separate image. Dates do not advance automatically.
@@ -92,10 +92,29 @@ consumer origin. For local checks, use the local base URL, matching origin and d
 The verifier checks every expected file's HTTP status, MIME, CORS and exact bytes;
 it records observed headers and durations. It does not deploy or configure headers.
 
+## Optional Telegram announcements
+
+After successful normal main push deployments, the optional announcement job can
+post newly published stories to a channel. It verifies Pages content, skips docs-only
+changes and manual acceptance/restoration runs, and prevents duplicate sends using
+durable channel/edition markers. First activation baselines the existing archive
+without sending old stories. No secrets or announcement state are published on Pages.
+
+Configure the bot/channel secrets and app URL/time zone, then enable the repository
+variable as described in [Telegram setup and recovery](docs/TELEGRAM_ANNOUNCEMENTS.md).
+Edit [config/telegram.json](config/telegram.json) to change the post's messageTemplate
+and buttonLabel. Available placeholders are {languageName}, {date} and {title}; use
+JSON \n escapes for newlines. This publishing-only file is validated but excluded
+from Pages output. Template-only changes apply to future posts without sending one.
+An uncertain send is not retried automatically: preserving its marker prevents
+duplicates but may require checking the channel for a missing post. Local tests
+do not establish live Telegram delivery. The feature is disabled by default.
+
 ## Documentation and evidence
 
 - [Requirements](REQUIREMENTS.md): content contracts and acceptance criteria.
 - [Publishing guide](docs/PUBLISHING.md): setup, routine publication, verification and recovery.
+- [Telegram announcements](docs/TELEGRAM_ANNOUNCEMENTS.md): configuration, baseline, duplicate prevention and recovery.
 - [Pages acceptance](docs/PAGES_ACCEPTANCE.md): dated run evidence, live links and CDN limits.
 - [Content compatibility](docs/CONTENT_COMPATIBILITY.md): corpus audit and remaining Skill differences.
 - [Agent instructions](AGENTS.md): repository workflow and checks.

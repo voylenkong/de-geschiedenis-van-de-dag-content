@@ -1,0 +1,337 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtemp, rm, readFile, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, relative, resolve } from 'node:path';
+import { seed, addStory, writeJson, telegramMessage } from './fixtures.mjs';
+import { build, jsonFile } from '../scripts/generate-manifest.mjs';
+import { announceStories, localDate, renderTelegramMessage } from '../scripts/telegram-announcements.mjs';
+import { validateTelegramMessage } from '../scripts/validate.mjs';
+
+const config = { repository: 'example/content', githubToken: 'example-github-token',
+  botToken: '123:example_bot_token', chatId: '@example_channel',
+  appUrl: 'https://t.me/example_bot/app', timeZone: 'Europe/Amsterdam' };
+const generatedAt = '2026-12-09T12:00:00.000Z';
+const runGit = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'utf8',
+  stdio: ['ignore', 'pipe', 'pipe'],
+  env: { ...process.env, GIT_AUTHOR_NAME: 'Fixture', GIT_AUTHOR_EMAIL: 'fixture@example.com',
+    GIT_COMMITTER_NAME: 'Fixture', GIT_COMMITTER_EMAIL: 'fixture@example.com' } }).trim();
+// Isolated synthetic Git history; no project branch, hooks, remote or credentials are used.
+function commit(root, parent) {
+  runGit(root, ['add', '--', 'config', 'stories']);
+  const tree = runGit(root, ['write-tree']);
+  const revision = runGit(root, ['commit-tree', tree, ...(parent ? ['-p', parent] : []), '-m', 'Synthetic fixture']);
+  runGit(root, ['update-ref', 'HEAD', revision]);
+  return revision;
+}
+const json = (value, status = 200) => new Response(JSON.stringify(value), {
+  status, headers: { 'Content-Type': 'application/json' },
+});
+
+async function setup(t) {
+  const root = await mkdtemp(join(tmpdir(), 'history-telegram-test-'));
+  const child = relative(resolve(tmpdir()), resolve(root));
+  assert.ok(child.startsWith('history-telegram-test-') && !/[\\/]/.test(child));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  await seed(root);
+  runGit(root, ['init', '-q']);
+  const baseline = commit(root);
+  const state = { refs: new Map(), messages: [], calls: [], claimFailure: false,
+    telegramFailure: false, telegramReject: false, recordFailure: false, stale: false, race: false };
+  const context = { eventName: 'push', ref: 'refs/heads/main', mode: 'normal', deployResult: 'success',
+    revision: baseline, before: baseline, pageUrl: 'https://example.github.io/content/', generatedAt };
+  const fetcher = async (input, options = {}) => {
+    const url = new URL(input);
+    state.calls.push({ host: url.host, path: url.pathname, method: options.method || 'GET' });
+    if (url.host === 'api.github.com') {
+      assert.equal(options.headers.Authorization, 'Bearer ' + config.githubToken);
+      if (url.pathname.includes('/git/ref/')) {
+        const key = 'refs/' + url.pathname.split('/git/ref/')[1];
+        const revision = state.refs.get(key);
+        return revision ? json({ ref: key, object: { type: 'commit', sha: revision } }) : json({}, 404);
+      }
+      assert.equal(url.pathname, '/repos/example/content/git/refs');
+      const { ref, sha } = JSON.parse(options.body);
+      if (state.recordFailure) { state.refs.set(ref, sha); throw new Error('lost marker response'); }
+      if (state.claimFailure && ref.includes('/stories/')) return json({}, 403);
+      if (state.race && ref.includes('/stories/')) { state.refs.set(ref, sha); return json({}, 422); }
+      if (state.refs.has(ref)) return json({}, 422);
+      state.refs.set(ref, sha);
+      return json({ ref }, 201);
+    }
+    if (url.host === 'api.telegram.org') {
+      // A claim must be durable before any attempt to send.
+      assert.ok([...state.refs.keys()].some(key => key.includes('/stories/')));
+      const payload = JSON.parse(options.body);
+      state.messages.push(payload);
+      if (state.telegramFailure || state.telegramFailureIndex === state.messages.length) {
+        throw new Error('failure at ' + input); // Includes dummy token; must be redacted.
+      }
+      if (state.telegramReject) return json({ ok: false, description: 'rejected ' + config.botToken }, 429);
+      return json({ ok: true, result: { message_id: state.messages.length } });
+    }
+    assert.equal(url.origin, 'https://example.github.io');
+    assert.equal(options.cache, 'no-store');
+    assert.equal(options.redirect, 'error');
+    assert.ok(url.pathname.startsWith('/content/'), 'Pages repository prefix must be preserved');
+    if (state.stale) return json({}, 404);
+    if (state.wrongGeneration && url.pathname.endsWith('/manifest.json')) {
+      const manifest = await jsonFile(join(root, 'dist/manifest.json'));
+      return json({ ...manifest, generatedAt: '2026-12-08T12:00:00.000Z' });
+    }
+    if (state.wrongBytes && url.pathname.endsWith(state.wrongBytes)) return new Response('stale asset');
+    return new Response(await readFile(join(root, 'dist', url.pathname.slice('/content/'.length))));
+  };
+  const invoke = (overrides = {}) => announceStories({ root, context, config, fetcher,
+    pause: async () => {}, now: new Date('2026-12-09T12:00:00Z'), ...overrides });
+  await invoke(); // First activation establishes the archive baseline without any messages.
+  async function publish(mutator = async () => addStory(root, 'en', '2026-12-09')) {
+    context.before = context.revision;
+    await mutator();
+    context.revision = commit(root, context.before);
+    await build(root);
+    const manifest = await jsonFile(join(root, 'dist/manifest.json'));
+    manifest.generatedAt = generatedAt;
+    await writeJson(join(root, 'dist/manifest.json'), manifest);
+  }
+  return { root, state, context, invoke, publish };
+}
+
+test('first activation baselines the archive without Pages requests or Telegram posts', async t => {
+  const { state, invoke } = await setup(t);
+  const result = await invoke();
+  assert.match(result.skipped, /baselined/);
+  assert.equal(state.refs.size, 1);
+  assert.equal(state.messages.length, 0);
+  assert.ok(state.calls.every(call => call.host === 'api.github.com'));
+});
+
+test('new deployed edition posts once and a fresh invocation on a rerun does not duplicate it', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish();
+  assert.deepEqual((await invoke()).sent.map(value => value.id), ['en/2026-12-09']);
+  assert.equal(state.messages.length, 1);
+  assert.equal(state.messages[0].chat_id, config.chatId);
+  assert.equal(state.messages[0].reply_markup.inline_keyboard[0][0].url, config.appUrl);
+  assert.equal(state.messages[0].parse_mode, undefined);
+  assert.match(state.messages[0].text, /2026-12-09/);
+  assert.equal((await invoke()).sent.length, 0);
+  assert.equal(state.messages.length, 1);
+});
+
+test('documentation-only and configuration-only commits never post', async t => {
+  const { root, state, context, publish, invoke } = await setup(t);
+  // An unannounced edition from an earlier failed attempt must not turn a docs run into a post.
+  await publish();
+  await publish(async () => writeFile(join(root, 'README.md'), 'Documentation'));
+  assert.equal((await invoke()).skipped, 'no story or language changes');
+  await publish(async () => {
+    const config = await jsonFile(join(root, 'config/app.json'));
+    config.maintenance.message = 'Changed config';
+    await writeJson(join(root, 'config/app.json'), config);
+  });
+  assert.equal((await invoke()).skipped, 'no story or language changes');
+  assert.equal(state.messages.length, 0);
+  assert.notEqual(context.before, context.revision);
+});
+
+for (const override of [
+  { eventName: 'pull_request' }, { eventName: 'workflow_dispatch' },
+  { mode: 'catalog' }, { mode: 'reject-disabled' }, { deployResult: 'failure' },
+  { deployResult: 'skipped' }, { ref: 'refs/heads/feature' },
+]) {
+  test('ineligible run has no network calls: ' + JSON.stringify(override), async t => {
+    const { state, context, publish, invoke } = await setup(t);
+    await publish(); state.calls.length = 0;
+    await invoke({ context: { ...context, ...override } });
+    assert.equal(state.calls.length, 0);
+    assert.equal(state.messages.length, 0);
+  });
+}
+
+test('disabled and future editions are excluded; they can be announced on a later content publication', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-09');
+    await addStory(root, 'nl', '2026-12-10');
+    await writeJson(join(root, 'stories/en/language.json'), { code: 'en', name: 'English', enabled: false });
+  });
+  assert.equal((await invoke()).sent.length, 0);
+  await publish(async () => writeJson(join(root, 'stories/en/language.json'), { code: 'en', name: 'English', enabled: true }));
+  const result = await invoke({ now: new Date('2026-12-10T12:00:00Z') });
+  assert.deepEqual(result.sent.map(value => value.id), ['en/2026-12-09', 'nl/2026-12-10']);
+  assert.equal(state.messages.length, 2);
+});
+
+test('editing or removing an old edition is not a new story announcement', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish(async () => {
+    const story = await jsonFile(join(root, 'stories/en/2026-12-04/story.json'));
+    story.title = 'Updated old title';
+    await writeJson(join(root, 'stories/en/2026-12-04/story.json'), story);
+    await rm(join(root, 'stories/en/2026-12-06'), { recursive: true });
+  });
+  assert.equal((await invoke()).sent.length, 0);
+  assert.equal(state.messages.length, 0);
+});
+
+test('stale CDN responses fail before reserving stories; a later rerun can succeed', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish(); state.stale = true;
+  await assert.rejects(invoke(), /not yet verified/);
+  assert.equal(state.refs.size, 1);
+  assert.equal(state.messages.length, 0);
+  state.stale = false;
+  assert.equal((await invoke()).sent.length, 1);
+});
+
+test('Telegram timeout keeps its durable claim and redacts the token; rerun does not resend', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish(); state.telegramFailure = true;
+  await assert.rejects(invoke(), error => {
+    assert.match(error.message, /unconfirmed.*marker retained/);
+    assert.ok(!error.message.includes(config.botToken));
+    return true;
+  });
+  assert.equal(state.refs.size, 2);
+  state.telegramFailure = false;
+  assert.equal((await invoke()).sent.length, 0);
+  assert.equal(state.messages.length, 1);
+});
+
+test('failed claim and lost claim response never send', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish(); state.claimFailure = true;
+  await assert.rejects(invoke(), /Cannot reserve/);
+  assert.equal(state.messages.length, 0);
+  state.claimFailure = false; state.recordFailure = true;
+  await assert.rejects(invoke(), /marker request failed/);
+  assert.equal(state.messages.length, 0);
+  state.recordFailure = false;
+  assert.equal((await invoke()).sent.length, 0);
+});
+
+test('another runner claiming the story first prevents duplicate dispatch', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish(); state.race = true;
+  assert.equal((await invoke()).sent.length, 0);
+  assert.equal(state.messages.length, 0);
+});
+
+test('missing settings or corrupt marker fail closed', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish();
+  await assert.rejects(invoke({ config: { ...config, timeZone: '' } }), /Missing announcement setting/);
+  await assert.rejects(invoke({ config: { ...config, appUrl: 'http://example.com' } }), /HTTPS/);
+  state.refs.set([...state.refs.keys()][0], 'bad-sha');
+  await assert.rejects(invoke(), /Invalid announcement marker/);
+  assert.equal(state.messages.length, 0);
+});
+
+test('configured time zone governs the publication date boundary', () => {
+  assert.equal(localDate(new Date('2026-12-09T23:30:00Z'), 'Europe/Amsterdam'), '2026-12-10');
+  assert.equal(localDate(new Date('2026-12-09T23:30:00Z'), 'America/New_York'), '2026-12-09');
+});
+
+for (const failure of ['wrongGeneration', 'story.json', 'test-placeholder.svg']) {
+  test('wrong deployed generation or bytes cannot reserve a send: ' + failure, async t => {
+    const { state, publish, invoke } = await setup(t);
+    await publish();
+    if (failure === 'wrongGeneration') state.wrongGeneration = true;
+    else state.wrongBytes = failure;
+    await assert.rejects(invoke(), /not yet verified/);
+    assert.equal(state.refs.size, 1);
+    assert.equal(state.messages.length, 0);
+  });
+}
+
+test('Telegram rejection is not retried and does not print Telegram error bodies', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish(); state.telegramReject = true;
+  await assert.rejects(invoke(), error => {
+    assert.ok(!error.message.includes(config.botToken));
+    assert.match(error.message, /marker retained/);
+    return true;
+  });
+  await invoke();
+  assert.equal(state.messages.length, 1);
+});
+
+test('partial delivery preserves earlier and uncertain claims while later unclaimed stories can resume', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-09');
+    await addStory(root, 'en', '2026-12-10');
+    await addStory(root, 'nl', '2026-12-09');
+  });
+  state.telegramFailureIndex = 2;
+  const now = new Date('2026-12-10T12:00:00Z');
+  await assert.rejects(invoke({ now }), /en\/2026-12-10/);
+  assert.equal(state.messages.length, 2);
+  state.telegramFailureIndex = null;
+  assert.deepEqual((await invoke({ now })).sent.map(value => value.id), ['nl/2026-12-09']);
+  assert.equal(state.messages.length, 3);
+  assert.equal((await invoke({ now })).sent.length, 0);
+});
+
+test('message configuration validates version, required fields and supported placeholders', () => {
+  validateTelegramMessage(telegramMessage);
+  validateTelegramMessage({ schemaVersion: 1, messageTemplate: 'New story!', buttonLabel: 'Open' });
+  for (const invalid of [null, [], { ...telegramMessage, schemaVersion: 2 },
+    { ...telegramMessage, messageTemplate: undefined }, { ...telegramMessage, messageTemplate: '   ' },
+    { ...telegramMessage, messageTemplate: 123 }, { ...telegramMessage, buttonLabel: '' },
+    { ...telegramMessage, buttonLabel: false }, { ...telegramMessage, messageTemplate: '{unknown}' },
+    { ...telegramMessage, messageTemplate: '{title' }, { ...telegramMessage, messageTemplate: 'title}' },
+    { ...telegramMessage, messageTemplate: 'x'.repeat(4097) },
+  ]) assert.throws(() => validateTelegramMessage(invalid), /config\/telegram.json/);
+});
+
+test('message templates preserve newlines and substitute content once as plain text', () => {
+  const message = { schemaVersion: 1, messageTemplate: '{title}\n\n{date} / {languageName}\n{title}', buttonLabel: 'Read now →' };
+  const result = renderTelegramMessage(message, {
+    name: ' English ', date: '2026-12-09', value: { title: '<b>{date}</b> $&\nStory' },
+  });
+  assert.equal(result.text, '<b>{date}</b> $& Story\n\n2026-12-09 / English\n<b>{date}</b> $& Story');
+  assert.equal(result.buttonLabel, 'Read now →');
+});
+
+test('expanded messages exceeding the send limit are rejected before dispatch', () => {
+  assert.throws(() => renderTelegramMessage({ ...telegramMessage, messageTemplate: '{title}'.repeat(17) },
+    { name: 'English', date: '2026-12-09', value: { title: 'x'.repeat(250) } }), /Rendered Telegram message/);
+});
+
+test('editing message configuration changes the sent text and button without script changes', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-09');
+    await writeJson(join(root, 'config/telegram.json'), {
+      schemaVersion: 1, messageTemplate: 'Fresh edition\n{languageName}: {title}\n{date}', buttonLabel: 'Open the app',
+    });
+  });
+  await invoke();
+  assert.match(state.messages[0].text, /^Fresh edition\nEnglish: TEST/);
+  assert.ok(state.messages[0].text.endsWith('\n2026-12-09'));
+  assert.equal(state.messages[0].reply_markup.inline_keyboard[0][0].text, 'Open the app');
+  await publish(async () => writeJson(join(root, 'config/telegram.json'), {
+    ...telegramMessage, buttonLabel: 'Another label',
+  }));
+  assert.equal((await invoke()).skipped, 'no story or language changes');
+  assert.equal(state.messages.length, 1);
+});
+
+test('invalid configuration and oversized rendered text fail without claiming an edition', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish();
+  state.calls.length = 0;
+  await writeJson(join(root, 'config/telegram.json'), { ...telegramMessage, messageTemplate: '{typo}' });
+  await assert.rejects(invoke(), /config\/telegram.json/);
+  assert.equal(state.calls.length, 0);
+  const story = await jsonFile(join(root, 'stories/en/2026-12-09/story.json'));
+  story.title = 'x'.repeat(250);
+  await writeJson(join(root, 'stories/en/2026-12-09/story.json'), story);
+  await writeJson(join(root, 'config/telegram.json'), { ...telegramMessage, messageTemplate: '{title}'.repeat(17) });
+  await assert.rejects(invoke(), /Rendered Telegram message/);
+  assert.equal(state.refs.size, 1);
+  assert.equal(state.messages.length, 0);
+});

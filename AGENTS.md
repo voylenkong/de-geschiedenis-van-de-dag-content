@@ -53,8 +53,10 @@ with a silent fallback, placeholder policy or test that enshrines an assumption.
 - Do not hardcode repository names, public URLs, language/date catalogs or user
   preferences into generator logic. Do not use GitHub REST API directory discovery
   or maintain a manual manifest.
-- Frontend routing, components, themes, storage and Telegram integration belong to
-  the application repository. Do not implement them here.
+- Frontend routing, components, themes, preferences storage and Telegram Mini App
+  integration belong to the application repository. Post-deployment channel
+  announcements are content publication tooling and are permitted here; follow
+  docs/TELEGRAM_ANNOUNCEMENTS.md for gating, state and recovery.
 
 ## 3. Content contracts
 
@@ -96,6 +98,9 @@ that validation established historical truth, CEFR quality or reuse rights.
 - config/app.json contains administrative settings. language.json controls language
   availability; the generated manifest lists active languages and their dates.
   User preferences belong to the frontend, not this repository.
+- config/telegram.json is publishing-only message/label configuration. Validate it
+  before build and announcements, but exclude it from public output. Keep bot/channel
+  credentials in Actions secrets and the app link in its repository variable.
 - Follow the agreed configuration schema in REQUIREMENTS.md section 7. All required
   groups and fields must be present. The supported version is 1, defaultLocale is
   en, all A0–B2 levels are mandatory, and defaultLevel is A1.
