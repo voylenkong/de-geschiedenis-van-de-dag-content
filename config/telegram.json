@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "messageTemplate": "{languageName} · {date}\n{title}\n\nA new story is ready to read.",
+  "buttonLabel": "Read stories"
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-09",
+  "title": "De kostuums die niet mochten verslijten",
+  "description": "Deze editie van 9 december 2026 sluit aan bij de Octaaf van de Onbevlekte Ontvangenis in Sevilla, van 8 tot en met 15 december. De dansen tijdens deze octaaf werden in 1655 bekostigd door Gonzalo Núñez de Sepúlveda. De kalenderverbinding betreft het historische ritueel, niet een op 9 december gedateerd besluit. Het verhaal over toestemming zolang de kostuums meegaan en het vervangen van losse onderdelen is een legende, zoals beschreven in de Spaanse museumcatalogus. Een verwante overlevering over kleding en toestemming is in 1867 opgetekend door Charles Davillier. Er wordt geen bewaard pauselijk besluit aangehaald. De kathedraal vermeldt juist een werkelijke regeling uit 1657 om kostuums elke acht jaar te vernieuwen. De illustratie is een historische prent naar Gustave Doré uit L’Espagne (1874): de seises dansen in de kathedraal. Zij toont het ritueel, niet het legendarische herstel van de kleding. De gedownloade digitale reproductie van 692 × 1024 pixels is zonder uitsnede verkleind tot 550 × 814 pixels en omgezet naar WebP; onderschrift en zichtbare collectieaanduiding zijn behouden.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Gustave Doré, Seises de la Cathédrale de Séville dansant devant le Saint-Sacrement, uit L’Espagne (1874). Digitale reproductie: Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Verkleind tot 550 × 814 pixels en omgezet naar WebP; niet bijgesneden.",
+    "url": "https://commons.wikimedia.org/wiki/File:%22Seises_de_la_Cath%C3%A9drale_de_S%C3%A9ville_dansant_devant_le_Saint-Sacrement%22_(19929550522).jpg"
+  },
+  "sources": [
+    {
+      "title": "Museo de Artes y Costumbres Populares de Sevilla, CER.es, E04059/a — catalogus van een seiseshoed: legende over toestemming, levensduur van de kostuums en herstel per onderdeel. Zelfstandig naverteld; geen overgenomen tekst.",
+      "url": "https://ceres.mcu.es/pages/Main?idt=129972&inventary=E04059%2Fa&museum=MACSE&table=FMUS"
+    },
+    {
+      "title": "Cabildo Catedral de Sevilla — Celebración de la Palabra y Adoración Eucarística con Baile de Seises (2023), historische toelichting p. 47–49: decemberoctaaf vanaf 1655 en regeling voor kledingvernieuwing uit 1657. Alleen historische feiten gebruikt.",
+      "url": "https://www.catedraldesevilla.es/wp-content/uploads/2023/02/SEISES.pdf"
+    },
+    {
+      "title": "Catedral de Sevilla — La danza de los seises: un tesoro vivo en la catedral de Sevilla (6 december 2025): kalender van de Octaaf, 8–15 december. Alleen kalender- en rituele gegevens gebruikt.",
+      "url": "https://www.catedraldesevilla.es/la-danza-de-los-seises-un-tesoro-vivo-en-la-catedral-de-sevilla/"
+    },
+    {
+      "title": "Charles Davillier en Gustave Doré — Voyage en Espagne, Le Tour du monde 16 (1867), p. 322–336: negentiende-eeuwse beschrijving van de dans en een verwante legende over kleding en toestemming. Publiek-domein oorspronkelijke tekst; geen letterlijk overgenomen passages.",
+      "url": "https://fr.wikisource.org/wiki/Voyage_en_Espagne_(Dor%C3%A9_et_Davillier)/23"
+    },
+    {
+      "title": "Afbeelding: Gustave Doré — Seises de la Cathédrale de Séville dansant devant le Saint-Sacrement, L’Espagne, Hachette, Parijs, 1874. Historische prent in het publieke domein; digitale reproductie door Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata, CC BY 2.0, via Wikimedia Commons. Gedownloade reproductie 692 × 1024 pixels, zonder uitsnede verkleind tot 550 × 814 en omgezet naar WebP; geen inhoudelijke retouche.",
+      "url": "https://commons.wikimedia.org/wiki/File:%22Seises_de_la_Cath%C3%A9drale_de_S%C3%A9ville_dansant_devant_le_Saint-Sacrement%22_(19929550522).jpg"
+    },
+    {
+      "title": "Bron van de gebruikte digitale reproductie — Biblioteca General Antonio Machado, Universidad de Sevilla / El Bibliomata, Flickr, foto 19929550522; CC BY 2.0 volgens de gecontroleerde Commons-bestandspagina.",
+      "url": "https://www.flickr.com/photos/fdctsevilla/19929550522/"
+    },
+    {
+      "title": "Creative Commons — Naamsvermelding 2.0 Generic: hergebruik en bewerking toegestaan met naamsvermelding en licentieverwijzing. Wijzigingen: verkleining en WebP-conversie. Het krediet staat in imageCredit en deze bronnen; geen verplicht opschrift op de afbeelding.",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Oude kleren, nieuwe dans",
+      "text": "Jongens dansen in een kerk. De kerk staat in Sevilla. Ze dragen mooie kleren. Ze dragen ook hoeden.\n\nDit is een legende. De jongens mogen dansen. Maar hun kleren moeten blijven. Nieuwe kleren mogen niet.\n\nDe kleren worden oud. Mensen maken één stuk nieuw. Daarna een ander stuk. De jongens dansen verder. De oude kleren blijven bestaan. Een nieuwe mouw redt de dans!",
+      "moral": "Je fiets is oud. Maak elk stuk nieuw. Zeg thuis: ik heb geen nieuwe fiets!",
+      "quiz": [
+        {
+          "question": "Waar dansen de jongens?",
+          "options": [
+            "In een school",
+            "In een paleis",
+            "In een tuin",
+            "In een kerk"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat mag niet in de legende?",
+          "options": [
+            "Nieuwe kleren",
+            "Nieuwe jongens",
+            "Nieuwe liedjes",
+            "Nieuwe schoenen alleen"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat maken mensen steeds nieuw?",
+          "options": [
+            "De hele kerk",
+            "Een stuk van de kleren",
+            "Het hele kostuum tegelijk",
+            "De vloer"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A1": {
+      "title": "De kleren mogen niet op",
+      "text": "In Sevilla dansen jongens in de kathedraal. Dat is een grote kerk. Ze dragen bijzondere kleren en hoeden.\n\nOver hun kleren bestaat een legende. De kerk laat de jongens dansen zolang hun kleren meegaan. Helemaal nieuwe kleren mogen niet. Als de oude kleren op zijn, moet de dans stoppen.\n\nMaar mensen vinden een oplossing. Ze vervangen één oud stuk. Later vervangen ze een ander stuk. Nooit alles tegelijk! De kleren blijven bestaan en de jongens dansen verder. Die mouw heeft nog een toekomst.",
+      "moral": "Geen geld voor een nieuwe fiets? Vervang elk stuk apart. Dan heb je alleen een heel dure oude fiets.",
+      "quiz": [
+        {
+          "question": "Wat moet volgens de legende stoppen als de kleren op zijn?",
+          "options": [
+            "Het zingen",
+            "De dans",
+            "De lessen",
+            "De kerkdienst"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Hoe houden mensen de kleren in gebruik?",
+          "options": [
+            "Ze dragen ze minder vaak.",
+            "Ze kopen hele nieuwe kostuums.",
+            "Ze vervangen oude stukken apart.",
+            "Ze bewaren ze in een kast."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat is een kathedraal volgens de tekst?",
+          "options": [
+            "Een grote school",
+            "Een grote werkplaats",
+            "Een groot paleis",
+            "Een grote kerk"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A2": {
+      "title": "Een dans dankzij een nieuwe mouw",
+      "text": "In de kathedraal van Sevilla dansen jongens die seises heten. Ze dragen bijzondere kostuums en hoeden. Ook spelen ze op castagnetten, kleine muziekinstrumenten in hun handen.\n\nVolgens een legende mochten de dansen doorgaan zolang de bestaande kostuums meegingen. De kerk stond geen helemaal nieuwe kostuums toe. Als de oude kleding versleten was, moesten de jongens stoppen met dansen.\n\nDaar vonden mensen een oplossing voor. Ze vervingen telkens een versleten onderdeel, bijvoorbeeld een mouw. Zo bleven de kostuums bestaan, hoewel stukken ervan nieuw werden. De jongens konden verder dansen. Het einde van de dans bleef wachten op kleding die nooit helemaal verdween.",
+      "moral": "Je computer is te oud? Vervang steeds een onderdeel. Misschien gelooft de helpdesk dan ook dat hij nog dezelfde is.",
+      "quiz": [
+        {
+          "question": "Wat zijn castagnetten volgens de tekst?",
+          "options": [
+            "Kleine muziekinstrumenten",
+            "Onderdelen van kostuums",
+            "Hoeden voor de jongens",
+            "Versieringen in de kerk"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat bepaalde volgens de legende hoe lang de dansen mochten doorgaan?",
+          "options": [
+            "De leeftijd van de kathedraal",
+            "De lengte van de muziek",
+            "Het aantal bezoekers",
+            "De levensduur van de kostuums"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Hoe bleven de kostuums bestaan?",
+          "options": [
+            "Door ze nooit meer te dragen",
+            "Door onderdelen apart te vervangen",
+            "Door elk jaar alles te vernieuwen",
+            "Door de dans korter te maken"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": "De toekomst hing aan een draadje",
+      "text": "De seises van de kathedraal van Sevilla zijn jongens die religieuze dansen uitvoeren. Ze dragen daarbij versierde kostuums en hoeden. Over die kleding bestaat een handige legende.\n\nVolgens dat verhaal mochten de dansen alleen doorgaan zolang de bestaande kostuums meegingen. Helemaal nieuwe kleding was verboden. Zodra de oude kostuums versleten waren, zou dus ook de traditie eindigen.\n\nMensen besloten de kleding onderdeel voor onderdeel te herstellen. Een kapotte mouw kon worden vervangen zonder het hele kostuum weg te doen. Daarna volgden andere versleten stukken. De jongens bleven dansen in kleding die steeds werd hersteld, maar nooit volledig vervangen. Zo hing de toekomst van de dans uiteindelijk aan het werk van de mensen met naald en draad.",
+      "moral": "Als een bedrijf nieuwe spullen verbiedt maar reparaties betaalt, krijgt onderhoud een prachtige toekomst. De oude bureaustoel hoeft alleen zichzelf stukje voor stukje te vervangen.",
+      "quiz": [
+        {
+          "question": "Welke voorwaarde staat centraal in de legende?",
+          "options": [
+            "De kostuums moeten blijven bestaan.",
+            "De jongens moeten nieuwe muziek leren.",
+            "De kerk moet meer bezoekers krijgen.",
+            "De dansers moeten hun hoeden afzetten."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat gebeurde er met een kapotte mouw?",
+          "options": [
+            "Die bleef ongewijzigd.",
+            "Het hele kostuum werd weggegooid.",
+            "Die werd vervangen.",
+            "Die werd aan een andere jongen gegeven."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarvan hing de toekomst van de dans volgens het slot af?",
+          "options": [
+            "Van nieuwe muziek",
+            "Van meer bezoekers",
+            "Van een grotere kerk",
+            "Van het herstellen van de kleding"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een eeuwige levensduur op papier",
+      "text": "In de kathedraal van Sevilla voeren de seises plechtige religieuze dansen uit, gekleed in rijkversierde kostuums en hoeden. Een plaatselijke legende verbindt het voortbestaan van die ceremonie aan een opmerkelijke voorwaarde: de levensduur van de kleding.\n\nVolgens deze overlevering stonden de kerkelijke autoriteiten de dansen slechts toe zolang de bestaande kostuums meegingen. Volledig nieuwe exemplaren waren verboden. Zodra de oude kleding verdwenen was, zou ook het dansen afgelopen zijn.\n\nDe oplossing bestond uit voortdurend herstel. Versleten onderdelen werden afzonderlijk vervangen, zonder ooit het hele kostuum af te danken. Een mouw kon nieuw zijn, een ander onderdeel nog nieuwer, maar het geheel bleef officieel hetzelfde oude kledingstuk. De jongens dansten verder.\n\nZo veranderde een beoogde einddatum in een onderhoudsprogramma. Het verschil tussen een nieuw kostuum en een eindeloos hersteld oud kostuum hield de traditie overeind: dezelfde kleding, met een steeds beter vernieuwde inhoud.",
+      "moral": "Geen budget voor vervanging? Vraag onderhoud aan. Met voldoende reparaties kan zelfs de oudste kantoorstoel aan een geheel nieuwe loopbaan beginnen.",
+      "quiz": [
+        {
+          "question": "Wat zou volgens de legende het einde van de dansen betekenen?",
+          "options": [
+            "Een andere melodie",
+            "Het verdwijnen van de bestaande kostuums door slijtage",
+            "De komst van nieuwe jongens",
+            "Het dragen van andere hoeden"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Op welk onderscheid berustte de oplossing?",
+          "options": [
+            "Zingen tegenover dansen",
+            "Een grote tegenover een kleine kerk",
+            "Reparatie van onderdelen tegenover volledige vervanging",
+            "Oude tegenover nieuwe danspassen"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Hoe presenteert de tekst de kledingvoorwaarde?",
+          "options": [
+            "Als een huidige wettelijke regel",
+            "Als een citaat uit een bewaard pauselijk besluit",
+            "Als een uitspraak van een genoemde ooggetuige",
+            "Als een plaatselijke legende"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    }
+  }
+}
