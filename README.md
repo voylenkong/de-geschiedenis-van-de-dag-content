@@ -132,3 +132,16 @@ when integrating. Before every commit, read and apply
 [pre-commit-secret-check](.agents/skills/pre-commit-secret-check/SKILL.md) and run
 `bash scripts/check-staged-secrets.sh` from the root (Git Bash on Windows).
 A failed check blocks the commit. Public data and examples must contain no secrets.
+
+## Dependency maintenance
+
+[Dependabot](.github/dependabot.yml) checks GitHub Actions every Monday at
+09:00 Europe/Amsterdam. Minor and patch updates are grouped; major updates remain
+individual PRs. Ordinary version updates are limited to three open PRs at a time.
+This repository has no npm dependencies, so npm version updates are not configured.
+
+Dependabot alerts and automated security fixes are enabled in repository settings.
+Security fixes are handled separately from the weekly version-update group and
+have a separate GitHub PR limit. Automerge is disabled: review and merge updates
+manually after the existing PR checks pass. Merging into main runs the normal
+content publication workflow and any enabled Telegram announcements.
