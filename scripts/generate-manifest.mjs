@@ -2,7 +2,7 @@ import { readdir, readFile, lstat, mkdir, writeFile, copyFile, rename, rm } from
 import { resolve, join, relative, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
-import { calendarDate, languageCode, validateConfig, validateLanguage, validateStory } from './validate.mjs';
+import { calendarDate, languageCode, validateConfig, validateLanguage, validateStory, validateTelegramMessage } from './validate.mjs';
 
 export const ROOT = fileURLToPath(new URL('../', import.meta.url));
 export async function plainFile(path) {
@@ -33,6 +33,8 @@ export async function scan(root = ROOT) {
   await directory(join(root, 'config'));
   const config = await jsonFile(join(root, 'config/app.json'));
   validateConfig(config);
+  const telegramMessage = await jsonFile(join(root, 'config/telegram.json'));
+  validateTelegramMessage(telegramMessage);
   const languages = [];
   const files = [];
   let storyCount = 0;
@@ -60,7 +62,7 @@ export async function scan(root = ROOT) {
     }
     if (language.enabled) languages.push({ code, name: language.name, dates });
   }
-  return { config, languages, files, storyCount };
+  return { config, languages, files, storyCount, telegramMessage };
 }
 function managedOutput(root, path) {
   const rel = relative(resolve(root), resolve(path));

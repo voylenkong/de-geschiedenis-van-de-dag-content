@@ -1,5 +1,15 @@
 export const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2'];
 
+export function validateTelegramMessage(value, path = 'config/telegram.json') {
+  shape(value, ['schemaVersion', 'messageTemplate', 'buttonLabel'], [], path);
+  oneOf(value.schemaVersion, [1], path + '.schemaVersion');
+  text(value.messageTemplate, path + '.messageTemplate');
+  text(value.buttonLabel, path + '.buttonLabel');
+  if (value.messageTemplate.length > 4096) fail(path + '.messageTemplate', 'message exceeds 4096 characters');
+  const literal = value.messageTemplate.replace(/\{(?:languageName|date|title)\}/g, '');
+  if (/[{}]/.test(literal)) fail(path + '.messageTemplate', 'only {languageName}, {date} and {title} placeholders are supported');
+}
+
 function fail(path, message) { throw new Error(path + ': ' + message); }
 function object(value, path) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) fail(path, 'expected object');

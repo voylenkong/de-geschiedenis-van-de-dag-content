@@ -11,6 +11,11 @@ export const config = {
   network: { requestTimeoutMs: 10000, retryAttempts: 2 },
   maintenance: { enabled: false, message: 'The application is temporarily unavailable.' }
 };
+export const telegramMessage = {
+  schemaVersion: 1,
+  messageTemplate: '{languageName} · {date}\n{title}\n\nA new story is ready to read.',
+  buttonLabel: 'Read stories',
+};
 export async function writeJson(path, value) {
   await writeFile(path, JSON.stringify(value, null, 2) + '\n');
 }
@@ -55,6 +60,7 @@ export async function addStory(root, code, date) {
 export async function seed(root) {
   await mkdir(join(root, 'config'), { recursive: true });
   await writeJson(join(root, 'config/app.json'), config);
+  await writeJson(join(root, 'config/telegram.json'), telegramMessage);
   for (const [code, name] of [['nl', 'Nederlands'], ['en', 'English']]) {
     await mkdir(join(root, 'stories', code), { recursive: true });
     await writeJson(join(root, 'stories', code, 'language.json'), { code, name, enabled: true });
