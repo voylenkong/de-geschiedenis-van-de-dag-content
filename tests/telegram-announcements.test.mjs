@@ -1,12 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdtemp, rm, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { seed, addStory, writeJson, telegramMessage } from './fixtures.mjs';
 import { build, jsonFile } from '../scripts/generate-manifest.mjs';
-import { announceStories, localDate, renderTelegramMessage, checkTelegramAccess } from '../scripts/telegram-announcements.mjs';
+import { announceStories, localDate, renderTelegramMessage, checkTelegramAccess, sendTelegramTest } from '../scripts/telegram-announcements.mjs';
 import { validateTelegramMessage } from '../scripts/validate.mjs';
 
 const config = { repository: 'example/content', githubToken: 'example-github-token',
@@ -388,4 +388,45 @@ test('preflight never logs transport exceptions containing the token and URL', a
     assert.ok(!error.message.includes('https://'));
     return true;
   });
+});
+
+for (const fails of [false, true]) {
+  test('explicit test post uses diagnostics and sends only once; failure=' + fails, async () => {
+    const calls = [];
+    let payload;
+    const fetcher = async (input, options) => {
+      assert.equal(new URL(input).hostname, 'api.telegram.org');
+      const method = new URL(input).pathname.split('/').at(-1);
+      calls.push(method);
+      if (method === 'getMe') return json({ ok: true, result: { id: 123, is_bot: true } });
+      if (method === 'getChat') return json({ ok: true, result: { id: -100123, type: 'channel' } });
+      if (method === 'getChatMember') return json({ ok: true, result: {
+        user: { id: 123 }, status: 'administrator', can_post_messages: true,
+      } });
+      assert.equal(method, 'sendMessage');
+      payload = JSON.parse(options.body);
+      return fails ? json({ ok: false, error_code: 403, description: 'Forbidden ' + config.botToken }, 403) :
+        json({ ok: true, result: { message_id: 42 } });
+    };
+    const invoke = () => sendTelegramTest({ config, message: telegramMessage, fetcher, now: new Date('2026-12-10T12:00:00Z') });
+    if (fails) await assert.rejects(invoke(), error => {
+      assert.match(error.message, /HTTP 403, error_code=403/);
+      assert.match(error.message, /no story marker was created/);
+      assert.ok(!error.message.includes(config.botToken));
+      return true;
+    });
+    else assert.deepEqual(await invoke(), { test: true, messageId: 42 });
+    assert.deepEqual(calls, ['getMe', 'getChat', 'getChatMember', 'sendMessage']);
+    assert.match(payload.text, /^\[TEST — no story published\]/);
+    assert.equal(payload.reply_markup.inline_keyboard[0][0].url, config.appUrl);
+  });
+}
+
+test('rerunning an existing workflow cannot send the test again', () => {
+  const result = spawnSync(process.execPath, [resolve('scripts/telegram-announcements.mjs'), '--send-test'], {
+    encoding: 'utf8', env: { ...process.env, GITHUB_EVENT_NAME: 'workflow_dispatch',
+      GITHUB_REF: 'refs/heads/main', TELEGRAM_SEND_TEST: 'true', GITHUB_RUN_ATTEMPT: '2' },
+  });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /rerunning a job will not resend/);
 });

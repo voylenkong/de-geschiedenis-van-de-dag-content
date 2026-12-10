@@ -195,7 +195,7 @@ export function renderTelegramMessage(message, story) {
   return { text, buttonLabel: message.buttonLabel };
 }
 
-async function send(story, message, config, fetcher) {
+async function send(story, message, config, fetcher, test = false) {
   // No parse_mode: titles and language names are plain content, never Telegram markup.
   try {
     const result = await telegramRequest('sendMessage', { chat_id: config.chatId, text: message.text,
@@ -204,10 +204,27 @@ async function send(story, message, config, fetcher) {
     return result.message_id;
   } catch (error) {
     // Never log a fetch exception: its URL may contain the bot token.
-    throw new Error('Telegram delivery is unconfirmed for ' + story.id +
-      '; marker retained. ' + (error instanceof TelegramError ? error.message + ' ' : '') +
+    throw new Error((test ? 'Telegram test delivery is unconfirmed; no story marker was created. ' :
+      'Telegram delivery is unconfirmed for ' + story.id + '; marker retained. ') +
+      (error instanceof TelegramError ? error.message + ' ' : '') +
       'Check the channel before manual recovery. Automatic retry is disabled.');
   }
+}
+
+export async function sendTelegramTest({ config, message, fetcher = globalThis.fetch, now = new Date() }) {
+  validateTelegramTarget(config);
+  const url = new URL(config.appUrl);
+  assert.ok(url.protocol === 'https:' && !url.username && !url.password, 'App link must be public HTTPS');
+  assert.ok(typeof config.timeZone === 'string' && config.timeZone.trim(), 'Missing TELEGRAM_TIME_ZONE');
+  const date = localDate(now, config.timeZone);
+  const rendered = renderTelegramMessage(message, {
+    name: 'Diagnostic', date, value: { title: 'Telegram delivery test (not a story)' },
+  });
+  rendered.text = '[TEST — no story published]\n' + rendered.text;
+  assert.ok(rendered.text.length <= 4096, 'Rendered Telegram test message exceeds 4096 characters');
+  await checkTelegramAccess(config, fetcher);
+  const messageId = await send({ id: 'diagnostic-test' }, rendered, config, fetcher, true);
+  return { test: true, messageId };
 }
 
 export async function announceStories({ root = ROOT, context, config, fetcher = globalThis.fetch,
@@ -261,11 +278,20 @@ export async function announceStories({ root = ROOT, context, config, fetcher = 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
     const args = process.argv.slice(2);
-    assert.ok(args.length === 0 || (args.length === 1 && args[0] === '--check'),
-      'Usage: node scripts/telegram-announcements.mjs [--check]');
+    assert.ok(args.length === 0 || (args.length === 1 && ['--check', '--send-test'].includes(args[0])),
+      'Usage: node scripts/telegram-announcements.mjs [--check|--send-test]');
     if (args[0] === '--check') {
       console.log(JSON.stringify(await checkTelegramAccess({ botToken: process.env.TELEGRAM_BOT_TOKEN,
         chatId: process.env.TELEGRAM_CHAT_ID })));
+    } else if (args[0] === '--send-test') {
+      assert.ok(process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' && process.env.GITHUB_REF === 'refs/heads/main' &&
+        process.env.TELEGRAM_SEND_TEST === 'true' && process.env.GITHUB_RUN_ATTEMPT === '1',
+      'A test post requires an explicit first-attempt manual dispatch on main; rerunning a job will not resend it');
+      console.log(JSON.stringify(await sendTelegramTest({
+        config: { botToken: process.env.TELEGRAM_BOT_TOKEN, chatId: process.env.TELEGRAM_CHAT_ID,
+          appUrl: process.env.TELEGRAM_APP_URL, timeZone: process.env.TELEGRAM_TIME_ZONE },
+        message: await jsonFile(join(ROOT, 'config/telegram.json')),
+      })));
     } else {
       const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
       const result = await announceStories({

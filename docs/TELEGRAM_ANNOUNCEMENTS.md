@@ -132,13 +132,22 @@ identity and message_id only. The marker itself means reserved, not delivered.
 ## Failure and manual recovery
 
 For diagnosis without sending, use Actions → Check Telegram configuration → Run
-workflow on main after the diagnostic workflow has been merged. It calls getMe,
+workflow on main with send_test left false after the diagnostic workflow has been merged. It calls getMe,
 getChat and getChatMember to verify the configured bot, that the destination is a
 channel, and administrator Post Messages permission. It never calls sendMessage,
 creates tracking tags or deploys content. It uses repository secrets inside Actions;
 do not copy tokens into chat or command arguments. The equivalent command where
 the two Telegram secrets are already securely supplied as environment variables is
 `node scripts/telegram-announcements.mjs --check`.
+
+For an explicitly authorized delivery test, set send_test=true on a new manual
+dispatch. This runs the same permission checks, then sends one configured-template
+message prefixed [TEST — no story published], with a diagnostic title and the real
+app button. It does not publish fictional story files or create/change story tags.
+It prints the confirmed messageId or safe API error and never automatically retries.
+Rerunning that workflow is blocked from sending again; another new dispatch would
+send another post and requires fresh explicit authorization. Normal checks remain
+read-only, and automatic story announcements never select this test mode.
 
 Normal announcement runs also perform this preflight for eligible new stories
 before reserving a send marker. Failures identify the API method and safe HTTP/API
