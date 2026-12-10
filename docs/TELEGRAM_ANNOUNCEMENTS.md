@@ -131,6 +131,23 @@ identity and message_id only. The marker itself means reserved, not delivered.
 
 ## Failure and manual recovery
 
+For diagnosis without sending, use Actions → Check Telegram configuration → Run
+workflow on main after the diagnostic workflow has been merged. It calls getMe,
+getChat and getChatMember to verify the configured bot, that the destination is a
+channel, and administrator Post Messages permission. It never calls sendMessage,
+creates tracking tags or deploys content. It uses repository secrets inside Actions;
+do not copy tokens into chat or command arguments. The equivalent command where
+the two Telegram secrets are already securely supplied as environment variables is
+`node scripts/telegram-announcements.mjs --check`.
+
+Normal announcement runs also perform this preflight for eligible new stories
+before reserving a send marker. Failures identify the API method and safe HTTP/API
+error codes, with recognized reasons such as Unauthorized, Chat not found or Access
+denied. They do not print raw Telegram descriptions, request URLs, tokens or chat IDs.
+Unknown errors and invalid JSON responses retain only safe diagnostic details.
+Post-reservation send errors still retain the marker and are not automatically
+retried, even when Telegram explicitly rejects the request.
+
 - Pages verification failure: no edition claims are made. Wait for propagation,
   then rerun the original normal push workflow; its event retains the source diff.
 - Marker permission/network failure: repair access; rerun. If GitHub accepted a
@@ -160,6 +177,9 @@ Run npm test. Tests use temporary synthetic Git histories and mocked HTTP respon
 only: archive baseline, reruns, concurrent claims, docs/config-only changes, skipped
 events, disabled/future editions, CDN failures, secret redaction, failed claims and
 uncertain Telegram responses. They do not create real tags or post to any channel.
+Diagnostic tests also cover invalid tokens, inaccessible chats, missing posting
+permissions and transport errors containing secrets. Passing the preflight proves
+the bot's current access; it does not prove a future sendMessage will succeed.
 No live Telegram acceptance has been performed as part of implementation.
 
 References:

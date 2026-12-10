@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { seed, addStory, writeJson, telegramMessage } from './fixtures.mjs';
 import { build, jsonFile } from '../scripts/generate-manifest.mjs';
-import { announceStories, localDate, renderTelegramMessage } from '../scripts/telegram-announcements.mjs';
+import { announceStories, localDate, renderTelegramMessage, checkTelegramAccess } from '../scripts/telegram-announcements.mjs';
 import { validateTelegramMessage } from '../scripts/validate.mjs';
 
 const config = { repository: 'example/content', githubToken: 'example-github-token',
@@ -61,6 +61,13 @@ async function setup(t) {
       return json({ ref }, 201);
     }
     if (url.host === 'api.telegram.org') {
+      const method = url.pathname.split('/').at(-1);
+      if (state.preflightFailure?.method === method) return json(state.preflightFailure.body, state.preflightFailure.status);
+      if (method === 'getMe') return json({ ok: true, result: { id: 123, is_bot: true, username: 'example_bot' } });
+      if (method === 'getChat') return json({ ok: true, result: { id: -100123, type: 'channel' } });
+      if (method === 'getChatMember') return json({ ok: true,
+        result: { user: { id: 123 }, status: 'administrator', can_post_messages: true } });
+      assert.equal(method, 'sendMessage');
       // A claim must be durable before any attempt to send.
       assert.ok([...state.refs.keys()].some(key => key.includes('/stories/')));
       const payload = JSON.parse(options.body);
@@ -334,4 +341,51 @@ test('invalid configuration and oversized rendered text fail without claiming an
   await assert.rejects(invoke(), /Rendered Telegram message/);
   assert.equal(state.refs.size, 1);
   assert.equal(state.messages.length, 0);
+});
+
+for (const failure of [
+  { method: 'getMe', status: 401, body: { ok: false, error_code: 401, description: 'Unauthorized ' + config.botToken }, reason: /Unauthorized/ },
+  { method: 'getChat', status: 400, body: { ok: false, error_code: 400, description: 'Bad Request: chat not found' }, reason: /Chat not found/ },
+  { method: 'getChatMember', status: 403, body: { ok: false, error_code: 403, description: 'Forbidden: bot is not a member' }, reason: /Access denied/ },
+]) {
+  test('preflight failure identifies ' + failure.method + ' without reserving or sending', async t => {
+    const { state, publish, invoke } = await setup(t);
+    await publish(); state.preflightFailure = failure;
+    await assert.rejects(invoke(), error => {
+      assert.match(error.message, failure.reason);
+      assert.ok(!error.message.includes(config.botToken));
+      return true;
+    });
+    assert.equal(state.refs.size, 1);
+    assert.equal(state.messages.length, 0);
+  });
+}
+
+test('read-only check validates channel identity and Post Messages without sending or markers', async () => {
+  for (const [type, canPost, succeeds] of [['channel', true, true], ['private', true, false], ['channel', false, false]]) {
+    const calls = [];
+    const fetcher = async (input, options) => {
+      const method = new URL(input).pathname.split('/').at(-1);
+      calls.push(method);
+      if (method === 'getMe') return json({ ok: true, result: { id: 123, is_bot: true } });
+      if (method === 'getChat') return json({ ok: true, result: { id: -100123, type } });
+      assert.equal(method, 'getChatMember');
+      assert.equal(JSON.parse(options.body).user_id, 123);
+      return json({ ok: true, result: { user: { id: 123 }, status: 'administrator', can_post_messages: canPost } });
+    };
+    if (succeeds) assert.equal((await checkTelegramAccess(config, fetcher)).canPostMessages, true);
+    else await assert.rejects(checkTelegramAccess(config, fetcher), /channel|Post Messages/);
+    assert.ok(!calls.includes('sendMessage'));
+  }
+});
+
+test('preflight never logs transport exceptions containing the token and URL', async () => {
+  await assert.rejects(checkTelegramAccess(config, async () => {
+    throw new Error('network failure https://api.telegram.org/bot' + config.botToken);
+  }), error => {
+    assert.match(error.message, /getMe: network request failed/);
+    assert.ok(!error.message.includes(config.botToken));
+    assert.ok(!error.message.includes('https://'));
+    return true;
+  });
 });

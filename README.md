@@ -109,6 +109,8 @@ from Pages output. Template-only changes apply to future posts without sending o
 An uncertain send is not retried automatically: preserving its marker prevents
 duplicates but may require checking the channel for a missing post. Local tests
 do not establish live Telegram delivery. The feature is disabled by default.
+For bot/channel permission problems, run **Check Telegram configuration** from
+Actions on main. This read-only diagnostic does not send posts or change tracking tags.
 
 ## Documentation and evidence
 
