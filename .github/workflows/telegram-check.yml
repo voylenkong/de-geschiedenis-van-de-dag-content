@@ -2,6 +2,11 @@ name: Check Telegram configuration
 
 on:
   workflow_dispatch:
+    inputs:
+      send_test:
+        description: 'Send one clearly marked test post (explicit authorization required; reruns cannot resend)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -20,7 +25,17 @@ jobs:
           node-version: '24.15.0'
           package-manager-cache: false
       - name: Check bot, channel and posting permission without posting
+        if: inputs.send_test != true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/telegram-announcements.mjs --check
+      - name: Send one explicitly requested test post
+        if: inputs.send_test == true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_APP_URL: ${{ vars.TELEGRAM_APP_URL }}
+          TELEGRAM_TIME_ZONE: ${{ vars.TELEGRAM_TIME_ZONE }}
+          TELEGRAM_SEND_TEST: ${{ inputs.send_test }}
+        run: node scripts/telegram-announcements.mjs --send-test

@@ -368,8 +368,11 @@ a Content Repository acceptance check. Mini App implementation is not required h
   remain intact. Notification failure does not roll back a successful publication.
 - Before reserving eligible sends, check bot identity, destination channel type and
   administrator Post Messages permission using read-only Telegram API methods.
-  Provide a manual main-only diagnostic workflow that performs these checks without
-  posting, tracking markers or deployment. Errors report method/status/API codes and
+  Provide a manual main-only diagnostic workflow that defaults to checks without
+  posting, tracking markers or deployment. An explicitly authorized send_test=true
+  dispatch may send one clearly labeled diagnostic post using the configured template
+  and app button; workflow reruns cannot resend it, and story tags remain unchanged.
+  Errors report method/status/API codes and
   recognized safe reasons, never raw response descriptions, tokens or request URLs.
 
 Setup and recovery are documented in [TELEGRAM_ANNOUNCEMENTS.md](docs/TELEGRAM_ANNOUNCEMENTS.md).
