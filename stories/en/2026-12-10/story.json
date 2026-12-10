@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-10",
+  "title": "The Platypus That Came Without Stitches",
+  "description": "English naturalist George Shaw was born on 10 December 1751. This birthday connects the edition to the calendar; his examination of the Australian platypus specimen occurred in the late 1790s, not on this day, and his description appeared in 1799. Historian Libby Robin reports that Shaw checked the dried skin with scissors for stitches attaching the bill. This is a later scholarly account, not a quotation from Shaw. He accepted the animal as genuine. The illustration is a later plate by R. P. Nodder in William Elford Leach’s The Zoological Miscellany, volume 2 (1815), plate 111; it depicts the animal, not the examination. The Biodiversity Heritage Library reproduction is marked public domain on its source page. The full scanned plate, including its library stamp, was rotated 90 degrees counterclockwise and converted to WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "R. P. Nodder, platypus, plate 111 in William Elford Leach, The Zoological Miscellany, vol. 2 (1815). Smithsonian Libraries / Biodiversity Heritage Library, BHL page 28685538, Flickr n242_w1150. Public domain (source declaration). Full scan retained, rotated 90° counterclockwise, 1024 × 572 pixels; converted to WebP.",
+    "url": "https://www.flickr.com/photos/biodivlibrary/10041163524/"
+  },
+  "sources": [
+    {
+      "title": "J. H. Calaby — Shaw, George (1751–1813), Australian Dictionary of Biography, vol. 2 (1967), Australian National University: birth on 10 December 1751 and career. Historical facts only; no quoted or adapted prose.",
+      "url": "https://adb.anu.edu.au/biography/shaw-george-2651"
+    },
+    {
+      "title": "Libby Robin — The platypus frontier: eggs, Aborigines and empire in 19th century Queensland, chapter 7 in Dislocating the Frontier (ANU E Press, 2005): later scholarly account of the dried skin and scissors used to check for stitches. Independently written account of the reported facts, not a translation or adaptation of the chapter.",
+      "url": "https://press-files.anu.edu.au/downloads/press/p109431/mobile/ch07.html"
+    },
+    {
+      "title": "Natural History Museum, London — The platypus puzzle: suspicions of a fabricated animal and Shaw’s acceptance of the platypus as genuine. Facts only; no reused prose or museum image.",
+      "url": "https://www.nhm.ac.uk/discover/the-platypus-puzzle.html"
+    },
+    {
+      "title": "William B. Ashworth Jr. — George Shaw, Scientist of the Day, Linda Hall Library (10 December 2014): birthday, 1799 description and surviving type specimen. Independently stated facts only.",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/george-shaw/"
+    },
+    {
+      "title": "Biodiversity Heritage Library — n242_w1150: R. P. Nodder, platypus, plate 111, William Elford Leach, The Zoological Miscellany, vol. 2 (1815), Smithsonian Libraries, BHL page 28685538. Source reproduction explicitly marked public domain. Full 572 × 1024 scan retained and rotated 90° counterclockwise to 1024 × 572; converted to WebP. Library stamp and printed caption preserved.",
+      "url": "https://www.flickr.com/photos/biodivlibrary/10041163524/"
+    },
+    {
+      "title": "Wikimedia Commons — The zoological miscellany (platypus): plate identification, illustrator, year and library provenance. The file page also records an earlier CC BY 2.0 declaration; this edition uses the library’s current public-domain source declaration and credits the library.",
+      "url": "https://commons.wikimedia.org/wiki/File:The_zoological_miscellany_(platypus).jpg"
+    },
+    {
+      "title": "ANU Press — conditions of use: protected scholarly prose is not republished or adapted; the edition independently narrates reported historical facts.",
+      "url": "https://press.anu.edu.au/faqs/conditions-use"
+    },
+    {
+      "title": "Australian Dictionary of Biography — copyright and linking conditions; author and institution acknowledged, no article text or image republished.",
+      "url": "https://adb.anu.edu.au/copyright"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0, linked by the Biodiversity Heritage Library source: no known copyright restrictions on this reproduction.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Where are the stitches?",
+      "text": "George Shaw studies animals. He gets a strange animal skin. It comes from Australia. It has a duck’s bill. Is this a trick?\n\nA later account tells this story. Shaw looks for stitches with scissors. Did someone sew the bill on? He finds no stitches. The animal is real. It is a platypus. Nobody made it from animal parts!",
+      "moral": "Your new phone looks strange. Please check the manual before you look for the glue.",
+      "quiz": [
+        {
+          "question": "What does Shaw get?",
+          "options": [
+            "A live duck",
+            "An animal skin",
+            "A book of tricks",
+            "A sewing box"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What does he use to look for stitches?",
+          "options": [
+            "A knife",
+            "A needle",
+            "Scissors",
+            "A brush"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What is the animal?",
+          "options": [
+            "A platypus",
+            "A duck",
+            "A mole",
+            "An otter"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "The animal was not a sewing job",
+      "text": "George Shaw is an English scientist. He receives a dried animal skin from Australia. The animal has fur and a bill like a duck. Shaw suspects a trick. Did somebody sew a duck’s bill onto another animal?\n\nA later account says he checks the skin with scissors. He looks for stitches. But there are none. This is a real platypus. Shaw accepts it as a real animal. The strange creature needs a scientific name, not a better tailor.",
+      "moral": "Check that a product is real. But do not ask a fish where it hides the batteries.",
+      "quiz": [
+        {
+          "question": "Where does the animal skin come from?",
+          "options": [
+            "India",
+            "England",
+            "Australia",
+            "New Zealand"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What does Shaw suspect?",
+          "options": [
+            "Someone joined parts of different animals.",
+            "Someone sent him a living duck.",
+            "Someone forgot to dry the skin.",
+            "Someone painted a picture on the skin."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What does Shaw accept in the end?",
+          "options": [
+            "The bill is made of wood.",
+            "The animal is genuine.",
+            "The skin belongs to a duck.",
+            "The stitches are very small."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "A duck’s bill without a tailor",
+      "text": "In the late 1790s, English naturalist George Shaw examined a dried animal skin sent from Australia. It had fur, but its bill looked like a duck’s. Shaw suspected that someone had made a fake animal by joining different parts.\n\nAccording to a later scholarly account, he used scissors to check for stitches around the bill. There were no stitches to uncover: the platypus was genuine. Shaw accepted it and published its scientific description in 1799.\n\nThe surprise was that this strange combination needed no clever maker. Nature had produced an animal that looked as if somebody had assembled it.",
+      "moral": "Before complaining that your order contains mixed parts, check whether you have ordered a platypus.",
+      "quiz": [
+        {
+          "question": "Why did Shaw suspect a fake?",
+          "options": [
+            "The skin had no fur.",
+            "The bill seemed to belong to a different kind of animal.",
+            "The parcel came without an address.",
+            "The sender admitted making a model."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What did the search for stitches show?",
+          "options": [
+            "The skin was a drawing.",
+            "The bill was sewn on.",
+            "The suspected stitching was not there.",
+            "The animal was still alive."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "When did Shaw publish the scientific description?",
+          "options": [
+            "1751",
+            "1815",
+            "1805",
+            "1799"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "A suspiciously original animal",
+      "text": "When an Australian animal skin reached George Shaw in the late 1790s, its appearance suggested a practical joke. The English naturalist saw fur combined with a ducklike bill and suspected that someone had joined separate animals together.\n\nHistorian Libby Robin later described Shaw checking the dried skin with scissors, searching for stitches that would expose the construction. None appeared. The supposed imitation was a genuine platypus. Shaw accepted the evidence and published a scientific description in 1799.\n\nThe expert had investigated how a fake creature was assembled, only to find that it required no assembly at all. The suspicious object belonged in a natural history collection, rather than among manufactured curiosities.",
+      "moral": "Some products look badly assembled. Before returning them, make sure the manufacturer is not nature.",
+      "quiz": [
+        {
+          "question": "What explanation did Shaw initially suspect?",
+          "options": [
+            "The bill had grown after the animal died.",
+            "Someone had combined parts of different animals.",
+            "The skin belonged to a familiar English animal.",
+            "The animal was a recently invented machine."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What does the text identify as a later historian’s account?",
+          "options": [
+            "The search for stitches with scissors",
+            "Shaw’s birth in England",
+            "A confession by the sender",
+            "A public exhibition of the specimen"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "How did Shaw respond to the animal’s authenticity?",
+          "options": [
+            "He continued to call it a fake.",
+            "He returned it without studying it.",
+            "He accepted it and published a description.",
+            "He removed its bill for an exhibition."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": "Nature fails the plausibility test",
+      "text": "An unfamiliar animal can look implausible without being counterfeit. George Shaw encountered that problem when a dried platypus skin from Australia reached him in the late 1790s. Fur and a ducklike bill suggested an ingenious fabrication rather than an unfamiliar species.\n\nIn historian Libby Robin’s later account, Shaw approached the puzzle with scissors, checking whether a taxidermist had stitched the bill onto another animal’s skin. The expected evidence of manufacture failed to appear. The specimen was genuine, and Shaw accepted it, publishing its scientific description in 1799.\n\nShaw had examined a suspected artificial combination and found an entirely natural combination instead. Once satisfied, he went ahead with the work of describing it. This was not a lifelong refusal to believe in platypuses; it was a search for the workmanship of an imaginary maker. Nature had supplied the improbable design without supplying any seams.",
+      "moral": "Customer support requests proof of purchase. The platypus has no receipt: it was never assembled in the first place.",
+      "quiz": [
+        {
+          "question": "What was Shaw trying to establish with the scissors, according to Robin’s account?",
+          "options": [
+            "Whether the bill had been artificially attached",
+            "Whether the animal could still move",
+            "Whether its fur was suitable for clothing",
+            "Whether its skin had been painted recently"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Which description best matches Shaw’s eventual response?",
+          "options": [
+            "He exposed an admitted taxidermy fraud.",
+            "He dismissed the specimen and stopped studying it.",
+            "He accepted the genuine animal and described it scientifically.",
+            "He claimed to have created a new species himself."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What distinction does the text make about the scissors episode?",
+          "options": [
+            "It occurred on Shaw’s birthday.",
+            "It concerns a dried specimen and is reported in later scholarship.",
+            "It was performed on a live platypus in public.",
+            "It was described by the sender as a joke."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    }
+  }
+}

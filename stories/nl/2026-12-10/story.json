@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-10",
+  "title": "Het huis dat zijn eigenaars verliet",
+  "description": "10 december is de historische feestdag van de overbrenging van het Heilige Huis van Loreto. De legende situeert de verplaatsingen in 1291–1295; niet iedere verhuizing zou op 10 december zijn gebeurd. Deze uitgave volgt de versie bij Guéranger: roof bij het bos, twistende broers en een laatste verplaatsing bij de grote weg. Het vervoer door engelen is een overlevering, geen vastgesteld historisch feit; ook de Catholic Encyclopedia bespreekt ernstige historische bezwaren. De illustratie, toegeschreven aan Saturnino Gatti en gedateerd omstreeks 1490, verbeeldt de legendarische overtocht, niet de ruzie tussen de broers. Digitale reproductie van The Metropolitan Museum of Art, publiek domein / CC0; volledig behouden en omgezet naar WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Toegeschreven aan Saturnino Gatti, The Translation of the Holy House of Loreto, ca. 1490. The Metropolitan Museum of Art, Gwynne Andrews Fund, 1973, 1973.319. Publiek domein; digitale reproductie CC0. Volledig behouden, 794 × 1200 pixels; omgezet naar WebP.",
+    "url": "https://www.metmuseum.org/art/collection/search/436445"
+  },
+  "sources": [
+    {
+      "title": "Dom Prosper Guéranger — The Liturgical Year, 10 december: overgeleverde verhuizingen, roof en ruzie om de giften. Zelfstandig navertelde legende; geen overgenomen formuleringen. De webeditie bevat latere redactionele aanvullingen.",
+      "url": "https://lyp.network/lyp/3018-december-10-translation-of-the-house-of-loretto/"
+    },
+    {
+      "title": "Herbert Thurston — Santa Casa di Loreto, Catholic Encyclopedia, deel 13 (1912): traditie, liturgische erkenning in de zeventiende eeuw en ernstige historische bezwaren. Alleen feiten en bronkritiek gebruikt; zelfstandig geschreven tekst.",
+      "url": "https://www.newadvent.org/cathen/13454b.htm"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — toegeschreven aan Saturnino Gatti, The Translation of the Holy House of Loreto, ca. 1490, 1973.319, Gwynne Andrews Fund, 1973. Tempera en goud op hout. Publiek domein; digitale reproductie CC0, ongewijzigde compositie, 794 × 1200 pixels, omgezet naar WebP.",
+      "url": "https://www.metmuseum.org/art/collection/search/436445"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Open Access: reproducties van publiekdomeinwerken beschikbaar onder CC0; geen verplicht opschrift op de afbeelding.",
+      "url": "https://www.metmuseum.org/hubs/open-access"
+    },
+    {
+      "title": "Creative Commons — CC0 1.0: voorwaarden bij de digitale reproductie van The Met.",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Het huis gaat weg",
+      "text": "Dit is een oude legende. Engelen dragen een huis. Het huis komt in Italië. Mensen komen naar het huis. Maar dieven pakken hun geld. De engelen dragen het huis verder.\n\nNu staat het bij twee broers. Mensen geven daar geld. De broers pakken het geld. Ze maken ruzie. Het huis gaat weer weg. De broers blijven. Hun geldbron vliegt weg!",
+      "moral": "Wil je geld met kamers verdienen? Kijk eerst of het huis blijft staan.",
+      "quiz": [
+        {
+          "question": "Wie dragen het huis?",
+          "options": [
+            "Twee broers",
+            "Engelen",
+            "Dieven",
+            "Bezoekers"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat pakken de dieven?",
+          "options": [
+            "Het huis",
+            "De deur",
+            "Het geld",
+            "De tafel"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat doen de broers?",
+          "options": [
+            "Ze maken ruzie.",
+            "Ze dragen het huis.",
+            "Ze geven geld terug.",
+            "Ze gaan naar Italië."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "De broers houden de grond",
+      "text": "Volgens een oude legende dragen engelen een huis van Maria naar Italië. Het komt eerst in een bos. Veel mensen bezoeken het heilige huis. Maar dieven stelen geld van de bezoekers. Daarom verplaatsen de engelen het huis.\n\nDe nieuwe plek is van twee broers. Bezoekers geven geld aan het huis. De broers nemen die giften en maken ruzie over het geld. Dan dragen de engelen het huis weer verder. De broers hebben nog hun grond. Alleen hun bijzondere huis is vertrokken.",
+      "moral": "Een kamer verhuren is mooi. Tot de kamer zelf vertrekt en jou de huur niet betaalt.",
+      "quiz": [
+        {
+          "question": "Waar staat het huis eerst in Italië?",
+          "options": [
+            "Op een markt",
+            "In een bos",
+            "Naast een haven",
+            "Op een plein"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarom verplaatsen de engelen het huis uit het bos?",
+          "options": [
+            "De broers vragen erom.",
+            "Het bos wordt verkocht.",
+            "Bezoekers worden beroofd.",
+            "Er komen geen bezoekers."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat hebben de broers aan het einde nog?",
+          "options": [
+            "De giften van alle bezoekers",
+            "Het huis in het bos",
+            "Een nieuw heilig huis",
+            "Hun grond"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A2": {
+      "title": "Een heilig huis zonder vaste eigenaars",
+      "text": "Volgens de legende reisde het huis van Maria met engelen van Nazareth naar Dalmatië en daarna naar Italië. Daar zetten de engelen het in een bos. Er kwamen veel bezoekers, die er wilden bidden. Ook rovers vonden de plek interessant: zij bestalen de bezoekers.\n\nDe engelen brachten het huis daarom naar een heuvel van twee broers. Die namen de giften van bezoekers. Vervolgens kregen ze ruzie over de verdeling. Weer moest het huis verhuizen. Het kwam uiteindelijk bij de grote weg te staan.\n\nDe broers konden hun grond houden. Hun mooie bron van inkomsten was letterlijk weggevlogen.",
+      "moral": "Lees bij een huis altijd de kleine letters. Vooral als er bij de kamers ook vleugels horen.",
+      "quiz": [
+        {
+          "question": "Wat gebeurde er in het bos?",
+          "options": [
+            "Bezoekers bestalen de broers.",
+            "Rovers bestalen de bezoekers.",
+            "De broers verdeelden hun grond.",
+            "De engelen bouwden een nieuw huis."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarover kregen de broers ruzie?",
+          "options": [
+            "Over de verdeling van giften",
+            "Over de reis naar Dalmatië",
+            "Over de grootte van het bos",
+            "Over het aantal engelen"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Waar kwam het huis uiteindelijk te staan?",
+          "options": [
+            "Bij de haven",
+            "In Nazareth",
+            "Bij de grote weg",
+            "Op het land van de rovers"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": "De opbrengst vloog ervandoor",
+      "text": "Een huis verliest normaal zijn bewoners. In de legende van Loreto verliezen de eigenaars hun huis: het vliegt weg.\n\nEngelen zouden het huis van Maria eerst van Nazareth naar Dalmatië hebben gedragen en daarna naar een Italiaans bos. Bezoekers kwamen bidden, maar rovers kwamen voor hun geld. De engelen verplaatsten het huis daarom naar een heuvel die aan twee broers behoorde.\n\nDe broers namen de giften van de bezoekers. Toen ze ruzie kregen over de verdeling, pakten ze zelfs de wapens. De engelen verplaatsten het huis opnieuw, ditmaal naar een plek bij de grote weg.\n\nDe grond bleef keurig waar hij lag. Alleen de winstgevende attractie weigerde nog langer deel van het bezit te zijn.",
+      "moral": "Een passief inkomen klinkt aantrekkelijk. Controleer wel of het vastgoed zelf ook passief blijft.",
+      "quiz": [
+        {
+          "question": "Waarom werd het huis uit het bos verplaatst?",
+          "options": [
+            "Bezoekers gaven daar geen geld.",
+            "Rovers vielen de bezoekers lastig.",
+            "De broers wilden het bos verkopen.",
+            "De weg was te ver weg."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Hoe liep de ruzie van de broers op?",
+          "options": [
+            "Ze verkochten de heuvel.",
+            "Ze verhuisden naar Dalmatië.",
+            "Ze pakten de wapens.",
+            "Ze gaven alle giften terug."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat bleef na de laatste verhuizing bij de broers?",
+          "options": [
+            "Het huis",
+            "De grote weg",
+            "Het bos van de eerste plek",
+            "De grond"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Vastgoed met een vertrekregeling",
+      "text": "Vastgoed dankt zijn naam aan een geruststellende eigenschap: het loopt niet weg. De legende van Loreto maakt daarop een kostbare uitzondering.\n\nVolgens deze overlevering droegen engelen het huis van Maria van Nazareth naar Dalmatië en vervolgens naar een bos in Italië. De bezoekersstroom trok echter rovers aan. Om de bezoekers te beschermen, verplaatsten de engelen de woning naar een heuvel van twee broers.\n\nDaar ontstond een nieuw probleem. De broers eigenden zich de giften toe en kregen ruzie over de verdeling. Hun meningsverschil liep zo hoog op dat ze de wapens opnamen. Daarop verhuisden de engelen het hele huis nogmaals, naar een plek bij de grote weg.\n\nDe broers hadden hun inkomsten willen verdelen, maar raakten de bron ervan kwijt. Hun grondbezit bleef intact; de lucratieve bestemming had zelf ontslag genomen. Zelfs een wonderbaarlijk aangeleverde woning bleek geen garantie voor blijvend inkomen.",
+      "moral": "Bij vastgoed adviseert iedereen: locatie, locatie, locatie. Vraag voor de zekerheid ook hoe vaak die locatie verandert.",
+      "quiz": [
+        {
+          "question": "Welke overeenkomst hebben de verhuizingen uit het bos en van de heuvel?",
+          "options": [
+            "Ze volgen op een besluit van de bezoekers.",
+            "Ze volgen op menselijk winstbejag ten koste van bezoekers of giften.",
+            "Ze worden door de broers betaald.",
+            "Ze brengen het huis terug naar Nazareth."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat maakte de situatie bij de broers onhoudbaar in de legende?",
+          "options": [
+            "Ze weigerden bezoekers te ontvangen.",
+            "Ze bouwden een tweede huis.",
+            "Hun ruzie om giften deed hen naar de wapens grijpen.",
+            "Hun heuvel verdween door een storm."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Welke status heeft het beschreven vervoer van het huis?",
+          "options": [
+            "Een gecontroleerd bouwverslag",
+            "Een gedocumenteerde koopovereenkomst",
+            "Een ooggetuigenverslag van de schrijver",
+            "Een overgeleverde legende"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    }
+  }
+}
