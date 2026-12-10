@@ -366,6 +366,11 @@ a Content Repository acceptance check. Mini App implementation is not required h
 - Secrets stay in GitHub Actions secrets; only the announcement job gets repository
   write permission for its markers. Build/deploy permissions and main protection
   remain intact. Notification failure does not roll back a successful publication.
+- Before reserving eligible sends, check bot identity, destination channel type and
+  administrator Post Messages permission using read-only Telegram API methods.
+  Provide a manual main-only diagnostic workflow that performs these checks without
+  posting, tracking markers or deployment. Errors report method/status/API codes and
+  recognized safe reasons, never raw response descriptions, tokens or request URLs.
 
 Setup and recovery are documented in [TELEGRAM_ANNOUNCEMENTS.md](docs/TELEGRAM_ANNOUNCEMENTS.md).
 Local tests use synthetic histories and mocked GitHub/Pages/Telegram responses.

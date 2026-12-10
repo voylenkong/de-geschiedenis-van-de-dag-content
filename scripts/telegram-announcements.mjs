@@ -23,12 +23,70 @@ function validateConfig(config) {
     assert.ok(typeof config[key] === 'string' && config[key].trim(), 'Missing announcement setting: ' + key);
   }
   assert.match(config.repository, /^[\w.-]+\/[\w.-]+$/, 'Invalid repository');
-  assert.ok(/^\d+:[A-Za-z0-9_-]+$/.test(config.botToken), 'Invalid bot token format');
-  assert.ok(/^(?:-?\d+|@[A-Za-z0-9_]+)$/.test(config.chatId), 'Invalid chat ID');
+  validateTelegramTarget(config);
   const url = new URL(config.appUrl);
   assert.ok(url.protocol === 'https:' && !url.username && !url.password, 'App link must be public HTTPS');
   // Invalid time zones must fail before recording a marker or sending a message.
   new Intl.DateTimeFormat('en', { timeZone: config.timeZone }).format(new Date());
+}
+
+function validateTelegramTarget(config) {
+  assert.ok(typeof config.botToken === 'string' && /^\d+:[A-Za-z0-9_-]+$/.test(config.botToken), 'Invalid or missing TELEGRAM_BOT_TOKEN');
+  assert.ok(typeof config.chatId === 'string' && /^(?:-?\d+|@[A-Za-z0-9_]+)$/.test(config.chatId), 'Invalid or missing TELEGRAM_CHAT_ID');
+}
+
+class TelegramError extends Error {}
+
+function telegramReason(result, status) {
+  // Classify known errors; never echo Telegram descriptions, which can contain secrets/data.
+  const description = typeof result?.description === 'string' ? result.description.toLowerCase() : '';
+  if (status === 401 || result?.error_code === 401) return 'Unauthorized: check TELEGRAM_BOT_TOKEN.';
+  if (status === 429 || result?.error_code === 429) {
+    const seconds = result?.parameters?.retry_after;
+    return 'Rate limited.' + (Number.isSafeInteger(seconds) && seconds > 0 ? ' retry_after=' + seconds + ' seconds.' : '');
+  }
+  if (description.includes('chat not found')) return 'Chat not found: check TELEGRAM_CHAT_ID and whether the bot can access that channel.';
+  if (/not enough rights|chat_write_forbidden|not a member|kicked|blocked|forbidden/.test(description)) {
+    return 'Access denied: check channel membership and the bot administrator Post Messages permission.';
+  }
+  if (/button.*url|url.*invalid/.test(description)) return 'Invalid button URL: check TELEGRAM_APP_URL.';
+  if (/message.*too long/.test(description)) return 'Message too long: check config/telegram.json.';
+  if (/message.*empty/.test(description)) return 'Empty message: check config/telegram.json.';
+  return 'Telegram rejected the request; unrecognized response details withheld.';
+}
+
+async function telegramRequest(method, parameters, config, fetcher) {
+  let response;
+  try {
+    response = await fetcher('https://api.telegram.org/bot' + config.botToken + '/' + method, {
+      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(10000),
+      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(parameters),
+    });
+  } catch (error) {
+    const reason = ['TimeoutError', 'AbortError'].includes(error?.name) ? 'request timed out' : 'network request failed';
+    throw new TelegramError('Telegram ' + method + ': ' + reason + '; delivery cannot be inferred.');
+  }
+  let result;
+  try { result = await response.json(); }
+  catch { throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + ', invalid JSON response.'); }
+  if (response.status !== 200 || result?.ok !== true) {
+    const code = Number.isSafeInteger(result?.error_code) ? ', error_code=' + result.error_code : '';
+    throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + code + '. ' + telegramReason(result, response.status));
+  }
+  return result.result;
+}
+
+export async function checkTelegramAccess(config, fetcher = globalThis.fetch) {
+  validateTelegramTarget(config);
+  const bot = await telegramRequest('getMe', {}, config, fetcher);
+  assert.ok(Number.isSafeInteger(bot?.id) && bot.is_bot === true, 'Telegram getMe returned invalid bot identity');
+  const chat = await telegramRequest('getChat', { chat_id: config.chatId }, config, fetcher);
+  assert.ok(Number.isSafeInteger(chat?.id) && chat.type === 'channel', 'TELEGRAM_CHAT_ID must identify a channel, not the bot or a private chat');
+  const member = await telegramRequest('getChatMember', { chat_id: config.chatId, user_id: bot.id }, config, fetcher);
+  assert.ok(member?.user?.id === bot.id && member.status === 'administrator' && member.can_post_messages === true,
+    'Telegram bot must be a channel administrator with Post Messages enabled');
+  return { botUsername: typeof bot.username === 'string' && /^[A-Za-z0-9_]+$/.test(bot.username) ? bot.username : null,
+    chatType: 'channel', canPostMessages: true };
 }
 
 export function localDate(now, timeZone) {
@@ -140,21 +198,15 @@ export function renderTelegramMessage(message, story) {
 async function send(story, message, config, fetcher) {
   // No parse_mode: titles and language names are plain content, never Telegram markup.
   try {
-    const response = await fetcher('https://api.telegram.org/bot' + config.botToken + '/sendMessage', {
-      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(10000),
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: config.chatId, text: message.text,
-        reply_markup: { inline_keyboard: [[{ text: message.buttonLabel, url: config.appUrl }]] } }),
-    });
-    const result = await response.json();
-    if (response.status !== 200 || result.ok !== true || !Number.isInteger(result.result?.message_id)) {
-      throw new Error('Unconfirmed Telegram response');
-    }
-    return result.result.message_id;
-  } catch {
+    const result = await telegramRequest('sendMessage', { chat_id: config.chatId, text: message.text,
+      reply_markup: { inline_keyboard: [[{ text: message.buttonLabel, url: config.appUrl }]] } }, config, fetcher);
+    if (!Number.isInteger(result?.message_id)) throw new TelegramError('Telegram sendMessage: invalid confirmation response.');
+    return result.message_id;
+  } catch (error) {
     // Never log a fetch exception: its URL may contain the bot token.
     throw new Error('Telegram delivery is unconfirmed for ' + story.id +
-      '; marker retained. Check the channel and run logs before manual recovery. Automatic retry is disabled.');
+      '; marker retained. ' + (error instanceof TelegramError ? error.message + ' ' : '') +
+      'Check the channel before manual recovery. Automatic retry is disabled.');
   }
 }
 
@@ -193,6 +245,8 @@ export async function announceStories({ root = ROOT, context, config, fetcher = 
   // Validate every rendered message before reserving any edition, even in a batch.
   const messages = new Map(stories.map(story => [story.id, renderTelegramMessage(snapshot.telegramMessage, story)]));
   await published(stories, snapshot, { ...context, root }, config, fetcher, pause);
+  // Read-only checks fail before claims; wrong tokens/channel permissions need no recovery marker.
+  await checkTelegramAccess(config, fetcher);
   const sent = [];
   for (const story of stories) {
     if (sent.length) await pause(1100);
@@ -206,16 +260,24 @@ export async function announceStories({ root = ROOT, context, config, fetcher = 
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
-    const result = await announceStories({
-      context: { eventName: process.env.GITHUB_EVENT_NAME, ref: process.env.GITHUB_REF,
-        mode: process.env.ACCEPTANCE_CHECK, deployResult: process.env.DEPLOYMENT_RESULT,
-        revision: process.env.GITHUB_SHA, before: event.before,
-        pageUrl: process.env.PAGES_URL, generatedAt: process.env.PUBLISHED_GENERATED_AT },
-      config: { repository: process.env.GITHUB_REPOSITORY, githubToken: process.env.GH_TOKEN,
-        botToken: process.env.TELEGRAM_BOT_TOKEN, chatId: process.env.TELEGRAM_CHAT_ID,
-        appUrl: process.env.TELEGRAM_APP_URL, timeZone: process.env.TELEGRAM_TIME_ZONE },
-    });
-    console.log(JSON.stringify(result));
+    const args = process.argv.slice(2);
+    assert.ok(args.length === 0 || (args.length === 1 && args[0] === '--check'),
+      'Usage: node scripts/telegram-announcements.mjs [--check]');
+    if (args[0] === '--check') {
+      console.log(JSON.stringify(await checkTelegramAccess({ botToken: process.env.TELEGRAM_BOT_TOKEN,
+        chatId: process.env.TELEGRAM_CHAT_ID })));
+    } else {
+      const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
+      const result = await announceStories({
+        context: { eventName: process.env.GITHUB_EVENT_NAME, ref: process.env.GITHUB_REF,
+          mode: process.env.ACCEPTANCE_CHECK, deployResult: process.env.DEPLOYMENT_RESULT,
+          revision: process.env.GITHUB_SHA, before: event.before,
+          pageUrl: process.env.PAGES_URL, generatedAt: process.env.PUBLISHED_GENERATED_AT },
+        config: { repository: process.env.GITHUB_REPOSITORY, githubToken: process.env.GH_TOKEN,
+          botToken: process.env.TELEGRAM_BOT_TOKEN, chatId: process.env.TELEGRAM_CHAT_ID,
+          appUrl: process.env.TELEGRAM_APP_URL, timeZone: process.env.TELEGRAM_TIME_ZONE },
+      });
+      console.log(JSON.stringify(result));
+    }
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }
