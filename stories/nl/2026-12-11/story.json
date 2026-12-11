@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-11",
+  "title": "Het verbandhuis dat de chirurg vergat",
+  "description": "Gerrit Paape beschrijft deze scène tijdens de Brusselse opstand van december 1789 in zijn satirische autobiografie Mijne vrolijke wijsgeerte in mijne ballingschap (1792). Peter Altena identificeert de beschreven schietpartij in zijn editie van 1996, noot 103, vermoedelijk als de avond van 11 december 1789. De kalenderverbinding is dus een beredeneerde maar niet onafhankelijk zekere datering van de scène zelf. Het uitblijven van gewonden betreft Paapes eigen verbandpost, niet het hele oproer. De illustratie is een portret uit 1788 van Paape door Mathias de Sallieth, Rijksmuseum RP-P-1937-1342; zij toont de verteller en niet het geïmproviseerde verbandhuis. Brede papierranden zijn bijgesneden; portret, omlijsting en naamplaat zijn behouden. De publiekdomeinreproductie is verkleind en omgezet naar WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Mathias de Sallieth, Portret van Gerrit Paape, 1788. Rijksmuseum, RP-P-1937-1342. Publiek domein. Papierranden bijgesneden; verkleind tot 631 × 1000 pixels en omgezet naar WebP.",
+    "url": "https://id.rijksmuseum.nl/200249287"
+  },
+  "sources": [
+    {
+      "title": "Gerrit Paape — Mijne vrolijke wijsgeerte in mijne ballingschap (1792), twaalfde brief, pp. 141–143, editie Peter Altena (1996), noot 103, via DBNL. Bron voor de voorbereide verbandkamer, ontbrekende chirurg, benoeming van de onkundige schrijver en het uitblijven van patiënten. De datering op de avond van 11 december 1789 is volgens de editeur vermoedelijk. Zelfstandig geschreven navertelling; geen overgenomen tekst of dialoog uit de beschermde editie.",
+      "url": "https://www.dbnl.org/tekst/paap004mijn01_01/paap004mijn01_01_0020.php"
+    },
+    {
+      "title": "DBNL (KB) — Algemene gebruikersvoorwaarden: rechten op beschermde teksten en edities. Deze uitgave gebruikt zelfstandig verwoorde historische gegevens en vermeldt het karakter van Paapes herinneringen; geen herpublicatie van de webtekst of het moderne commentaar.",
+      "url": "https://www.dbnl.org/overdbnl/copyright.php"
+    },
+    {
+      "title": "Mathias de Sallieth — Portret van Gerrit Paape, 1788, ets en stippelgravure, Rijksmuseum RP-P-1937-1342. Publiek domein. Uitsnede van 1010 × 1600 pixels uit een IIIF-reproductie van 1400 × 1979 pixels; portret, omlijsting en naamplaat behouden. Verkleind tot 631 × 1000 en omgezet naar WebP.",
+      "url": "https://id.rijksmuseum.nl/200249287"
+    },
+    {
+      "title": "Rijksmuseum — open collectierecord 200249287: maker, datering en expliciete Public Domain Mark bij de digitale reproductie XeMPR; metadata CC0.",
+      "url": "https://data.rijksmuseum.nl/200249287?_profile=la-framed"
+    },
+    {
+      "title": "Rijksmuseum — informatie- en databeleid: vrij gebruik volgens de aangegeven rechtenstatus; bronvermelding gevraagd. Geen verplicht opschrift op deze publiekdomeinreproductie.",
+      "url": "https://data.rijksmuseum.nl/policy/"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0, rechtenstatus van de portretreproductie.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Wie is de dokter?",
+      "text": "Paape is een schrijver. Hij vertelt dit verhaal. In Brussel is er strijd. Een vrouw maakt een kamer klaar. Daar kunnen gewonde mensen komen. Er is verband. Maar er is geen dokter!\n\nDe vrouw vraagt Paape. Nu is hij dokter. Maar hij kan niemand behandelen. Hij heeft ook geen instrumenten. Hij wacht. Niemand komt. Zijn eerste werkdag heeft geen patiënten.",
+      "moral": "Je krijgt een nieuwe baan. Je eerste vraag: wat moet ik hier eigenlijk doen?",
+      "quiz": [
+        {
+          "question": "Wat is Paape?",
+          "options": [
+            "Een soldaat",
+            "Een schrijver",
+            "Een dokter",
+            "Een winkelier"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat ontbreekt er in de kamer?",
+          "options": [
+            "Een stoel",
+            "Een raam",
+            "Een dokter",
+            "Verband"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wie komt er voor hulp?",
+          "options": [
+            "Niemand",
+            "Een soldaat",
+            "De vrouw",
+            "Een schrijver"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "De kamer is klaar. De dokter niet.",
+      "text": "De Nederlandse schrijver Gerrit Paape verblijft in Brussel. Volgens zijn verhaal bereidt zijn gastvrouw een kamer voor gewonde mensen voor. Buiten wordt gevochten. Zij heeft verband klaargelegd en verwacht veel werk.\n\nPaape vraagt wie de gewonden gaat helpen. Niemand heeft aan een dokter gedacht. De vrouw vraagt daarom Paape om die taak te doen. Hij zegt ja. Alleen weet hij niets van het werk en heeft hij geen instrumenten.\n\nHij wacht uren, maar er komen geen gewonden. De kamer is klaar. De dokter gelukkig niet nodig.",
+      "moral": "Solliciteren zonder ervaring? Vraag voor de zekerheid ook hoeveel klanten er eigenlijk komen.",
+      "quiz": [
+        {
+          "question": "Waar verblijft Paape?",
+          "options": [
+            "In Amsterdam",
+            "In Brussel",
+            "In Gent",
+            "In Den Haag"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarom vraagt de vrouw Paape om te helpen?",
+          "options": [
+            "Hij heeft zijn instrumenten meegenomen.",
+            "Hij heeft veel gewonden behandeld.",
+            "Er is geen dokter geregeld.",
+            "Hij heeft om de baan gevraagd."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarom hoeft hij uiteindelijk niemand te behandelen?",
+          "options": [
+            "De vrouw behandelt iedereen.",
+            "Er komen geen gewonden.",
+            "Een dokter komt hem vervangen.",
+            "De gevechten zijn een oefening."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "Een schrijver wordt plotseling chirurg",
+      "text": "Tijdens de Brusselse opstand in december 1789 logeert Gerrit Paape bij een vrouw die gewonden wil opvangen. In zijn herinneringen vertelt de Nederlandse schrijver hoe zij een kamer en verband klaarmaakt. Er wordt buiten geschoten. Alles lijkt geregeld, totdat hij vraagt wie de patiënten zal behandelen.\n\nAan een chirurg heeft niemand gedacht. De gastvrouw biedt Paape de taak aan. Hij stemt toe, hoewel hij niets van chirurgie weet en geen medische instrumenten heeft.\n\nPaape wacht terwijl de schoten doorgaan. Toch komen er geen patiënten naar zijn kamer. De schrijver heeft een nieuwe functie gekregen, maar zijn gebrek aan kennis blijft gelukkig zonder gevolgen.",
+      "moral": "Een functietitel staat mooi op je visitekaartje. Zorg alleen dat niemand vraagt om een demonstratie.",
+      "quiz": [
+        {
+          "question": "Waarvoor richt de gastvrouw een kamer in?",
+          "options": [
+            "Voor gewonde mensen",
+            "Voor schrijvers uit Nederland",
+            "Voor een vergadering",
+            "Voor soldaten die willen slapen"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat maakt Paapes benoeming vreemd?",
+          "options": [
+            "Hij heeft te veel ander werk.",
+            "Hij kent de gastvrouw niet.",
+            "Hij weet niets van chirurgie.",
+            "Hij spreekt geen Nederlands."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat gebeurt er na zijn benoeming?",
+          "options": [
+            "Hij behandelt meerdere patiënten.",
+            "Hij koopt medische instrumenten.",
+            "Hij laat de gastvrouw helpen.",
+            "Hij wacht zonder patiënten te ontvangen."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "De chirurg kwam met de kamer mee",
+      "text": "Tijdens de Brusselse opstand van december 1789 bereidt Paapes gastvrouw haar voorkamer voor op gewonden. Verband ligt klaar; buiten wordt geschoten. De Nederlandse schrijver beschrijft in zijn herinneringen hoe hij naar de verantwoordelijke chirurg vraagt.\n\nDie blijkt te ontbreken. Niemand heeft eraan gedacht iemand te regelen die werkelijk kan behandelen. De oplossing is verrassend eenvoudig: de gastvrouw vraagt het haar logé. Paape accepteert de benoeming zonder medische kennis of instrumenten. De kamer heeft nu een chirurg, al heeft die chirurg nog niets geleerd.\n\nUrenlang wacht hij op patiënten. Er verschijnt niemand bij zijn verbandpost. Zo eindigt zijn plotselinge medische loopbaan zonder behandeling: de beschikbare verbanden blijven ongebruikt en zijn onkunde hoeft zich niet te bewijzen.",
+      "moral": "Een vacature snel ingevuld: uitstekend. Plan de kennismaking met het vak ná de eerste patiënt, dan blijft de agenda lekker flexibel.",
+      "quiz": [
+        {
+          "question": "Wat ontdekt Paape door zijn vraag?",
+          "options": [
+            "De verbanden zijn verdwenen.",
+            "Er is geen chirurg geregeld.",
+            "De kamer is te klein.",
+            "De gewonden zijn al behandeld."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarop berust het verhaal over de benoeming?",
+          "options": [
+            "Een medisch diploma",
+            "Een ziekenhuisregister",
+            "Paapes eigen herinneringen",
+            "Een verslag van een patiënt"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat is de afloop bij zijn verbandpost?",
+          "options": [
+            "Een echte chirurg neemt zijn werk over.",
+            "Hij behandelt alleen lichte verwondingen.",
+            "De gastvrouw koopt instrumenten.",
+            "Er komen geen patiënten."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Medische kennis: later aan te vullen",
+      "text": "Een verbandpost vraagt om ruimte, materiaal en iemand die patiënten kan behandelen. In Paapes verslag van de Brusselse opstand van december 1789 komen de eerste twee onderdelen keurig aan bod. Zijn gastvrouw richt een kamer in en legt verband klaar, terwijl buiten de schoten klinken.\n\nPas wanneer de Nederlandse schrijver naar de chirurg vraagt, blijkt dat niemand die heeft geregeld. De gastvrouw lost de personeelskwestie ter plekke op: zij biedt haar logé de functie aan. Paape neemt haar voorstel aan, hoewel hij volgens zijn eigen beschrijving geen chirurgische kennis of medische instrumenten bezit. De benoeming is afgerond; de bekwaamheid moet kennelijk nog volgen.\n\nHij wacht vervolgens uren op gewonden, maar in zijn kamer verschijnt geen patiënt. Daardoor blijft de benoeming zonder medische gevolgen. Niet een geslaagde behandeling, maar een lege wachtkamer vormt het gelukkige einde van deze onverwachte carrière.",
+      "moral": "Bij de volgende vacature volstaat voortaan één eis: aanwezig zijn. De overige kwalificaties parkeren we bij de langetermijnstrategie.",
+      "quiz": [
+        {
+          "question": "Welk essentieel onderdeel ontbreekt aanvankelijk?",
+          "options": [
+            "Een ruimte voor gewonden",
+            "Iemand met medische deskundigheid",
+            "Materiaal om te verbinden",
+            "Een aanwezige gastvrouw"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat betekent de opmerking dat de bekwaamheid nog moet volgen?",
+          "options": [
+            "Paape leert eerst van een ervaren chirurg.",
+            "Zijn benoeming gaat vooraf aan iedere medische scholing.",
+            "Hij kent alleen de moderne technieken.",
+            "Zijn gastvrouw heeft hem al opgeleid."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welke conclusie ondersteunt het verhaal?",
+          "options": [
+            "Bij Paapes eigen verbandpost verschijnt niemand voor behandeling.",
+            "De hele opstand verloopt zonder gewonden.",
+            "Paape behaalt een medisch diploma.",
+            "De gevechten blijken een toneelstuk."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+}

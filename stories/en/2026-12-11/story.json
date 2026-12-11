@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-11",
+  "title": "The Goose That Was Not Meat",
+  "description": "The calendar connection is the medieval Advent fasting season before Christmas, which contains 11 December. This is a seasonal account of fasting diet and its disputed exceptions, not a claim that a particular goose dinner occurred on 11 December. Bridget Ann Henisch discusses Advent as a major fasting season and barnacle geese as a supposed dietary exception in chapter 3 of Fast and Feast (1976). Gerald of Wales, writing about Ireland around 1188, reports that some churchmen ate these birds during fasts because their supposed origin meant they were not born of flesh. The origin story is a legend, not biology; it did not establish a universal Church exemption. The later illustration, from a work by Ulisse Aldrovandi published in 1606, shows a related tree version of the legend, rather than a meal or Gerald’s observation. The digital reproduction is credited to Wellcome Collection under CC BY 4.0; the full composition is retained, resized and converted to WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Unknown engraver, illustration in Ulisse Aldrovandi, De reliquis animalibus exanguibus libri quatuor (1606): barnacle geese emerging from shells. Wellcome Collection, M0005645; photographic reproduction dated September 1938 in the catalogue. Digital image CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Full composition retained; resized to 765 × 1000 pixels and converted to WebP.",
+    "url": "https://wellcomecollection.org/works/qcg9hr3w"
+  },
+  "sources": [
+    {
+      "title": "Gerald of Wales — Topographia Hibernica, c. 1188, excerpt via Fordham University, Internet Medieval Sourcebook: the driftwood-and-shell origin legend and reported fasting practice among some Irish churchmen. Facts and reported beliefs independently narrated; no quotation or adaptation of the electronic translation, whose reuse conditions are limited.",
+      "url": "https://sourcebooks.fordham.edu/source/1188geraldwales-barnacle.asp"
+    },
+    {
+      "title": "Bridget Ann Henisch — Fast and Feast: Food in Medieval Society (Pennsylvania State University Press, 1976), chapter 3, publisher’s sample: Advent fasting, the barnacle-goose exception and disagreements about its origin. Independently written account of historical practices; no copied or translated passages from the protected book.",
+      "url": "https://www.psupress.org/books/titles/0-271-00424-X.html"
+    },
+    {
+      "title": "Wellcome Collection — M0005645: Barnacle Geese: being born then swimming away, 1606. Unknown engraver, illustration from Ulisse Aldrovandi, De reliquis animalibus exanguibus libri quatuor (1606). Catalogue describes the photographic glass-plate reproduction as September 1938, reference WT/D/1/20/1/46/57. The M0005645 digital image is CC BY 4.0. Full composition retained; resized from the downloaded 1201 × 1570 image to 765 × 1000 pixels and converted to WebP.",
+      "url": "https://wellcomecollection.org/works/qcg9hr3w"
+    },
+    {
+      "title": "Wellcome Collection catalogue API — expanded record: original publication, photograph date, image number and specific CC BY 4.0 licence for the M0005645 image endpoint, distinct from the separate public-domain digitisation.",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works/qcg9hr3w?include=items,production,identifiers,notes"
+    },
+    {
+      "title": "Creative Commons — Attribution 4.0 International: licence for the Wellcome Collection digital image. Credit, source and modification notices are supplied below the image and in these source records; no on-image credit is required.",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "A bird for a fast day",
+      "text": "Some people do not eat meat on fast days. But some Irish churchmen eat a goose. Why?\n\nAn old legend says these geese grow in shells on wood. They do not come from eggs, says the story. So the men say the birds are not meat. They can eat them!\n\nThe goose stays on the plate. The meat rule stays too.",
+      "moral": "No sweets today? Call your cake a salad. The cake will not argue.",
+      "quiz": [
+        {
+          "question": "What do some Irish churchmen eat?",
+          "options": [
+            "A goose",
+            "A sheep",
+            "A chicken",
+            "A pig"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Where do the geese grow in the legend?",
+          "options": [
+            "In nests",
+            "In eggs",
+            "In shells on wood",
+            "In grass"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Why do the men say they can eat the birds?",
+          "options": [
+            "They eat only a small piece.",
+            "They say the birds are not meat.",
+            "They are not fasting that day.",
+            "They have no other food."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A1": {
+      "title": "The goose gets a different label",
+      "text": "On medieval fast days, people avoid meat. But some Irish churchmen still eat barnacle geese. Gerald of Wales writes about this strange choice.\n\nThere is a legend about these birds. It says they grow inside shells on wet wood. Later, the birds come out and fly away. They do not hatch from eggs in this story.\n\nThe churchmen use this idea to explain their meal. The birds are not born from flesh, so they are not meat, they say. Their fast now includes a goose.",
+      "moral": "Your diet forbids cake. Change its name to birthday bread and ask the scales to cooperate.",
+      "quiz": [
+        {
+          "question": "Who reports the churchmen’s choice?",
+          "options": [
+            "A cook in London",
+            "Gerald of Wales",
+            "A goose seller",
+            "An Irish king"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What happens to the birds in the legend?",
+          "options": [
+            "They hatch in nests on the shore.",
+            "They turn into shells after flying.",
+            "They grow in shells and then fly away.",
+            "They live inside eggs under water."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What explanation do the churchmen give?",
+          "options": [
+            "These birds are not born from flesh.",
+            "Only young birds are forbidden.",
+            "The meal is outside the fasting period.",
+            "The birds have already been blessed."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A2": {
+      "title": "The fasting menu has feathers",
+      "text": "Medieval fasting could mean giving up meat. Yet Gerald of Wales reported around 1188 that some Irish churchmen ate barnacle geese during fasts. Their explanation depended on a legend about the birds’ unusual beginning.\n\nThe story claimed that the geese developed inside shells attached to wet wood. Once their feathers grew, they could leave and fly away. Since they were supposedly not born from flesh, the diners argued that they did not count as meat.\n\nThe rule remained in place, and the birds remained on the menu. A different explanation of where dinner came from made the same dinner acceptable to them.",
+      "moral": "A new name can rescue your dessert from a diet. It rarely rescues your trousers from the result.",
+      "quiz": [
+        {
+          "question": "When did Gerald report this practice?",
+          "options": [
+            "Around 1088",
+            "Around 1288",
+            "Around 1188",
+            "Around 1388"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Which belief supports the diners’ argument?",
+          "options": [
+            "The geese are too small to count as meat.",
+            "The geese grow from shells instead of being born from flesh.",
+            "The geese live only in fresh water.",
+            "The geese are eaten without cooking."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What changes in the diners’ explanation?",
+          "options": [
+            "The origin used to classify the food",
+            "The fasting rule for everyone",
+            "The species of bird on the plate",
+            "The time of the meal"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": "A dietary exception grows on wood",
+      "text": "For some medieval diners, obeying a meat restriction depended on how dinner was classified. Gerald of Wales reported around 1188 that certain Irish churchmen ate barnacle geese during fasts.\n\nTheir reasoning came from a legend: these geese supposedly developed in shells attached to driftwood. They emerged with feathers and eventually flew away. If the birds were not born from flesh, the argument went, their flesh need not count as meat.\n\nThe fast therefore continued with a bird on the plate. The supposed origin of the animal had done the work of changing its dietary category. This was a contested practice among some diners, rather than a universal Church permission to include roast goose whenever meat was forbidden.",
+      "moral": "Expenses rejected as lunch? Try “nutritional infrastructure”. The receipt will still smell of roast goose.",
+      "quiz": [
+        {
+          "question": "What does Gerald report?",
+          "options": [
+            "Every church allowed goose during fasts.",
+            "Some Irish churchmen ate barnacle geese during fasts.",
+            "All birds were treated as fish.",
+            "Fasting rules had been abolished."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What role does the legend play?",
+          "options": [
+            "It provides a claimed origin that supports a dietary exception.",
+            "It proves that the birds really grow from shells.",
+            "It establishes the date of a particular meal.",
+            "It gives a recipe for cooking the birds."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "How widespread is the permission described in the text?",
+          "options": [
+            "It applies to all Christians.",
+            "It is a universal Church ruling.",
+            "It is a contested practice among some diners.",
+            "It applies only to visiting kings."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": "The meat ban meets creative natural history",
+      "text": "A prohibition can remain formally intact while dinner escapes its categories. Around 1188, Gerald of Wales reported that some Irish churchmen ate barnacle geese during fasts, when meat was normally excluded. Their justification relied on an extraordinary account of the birds’ origins.\n\nAccording to the legend, the geese developed inside shells clinging to driftwood. Once feathered, they emerged and flew away. Because these birds were supposedly not born from flesh, the diners could argue that eating them did not amount to eating meat. The disputed natural history thus produced a useful dietary exception.\n\nNobody needed to remove the bird from the plate or openly abandon the rule. The classification absorbed the difficulty instead. Yet this was neither sound biology nor a universal Church exemption: it was a reported practice among particular churchmen who found the legendary origin compatible with their fasting menu.",
+      "moral": "Compliance can be very hungry work. Fortunately, the department has classified its banquet as a working definition.",
+      "quiz": [
+        {
+          "question": "How does the diners’ argument preserve the meat restriction?",
+          "options": [
+            "It changes the claimed category of the bird rather than openly cancelling the rule.",
+            "It limits everyone to a single meal each week.",
+            "It proves that barnacle geese contain no flesh.",
+            "It declares every fasting day a feast day."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Which statement describes the evidence accurately?",
+          "options": [
+            "Gerald gives independent biological proof of the birds’ origins.",
+            "The origin is legendary, while the dining practice is reported by Gerald.",
+            "A universal Church decree authorizes every goose dinner.",
+            "The account dates a particular meal to 11 December."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What supposed feature makes the birds exceptional?",
+          "options": [
+            "They cannot fly.",
+            "They never develop feathers.",
+            "They emerge from shells on driftwood rather than being born from flesh.",
+            "They are cooked without any animal fat."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  }
+}
