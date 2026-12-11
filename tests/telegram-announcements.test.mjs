@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { seed, addStory, writeJson, telegramMessage } from './fixtures.mjs';
 import { build, jsonFile } from '../scripts/generate-manifest.mjs';
-import { announceStories, localDate, renderTelegramMessage, checkTelegramAccess, sendTelegramTest } from '../scripts/telegram-announcements.mjs';
+import { announceStories, localDate, renderTelegramMessage, renderTelegramAnnouncement, checkTelegramAccess, sendTelegramTest } from '../scripts/telegram-announcements.mjs';
 import { validateTelegramMessage } from '../scripts/validate.mjs';
 
 const config = { repository: 'example/content', githubToken: 'example-github-token',
@@ -54,8 +54,8 @@ async function setup(t) {
       assert.equal(url.pathname, '/repos/example/content/git/refs');
       const { ref, sha } = JSON.parse(options.body);
       if (state.recordFailure) { state.refs.set(ref, sha); throw new Error('lost marker response'); }
-      if (state.claimFailure && ref.includes('/stories/')) return json({}, 403);
-      if (state.race && ref.includes('/stories/')) { state.refs.set(ref, sha); return json({}, 422); }
+      if (state.claimFailure && ref.includes('/days/')) return json({}, 403);
+      if (state.race && ref.includes('/days/')) { state.refs.set(ref, sha); return json({}, 422); }
       if (state.refs.has(ref)) return json({}, 422);
       state.refs.set(ref, sha);
       return json({ ref }, 201);
@@ -69,7 +69,7 @@ async function setup(t) {
         result: { user: { id: 123 }, status: 'administrator', can_post_messages: true } });
       assert.equal(method, 'sendMessage');
       // A claim must be durable before any attempt to send.
-      assert.ok([...state.refs.keys()].some(key => key.includes('/stories/')));
+      assert.ok([...state.refs.keys()].some(key => key.includes('/days/')));
       const payload = JSON.parse(options.body);
       state.messages.push(payload);
       if (state.telegramFailure || state.telegramFailureIndex === state.messages.length) {
@@ -117,7 +117,7 @@ test('first activation baselines the archive without Pages requests or Telegram 
 test('new deployed edition posts once and a fresh invocation on a rerun does not duplicate it', async t => {
   const { state, publish, invoke } = await setup(t);
   await publish();
-  assert.deepEqual((await invoke()).sent.map(value => value.id), ['en/2026-12-09']);
+  assert.deepEqual((await invoke()).sent, [{ id: '2026-12-09', stories: ['en/2026-12-09'], messageId: 1 }]);
   assert.equal(state.messages.length, 1);
   assert.equal(state.messages[0].chat_id, config.chatId);
   assert.equal(state.messages[0].reply_markup.inline_keyboard[0][0].url, config.appUrl);
@@ -167,8 +167,9 @@ test('disabled and future editions are excluded; they can be announced on a late
   assert.equal((await invoke()).sent.length, 0);
   await publish(async () => writeJson(join(root, 'stories/en/language.json'), { code: 'en', name: 'English', enabled: true }));
   const result = await invoke({ now: new Date('2026-12-10T12:00:00Z') });
-  assert.deepEqual(result.sent.map(value => value.id), ['en/2026-12-09', 'nl/2026-12-10']);
-  assert.equal(state.messages.length, 2);
+  assert.deepEqual(result.sent, [{ id: '2026-12-10', stories: ['nl/2026-12-10'], messageId: 1 }]);
+  assert.equal(state.messages.length, 1);
+  assert.ok(!state.messages[0].text.includes('2026-12-09'));
 });
 
 test('editing or removing an old edition is not a new story announcement', async t => {
@@ -265,27 +266,28 @@ test('Telegram rejection is not retried and does not print Telegram error bodies
   assert.equal(state.messages.length, 1);
 });
 
-test('partial delivery preserves earlier and uncertain claims while later unclaimed stories can resume', async t => {
+test('one daily message includes current languages, omits yesterday, and never retries a failed batch', async t => {
   const { root, state, publish, invoke } = await setup(t);
   await publish(async () => {
     await addStory(root, 'en', '2026-12-09');
     await addStory(root, 'en', '2026-12-10');
     await addStory(root, 'nl', '2026-12-09');
   });
-  state.telegramFailureIndex = 2;
+  state.telegramFailureIndex = 1;
   const now = new Date('2026-12-10T12:00:00Z');
-  await assert.rejects(invoke({ now }), /en\/2026-12-10/);
-  assert.equal(state.messages.length, 2);
+  await assert.rejects(invoke({ now }), /days\/2026-12-10/);
+  assert.equal(state.messages.length, 1);
+  assert.ok(!state.messages[0].text.includes('2026-12-09'));
   state.telegramFailureIndex = null;
-  assert.deepEqual((await invoke({ now })).sent.map(value => value.id), ['nl/2026-12-09']);
-  assert.equal(state.messages.length, 3);
+  assert.equal((await invoke({ now })).sent.length, 0);
+  assert.equal(state.messages.length, 1);
   assert.equal((await invoke({ now })).sent.length, 0);
 });
 
 test('message configuration validates version, required fields and supported placeholders', () => {
   validateTelegramMessage(telegramMessage);
   validateTelegramMessage({ schemaVersion: 1, messageTemplate: 'New story!', buttonLabel: 'Open' });
-  for (const invalid of [null, [], { ...telegramMessage, schemaVersion: 2 },
+  for (const invalid of [null, [], { ...telegramMessage, schemaVersion: 3 },
     { ...telegramMessage, messageTemplate: undefined }, { ...telegramMessage, messageTemplate: '   ' },
     { ...telegramMessage, messageTemplate: 123 }, { ...telegramMessage, buttonLabel: '' },
     { ...telegramMessage, buttonLabel: false }, { ...telegramMessage, messageTemplate: '{unknown}' },
@@ -304,8 +306,8 @@ test('message templates preserve newlines and substitute content once as plain t
 });
 
 test('expanded messages exceeding the send limit are rejected before dispatch', () => {
-  assert.throws(() => renderTelegramMessage({ ...telegramMessage, messageTemplate: '{title}'.repeat(17) },
-    { name: 'English', date: '2026-12-09', value: { title: 'x'.repeat(250) } }), /Rendered Telegram message/);
+  assert.throws(() => renderTelegramMessage({ ...telegramMessage, messageTemplate: '{date}'.repeat(500) + '{languages}' },
+    { name: 'English', date: '2026-12-09', value: { language: 'en', title: 'Not used by compact messages' } }), /Rendered Telegram message/);
 });
 
 test('editing message configuration changes the sent text and button without script changes', async t => {
@@ -334,10 +336,7 @@ test('invalid configuration and oversized rendered text fail without claiming an
   await writeJson(join(root, 'config/telegram.json'), { ...telegramMessage, messageTemplate: '{typo}' });
   await assert.rejects(invoke(), /config\/telegram.json/);
   assert.equal(state.calls.length, 0);
-  const story = await jsonFile(join(root, 'stories/en/2026-12-09/story.json'));
-  story.title = 'x'.repeat(250);
-  await writeJson(join(root, 'stories/en/2026-12-09/story.json'), story);
-  await writeJson(join(root, 'config/telegram.json'), { ...telegramMessage, messageTemplate: '{title}'.repeat(17) });
+  await writeJson(join(root, 'config/telegram.json'), { ...telegramMessage, messageTemplate: '{date}'.repeat(500) + '{languages}' });
   await assert.rejects(invoke(), /Rendered Telegram message/);
   assert.equal(state.refs.size, 1);
   assert.equal(state.messages.length, 0);
@@ -429,4 +428,102 @@ test('rerunning an existing workflow cannot send the test again', () => {
   });
   assert.equal(result.status, 1);
   assert.match(result.stderr, /rerunning a job will not resend/);
+});
+
+const dailyTemplate = {
+  schemaVersion: 2, messageTemplate: 'Today’s stories · {date}\nNew stories are ready to read. ({languages})',
+  buttonLabel: 'Read stories',
+};
+
+test('compact schema needs no row template and rejects obsolete fields or detailed placeholders', () => {
+  validateTelegramMessage(dailyTemplate);
+  assert.deepEqual(Object.keys(dailyTemplate).sort(), ['buttonLabel', 'messageTemplate', 'schemaVersion']);
+  for (const invalid of [
+    { ...dailyTemplate, schemaVersion: 3 }, { ...dailyTemplate, storyTemplate: undefined },
+    { ...dailyTemplate, storyTemplate: '{languageName}: {title}' },
+    { ...dailyTemplate, messageTemplate: '{stories}' }, { ...dailyTemplate, messageTemplate: '{title}' },
+    { ...dailyTemplate, messageTemplate: '{languageName}' }, { ...dailyTemplate, messageTemplate: 'No languages here' },
+  ]) assert.throws(() => validateTelegramMessage(invalid));
+  const stories = [
+    { date: '2026-12-11', name: 'English', value: { language: 'en', title: 'TODAY EN {date}' } },
+    { date: '2026-12-11', name: 'Nederlands', value: { language: 'nl', title: 'TODAY NL' } },
+  ];
+  const rendered = renderTelegramAnnouncement(dailyTemplate, stories, '2026-12-11');
+  assert.equal(rendered.text, 'Today’s stories · 2026-12-11\nNew stories are ready to read. (EN, NL)');
+  assert.equal(renderTelegramAnnouncement(dailyTemplate, stories.map(story => ({ date: story.date,
+    value: { language: story.value.language } })), '2026-12-11').text, rendered.text);
+  assert.throws(() => renderTelegramAnnouncement(dailyTemplate, [stories[0], { ...stories[1], date: '2026-12-10' }], '2026-12-11'), /only stories for its date/);
+});
+
+test('yesterday backlog and two new language editions produce one current-day post; later same-day edits do not add another', async t => {
+  const { root, state, context, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'nl', '2026-12-08'); // Unclaimed yesterday's edition: never announce it today.
+    await addStory(root, 'en', '2026-12-09');
+    await addStory(root, 'nl', '2026-12-09');
+    for (const [code, title] of [['en', 'TODAY EN'], ['nl', 'TODAY NL']]) {
+      const path = join(root, 'stories', code, '2026-12-09/story.json');
+      await writeJson(path, { ...await jsonFile(path), title });
+    }
+    await writeJson(join(root, 'config/telegram.json'), dailyTemplate);
+  });
+  const result = await invoke();
+  assert.equal(result.sent.length, 1);
+  assert.deepEqual(result.sent[0].stories, ['en/2026-12-09', 'nl/2026-12-09']);
+  assert.equal(state.messages.length, 1);
+  assert.equal(state.messages[0].text, 'Today’s stories · 2026-12-09\nNew stories are ready to read. (EN, NL)');
+  assert.ok(!state.messages[0].text.includes('2026-12-08'));
+  assert.equal(state.refs.size, 2); // Baseline and one daily claim, no per-edition writes.
+  await invoke();
+  await publish(async () => {
+    const path = join(root, 'stories/nl/2026-12-09/story.json');
+    await writeJson(path, { ...await jsonFile(path), title: 'Corrected today title' });
+  });
+  assert.equal((await invoke()).sent.length, 0);
+  assert.equal(state.messages.length, 1);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-10');
+    await addStory(root, 'nl', '2026-12-10');
+  });
+  assert.equal((await invoke({ now: new Date('2026-12-10T12:00:00Z') })).sent.length, 1);
+  assert.equal(state.messages.length, 2);
+  assert.ok(!state.messages[1].text.includes('2026-12-09'));
+  assert.ok(context.revision);
+});
+
+test('old per-story claims suppress regrouping the same day during migration', async t => {
+  const { root, state, context, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-09');
+    await addStory(root, 'nl', '2026-12-09');
+  });
+  const prefix = [...state.refs.keys()][0].replace(/baseline$/, '');
+  state.refs.set(prefix + 'stories/en/2026-12-09', context.revision);
+  assert.equal((await invoke()).skipped, 'legacy announcement already reserved for this date');
+  assert.equal(state.messages.length, 0);
+  assert.equal(state.refs.size, 2);
+});
+
+test('compact daily template lists dynamic language codes once without flags or story titles', () => {
+  const message = { ...dailyTemplate, messageTemplate: 'Today’s stories · {date}\nNew stories are ready to read. ({languages})' };
+  const stories = ['nl', 'en', 'fr', 'nl'].map(code => ({ name: code, date: '2026-12-11',
+    value: { language: code, title: 'TITLE MUST NOT APPEAR' } }));
+  const rendered = renderTelegramAnnouncement(message, stories, '2026-12-11');
+  assert.equal(rendered.text, 'Today’s stories · 2026-12-11\nNew stories are ready to read. (EN, FR, NL)');
+  assert.equal(rendered.buttonLabel, 'Read stories');
+  assert.throws(() => renderTelegramAnnouncement(message, [{ ...stories[0], value: { language: 'zz', title: 'Invalid language fixture' } }], '2026-12-11'), /ISO 639-1/);
+});
+
+test('compact configuration sends a single current-date language summary', async t => {
+  const { root, state, publish, invoke } = await setup(t);
+  await publish(async () => {
+    await addStory(root, 'en', '2026-12-09');
+    await addStory(root, 'nl', '2026-12-09');
+    await addStory(root, 'nl', '2026-12-08');
+    await writeJson(join(root, 'config/telegram.json'), { ...dailyTemplate,
+      messageTemplate: 'Today’s stories · {date}\nNew stories are ready to read. ({languages})' });
+  });
+  assert.equal((await invoke()).sent.length, 1);
+  assert.equal(state.messages[0].text, 'Today’s stories · 2026-12-09\nNew stories are ready to read. (EN, NL)');
+  assert.equal(state.messages[0].reply_markup.inline_keyboard[0][0].text, 'Read stories');
 });

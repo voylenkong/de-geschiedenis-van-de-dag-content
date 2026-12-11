@@ -95,16 +95,20 @@ it records observed headers and durations. It does not deploy or configure heade
 ## Optional Telegram announcements
 
 After successful normal main push deployments, the optional announcement job can
-post newly published stories to a channel. It verifies Pages content, skips docs-only
+post one daily message containing only that date's newly published stories. It verifies Pages content, skips docs-only
 changes and manual acceptance/restoration runs, and prevents duplicate sends using
-durable channel/edition markers. First activation baselines the existing archive
+durable channel/date markers. First activation baselines the existing archive
 without sending old stories. No secrets or announcement state are published on Pages.
 
 Configure the bot/channel secrets and app URL/time zone, then enable the repository
 variable as described in [Telegram setup and recovery](docs/TELEGRAM_ANNOUNCEMENTS.md).
-Edit [config/telegram.json](config/telegram.json) to change the post's messageTemplate
-and buttonLabel. Available placeholders are {languageName}, {date} and {title}; use
-JSON \n escapes for newlines. This publishing-only file is validated but excluded
+Edit [config/telegram.json](config/telegram.json) to change messageTemplate and
+buttonLabel. These are the only settings besides schemaVersion. Version 2 supports
+{date} and required {languages}, without flags, titles or per-story templates;
+use JSON \n escapes for newlines.
+Previous dates are never caught up in today's announcement. A daily claim prevents
+reruns and later same-day publications from adding another post. Legacy per-story
+claims remain respected. This publishing-only file is validated but excluded
 from Pages output. Template-only changes apply to future posts without sending one.
 An uncertain send is not retried automatically: preserving its marker prevents
 duplicates but may require checking the channel for a missing post. Local tests

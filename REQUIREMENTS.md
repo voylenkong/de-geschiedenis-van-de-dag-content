@@ -1,6 +1,6 @@
 # History of the Day — Content Repository requirements
 
-Last updated: 9 December 2026.
+Last updated: 11 December 2026.
 
 ## 1. Scope
 
@@ -335,34 +335,46 @@ a Content Repository acceptance check. Mini App implementation is not required h
   deployments must not announce. Enablement is explicit repository configuration.
 - First activation records the currently deployed active-language archive as its
   baseline, without backfilling posts. This baseline includes editions first
-  deployed in that activation run. Later content-changing deployments announce
-  eligible editions outside that baseline that have no persistent claim.
-- An edition's identity is language/date. Corrections, image replacements, removals,
-  reintroductions of claimed editions and workflow reruns do not create new identities.
+  deployed in that activation run. Later content-changing deployments may announce
+  that day's editions outside the baseline, grouped into at most one channel message
+  per date. This supersedes per-edition sends and backlog catch-up as of 11 December.
+- The daily announcement identity is the configured channel/date. Corrections,
+  image replacements, removals, new languages later in the day and workflow reruns
+  do not generate another post once that date has been reserved.
   Documentation/configuration-only pushes must not post, including delayed backlog.
-- Only active-language editions no later than today in the configured publication
-  time zone are eligible. There is no scheduler; future/unannounced eligible editions
-  may be announced on a subsequent content-changing normal deployment.
+- Only active-language editions whose date equals today in the configured publication
+  time zone are eligible. Never include missed earlier dates, including after a failed
+  send. There is no scheduler; future editions require a content-changing deployment
+  on their own date. Later same-day editions do not trigger extra posts or edits.
 - Verify the exact deployed manifest generation/catalog and candidate story/image
   bytes over ordinary Pages URLs before claiming or posting. Bounded read-only
   retries permit CDN propagation; verification failure sends nothing.
-- Publish one plain-text channel post per edition using config/telegram.json
-  (independent schemaVersion 1, required nonempty messageTemplate and buttonLabel).
-  The template supports only {languageName}, {date} and {title}, substituted once
-  as data. The default retains language/date/title and the Read stories button.
+- Publish one plain-text daily channel post using config/telegram.json. Version 2
+  contains only schemaVersion, nonempty messageTemplate and nonempty buttonLabel.
+  messageTemplate supports {date} and required {languages}. {languages} is generated
+  from included stories as sorted unique uppercase ISO codes. All substitution is
+  single-pass data insertion. Per-story template fields and detailed-list placeholders
+  are rejected in version 2. The default includes
+  one date header, "New stories are ready to read. (EN, NL)" with dynamic codes,
+  and one Read stories button. Do not include flags or titles in compact posts.
+  Keep transitional version 1 support by rendering its per-story template for each
+  current-date edition inside a single message; do not silently rewrite custom wording.
   Unknown or malformed placeholders fail validation. The template and rendered
   message must not exceed 4096 characters; render every candidate before reserving
-  any send claim. The label is literal text and the button URL remains the configured
+  the single daily send claim. The label is literal text and the button URL remains the configured
   HTTPS application URL. No executable expressions or markup modes are added.
 - Validate this publishing-only configuration in validate/build and before sending,
   including when notifications are disabled. Exclude it from public Pages output.
   Editing only its text/label changes future messages without triggering or
   duplicating a post. Public story/app/manifest contracts remain unchanged.
 - Persist claims outside public assets using atomic repository Git references,
-  scoped to channel and edition. Reserve before Telegram dispatch, with no automatic
+  scoped to channel and date. Reserve before Telegram dispatch, with no automatic
   Telegram retry. This is at-most-once dispatch, not exactly-once delivery: interruption
   after reservation or an uncertain response can leave a missing message, requiring
-  manual reconciliation. Never automatically delete a claim to retry a send.
+  manual reconciliation. Never automatically delete a claim to retry a send. Preserve
+  old per-edition tags: any old claim for the current date suppresses regrouping that
+  date, preventing duplicate sends during migration. Do not edit existing channel
+  posts as part of automatic migration.
 - Secrets stay in GitHub Actions secrets; only the announcement job gets repository
   write permission for its markers. Build/deploy permissions and main protection
   remain intact. Notification failure does not roll back a successful publication.

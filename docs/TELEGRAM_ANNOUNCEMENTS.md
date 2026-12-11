@@ -1,7 +1,8 @@
 # Telegram announcements after publication
 
-This optional publishing feature posts one message per newly published language/date
-edition after a successful normal main push deployment. It does not implement the
+This optional publishing feature posts at most one message per day, listing that
+date's newly published active-language stories after a successful normal main push
+deployment. Previous dates are never included. It does not implement the
 Telegram Mini App or alter story/config/manifest schemas. It uses standard Node.js
 APIs and GitHub's built-in workflow token; no external database or npm package is needed.
 
@@ -32,7 +33,7 @@ APIs and GitHub's built-in workflow token; no external database or npm package i
    archive as its baseline and sends no messages. Do this before adding stories you
    want announced. Rerunning that first activation commit also sends nothing.
 5. On the next content-changing normal push, verify the announce job and the channel.
-   New eligible editions should each produce one title/date/language message with
+   Today's eligible editions should produce one combined title/date/language message with
    a Read stories button. This is the live acceptance step; mocked tests are not
    proof of bot permissions, successful sending or GitHub token permissions.
 
@@ -47,22 +48,39 @@ Edit [config/telegram.json](../config/telegram.json) through your normal PR work
 
 ```json
 {
-  "schemaVersion": 1,
-  "messageTemplate": "{languageName} · {date}\n{title}\n\nA new story is ready to read.",
+  "schemaVersion": 2,
+  "messageTemplate": "Today’s stories · {date}\nNew stories are ready to read. ({languages})",
   "buttonLabel": "Read stories"
 }
 ```
 
-messageTemplate and buttonLabel are required nonempty strings. Use `\n` for line
-breaks inside the JSON string. Supported template placeholders are `{languageName}`,
-`{date}` (YYYY-MM-DD) and `{title}` (the edition's overall title). They can be
-reordered, repeated or omitted. Braces are reserved for these exact placeholders;
-unknown/unclosed placeholders fail validation. No expressions or executable code
+Version 2 contains only schemaVersion, nonempty messageTemplate and nonempty
+buttonLabel. Use `\n` for line breaks. messageTemplate supports `{date}` (YYYY-MM-DD)
+and required `{languages}`.
+`{languages}` automatically lists the included editions' unique uppercase ISO codes,
+sorted alphabetically, for example EN, NL. No country flags or story titles appear
+in the default message, so more languages do not create long lists of titles.
+Braces are reserved for these exact placeholders; unknown/unclosed placeholders
+fail validation. Obsolete per-story fields and detailed-list placeholders are rejected
+in version 2. No expressions or executable code
 are supported. The label is literal text, without placeholder substitution.
 
-All output remains plain text: HTML and Markdown are not interpreted. Story values
-are substituted once, with title/language whitespace normalized and each limited
-to 250 characters. The template and rendered message must fit the 4096-character
+Default example (the button remains a separate inline button):
+
+```text
+Today’s stories · 2026-12-11
+New stories are ready to read. (EN, NL)
+```
+
+Existing version 1 files remain supported: their original per-edition messageTemplate
+is rendered once per current-date story and joined inside a single Telegram message.
+Use version 2 for compact notifications without story titles or language-name rows.
+Only this publishing-only configuration gains version 2; public content schemas do not change.
+
+All output remains plain text: HTML and Markdown are not interpreted. Version 2
+uses only the date and validated language codes, substituted once. Legacy version 1
+normalizes and limits title/language text to 250 characters per value.
+The template and rendered message must fit the 4096-character
 limit. Every candidate message is rendered and validated before any send claim.
 buttonLabel changes the inline button text; its destination still comes from the
 TELEGRAM_APP_URL repository variable.
@@ -76,20 +94,19 @@ updates future post wording without sending a post or resending earlier editions
 
 ## What counts as new
 
-The identity is language/date, independent of title, level, image filename and Git
+The announcement identity is channel/date, independent of title, level, image or
 commit. The baseline is the active-language catalog at first activation. Afterwards,
-the job examines the current active source catalog against this baseline and the
-persistent claims. Disabled languages and dates later than today in the configured
-time zone are excluded. There is no midnight scheduler: a future edition becomes
-eligible on a later content-changing normal push. Dates in the initial baseline
-are never backfilled, including future editions already present at activation.
+only editions dated today in the configured time zone and outside that baseline
+are considered. Older unannounced editions are not caught up; disabled languages
+and future editions are excluded. There is no midnight scheduler: future content
+requires a content-changing normal push on its own date. Baseline editions are never backfilled.
 
 The deployed push must have changed something under stories/. Documentation-only,
 config-only and workflow-only changes never post, even when an older eligible story
-has not yet been claimed. Newly eligible unclaimed stories can catch up on a later
-content-changing publication. Corrections/removals/reenabling never resend an
-identity already baselined or claimed. An already-enabled language newly published
-outside the baseline can be announced; changing its display name does not resend it.
+has not yet been claimed. The first eligible publication reserves that day's message.
+Subsequent edits, language reenabling, additions later that day and reruns do not
+create another message or edit the first one. Publish the day's intended language
+editions together to include them in the same post.
 
 Before sending anything, ordinary Pages URLs must return the exact run's manifest
 generatedAt/catalog and candidate story JSON/image bytes from the checked-out
@@ -105,12 +122,16 @@ The script creates lightweight Git tags through GitHub's Git References API:
 
 ```text
 refs/tags/telegram-announcements/<SHA-256 of exact chat ID>/baseline
-refs/tags/telegram-announcements/<SHA-256 of exact chat ID>/stories/<language>/<date>
+refs/tags/telegram-announcements/<SHA-256 of exact chat ID>/days/<date>
 ```
 
 The baseline points to the initial deployed revision. Its active catalog is read
-from Git history; there is no hand-maintained archive list. Each edition tag points
-to the revision that reserved its send. The full-history checkout includes these
+from Git history; there is no hand-maintained archive list. Each daily tag points
+to the revision that reserved its one combined send. Old stories/<language>/<date>
+tags remain unchanged: an old claim for today's date suppresses automatic regrouping
+for that day, even if the old attempt was unconfirmed. This avoids duplicate posts
+during migration. Older claims never cause yesterday's stories to appear today.
+The full-history checkout includes these
 revisions. Baseline/claim state is repository metadata, excluded from Pages assets.
 Tags contain no bot token or raw channel ID; the hashed ID is a namespace, not secret
 storage or anonymization. Do not delete, retarget or auto-clean these tags. Keep them
@@ -119,15 +140,16 @@ when migrating the repository. Never use expiring workflow caches as the authori
 Creating a reference is atomic: one runner wins, a conflicting runner reads the
 existing claim and skips. The normal workflow also serializes main runs. If a marker
 cannot be read/created, sending stops. Markers are written before sendMessage, so
-reruns and a crash after a successful send do not repeat it. Messages are paced
-slightly over one second apart; any rejected or timed-out Telegram request stops
+reruns and a crash after a successful send do not repeat it. A single combined
+message is sent for that date; any rejected or timed-out Telegram request stops
 the job, retains the claim and is never automatically retried.
 
 This is **at-most-once dispatch**, not guaranteed delivery. Telegram sendMessage
 does not provide this workflow a transactional idempotency key with GitHub. A crash
 between reservation and sending, or a timeout after Telegram may have accepted the
-message, can leave an unconfirmed/missing post. A successful response logs edition
-identity and message_id only. The marker itself means reserved, not delivered.
+message, can leave an unconfirmed/missing post. A successful response logs the date
+and message_id; the summary lists included edition identities. The marker itself
+means reserved, not delivered.
 
 ## Failure and manual recovery
 
@@ -166,8 +188,8 @@ retried, even when Telegram explicitly rejects the request.
   A normal rerun skips the reserved edition. If the post exists, leave the claim.
   If you establish that it was not delivered, an operator may post it manually and
   leave the claim. Never delete a marker simply to make the workflow retry.
-- Multiple stories: confirmed earlier sends stay claimed if a later send fails;
-  reruns can process later unclaimed identities without duplicating earlier ones.
+- Multiple stories: there is one combined send and one daily claim. A failed or
+  uncertain send retains the whole day's claim; a rerun does not post part of the list.
 - Renaming a channel, changing chat ID representation or moving to a new channel:
   disable announcements and migrate its marker namespace deliberately. A new exact
   chat ID establishes a new baseline instead of broadcasting the archive. Do not
