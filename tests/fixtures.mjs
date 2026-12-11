@@ -12,8 +12,8 @@ export const config = {
   maintenance: { enabled: false, message: 'The application is temporarily unavailable.' }
 };
 export const telegramMessage = {
-  schemaVersion: 1,
-  messageTemplate: '{languageName} · {date}\n{title}\n\nA new story is ready to read.',
+  schemaVersion: 2,
+  messageTemplate: 'Today’s stories · {date}\nNew stories are ready to read. ({languages})',
   buttonLabel: 'Read stories',
 };
 export async function writeJson(path, value) {

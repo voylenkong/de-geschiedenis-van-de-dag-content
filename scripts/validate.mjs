@@ -2,12 +2,17 @@ export const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2'];
 
 export function validateTelegramMessage(value, path = 'config/telegram.json') {
   shape(value, ['schemaVersion', 'messageTemplate', 'buttonLabel'], [], path);
-  oneOf(value.schemaVersion, [1], path + '.schemaVersion');
+  oneOf(value.schemaVersion, [1, 2], path + '.schemaVersion');
   text(value.messageTemplate, path + '.messageTemplate');
   text(value.buttonLabel, path + '.buttonLabel');
   if (value.messageTemplate.length > 4096) fail(path + '.messageTemplate', 'message exceeds 4096 characters');
-  const literal = value.messageTemplate.replace(/\{(?:languageName|date|title)\}/g, '');
-  if (/[{}]/.test(literal)) fail(path + '.messageTemplate', 'only {languageName}, {date} and {title} placeholders are supported');
+  const pattern = value.schemaVersion === 2 ? /\{(?:date|languages)\}/g : /\{(?:languageName|date|title)\}/g;
+  const literal = value.messageTemplate.replace(pattern, '');
+  if (/[{}]/.test(literal)) fail(path + '.messageTemplate', 'unsupported or malformed template placeholder');
+  if (value.schemaVersion === 2) {
+    if (Object.hasOwn(value, 'storyTemplate')) fail(path + '.storyTemplate', 'not supported in compact notifications');
+    if (!value.messageTemplate.includes('{languages}')) fail(path + '.messageTemplate', '{languages} is required');
+  }
 }
 
 function fail(path, message) { throw new Error(path + ': ' + message); }

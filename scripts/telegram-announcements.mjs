@@ -188,9 +188,31 @@ async function published(stories, snapshot, context, config, fetcher, pause) {
 
 export function renderTelegramMessage(message, story) {
   validateTelegramMessage(message);
+  if (message.schemaVersion === 2) return renderTelegramAnnouncement(message, [story], story.date);
   const values = { languageName: clean(story.name), date: story.date, title: clean(story.value.title) };
   // Replace once via a callback: substituted content is not another template or replacement syntax.
   const text = message.messageTemplate.replace(/\{(languageName|date|title)\}/g, (_, key) => values[key]);
+  assert.ok(text.trim() && text.length <= 4096, 'Rendered Telegram message must contain 1–4096 characters');
+  return { text, buttonLabel: message.buttonLabel };
+}
+
+export function renderTelegramAnnouncement(message, stories, date) {
+  validateTelegramMessage(message);
+  calendarDate(date);
+  assert.ok(stories.length > 0 && stories.every(story => story.date === date),
+    'Daily announcement must contain only stories for its date');
+  let text;
+  if (message.schemaVersion === 1) {
+    // Transitional support for existing custom single-edition templates, still one send.
+    text = stories.map(story => renderTelegramMessage(message, story).text).join('\n\n');
+  } else {
+    const codes = stories.map(story => {
+      languageCode(story.value.language);
+      return story.value.language.toUpperCase();
+    });
+    const values = { date, languages: [...new Set(codes)].sort().join(', ') };
+    text = message.messageTemplate.replace(/\{(date|languages)\}/g, (_, key) => values[key]);
+  }
   assert.ok(text.trim() && text.length <= 4096, 'Rendered Telegram message must contain 1–4096 characters');
   return { text, buttonLabel: message.buttonLabel };
 }
@@ -218,7 +240,7 @@ export async function sendTelegramTest({ config, message, fetcher = globalThis.f
   assert.ok(typeof config.timeZone === 'string' && config.timeZone.trim(), 'Missing TELEGRAM_TIME_ZONE');
   const date = localDate(now, config.timeZone);
   const rendered = renderTelegramMessage(message, {
-    name: 'Diagnostic', date, value: { title: 'Telegram delivery test (not a story)' },
+    name: 'Diagnostic', date, value: { language: 'en', title: 'Telegram delivery test (not a story)' },
   });
   rendered.text = '[TEST — no story published]\n' + rendered.text;
   assert.ok(rendered.text.length <= 4096, 'Rendered Telegram test message exceeds 4096 characters');
@@ -249,30 +271,30 @@ export async function announceStories({ root = ROOT, context, config, fetcher = 
   const changes = git(root, ['diff', '--name-only', context.before, context.revision, '--', 'stories/']);
   if (!changes) return { skipped: 'no story or language changes', sent: [] };
   const today = localDate(now, config.timeZone);
+  const dayKey = 'days/' + today;
+  if (await markers.read(dayKey)) return { skipped: 'daily announcement already reserved', sent: [] };
   const stories = [];
   for (const language of snapshot.languages) {
     for (const date of language.dates) {
       const id = language.code + '/' + date;
-      if (date > today || existing.has(id) || await markers.read('stories/' + id)) continue;
+      if (date !== today || existing.has(id)) continue;
+      // Respect old per-edition claims during migration; never send today's content twice.
+      if (await markers.read('stories/' + id)) {
+        return { skipped: 'legacy announcement already reserved for this date', sent: [] };
+      }
       stories.push({ id, date, name: language.name,
         value: await jsonFile(join(root, 'stories', language.code, date, 'story.json')) });
     }
   }
   if (!stories.length) return { skipped: 'no newly published unclaimed stories', sent: [] };
-  // Validate every rendered message before reserving any edition, even in a batch.
-  const messages = new Map(stories.map(story => [story.id, renderTelegramMessage(snapshot.telegramMessage, story)]));
+  const message = renderTelegramAnnouncement(snapshot.telegramMessage, stories, today);
   await published(stories, snapshot, { ...context, root }, config, fetcher, pause);
   // Read-only checks fail before claims; wrong tokens/channel permissions need no recovery marker.
   await checkTelegramAccess(config, fetcher);
-  const sent = [];
-  for (const story of stories) {
-    if (sent.length) await pause(1100);
-    if (!await markers.claim('stories/' + story.id, context.revision)) continue;
-    const messageId = await send(story, messages.get(story.id), config, fetcher);
-    console.log('Telegram announcement confirmed: ' + story.id + ', message_id=' + messageId);
-    sent.push({ id: story.id, messageId });
-  }
-  return { sent };
+  if (!await markers.claim(dayKey, context.revision)) return { skipped: 'daily announcement claimed by another runner', sent: [] };
+  const messageId = await send({ id: dayKey }, message, config, fetcher);
+  console.log('Telegram daily announcement confirmed: ' + today + ', message_id=' + messageId);
+  return { sent: [{ id: today, stories: stories.map(story => story.id), messageId }] };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
