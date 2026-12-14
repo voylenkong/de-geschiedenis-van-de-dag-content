@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-14",
+  "title": "De jager die door zijn buit werd meegenomen",
+  "description": "Deze uitgave voor 14 december 2026 vertelt over Jan Danckaerts VOC-expeditie vanuit de Kaap, van 12 november 1660 tot 20 januari 1661. Die echte reisperiode omvat 14 december. Het zebra-avontuur zelf gebeurde eerder: Van Riebeeck noteerde op 14 december 1660 het verhaal van teruggekeerde deelnemers, zonder de dag van het voorval te noemen. Het is dus een historisch verslag uit de tweede hand, geen onafhankelijk bevestigd ooggetuigenrelaas van Van Riebeeck. De bron spreekt van een gestreept wild paard; een bespreking in De Gids uit 1894 noemt het een zebra. De Nederlandse band loopt via de VOC en haar Kaapkolonie; Meerhoff was afkomstig uit Kopenhagen. Deze illustratie is gegenereerd met AI; geen historische afbeelding. Zij verbeeldt de onbedoelde rit als moderne reconstructie. Het uiterlijk van de man, het landschap en de precieze dierentekening zijn illustratieve keuzes, geen vastgestelde details van het voorval.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "AI-illustratie gemaakt met OpenAI Image Generation: moderne reconstructie van Meerhoffs onbedoelde rit, geen historische afbeelding. Verkleind tot 1000 × 667 pixels en omgezet naar WebP.",
+    "url": "https://openai.com/policies/eu-terms-of-use/"
+  },
+  "sources": [
+    {
+      "title": "Jan van Riebeeck, Dagverhaal, editie Historisch Genootschap (1884–1893), jaar 1660, aantekening van 14 december: teruggekeerde deelnemers vertellen hoe Pieter Meerhoff op een neergeschoten wild paard klom, zijn mes niet tijdig gereed had, werd meegenomen en eraf viel. Historische tekst door DBNL als auteursrechtvrij aangeduid; feiten zelfstandig naverteld, geen passages overgenomen. Geraadpleegd via DBNL (KB, nationale bibliotheek).",
+      "url": "https://www.dbnl.org/tekst/rieb001dagv02_01/rieb001dagv02_01_0012.php#section-11-490"
+    },
+    {
+      "title": "E.C. Godée Molsbergen, Reizen in Zuid-Afrika in de Hollandse tijd, deel I (1916), Jan Danckaerts landtocht, pp. 42–45: doel Monomotapa, reisdata 12 november 1660–20 januari 1661, bergproblemen, door mensen gedragen ossenlasten en terugkeer. DBNL vermeldt mogelijk auteursrechtelijke bescherming; alleen feiten gebruikt, geen formuleringen of moderne bewerking overgenomen.",
+      "url": "https://www.dbnl.org/tekst/gode006reiz01_01/gode006reiz01_01_0023.php"
+    },
+    {
+      "title": "De Gids, jaargang 58 (1894), Jan van Riebeek, de stichter der Kaap-kolonie, pp. 335–336: noemt het avontuur uit Van Riebeecks verslag uitdrukkelijk een mislukte aanval op een zebra. Identificatiebron, geen onafhankelijke getuige van het voorval; geen tekst overgenomen.",
+      "url": "https://www.dbnl.org/tekst/_gid001189401_01/_gid001189401_01_0077.php"
+    },
+    {
+      "title": "DBNL (KB, nationale bibliotheek), Gebruiksvoorwaarden: bescherming van teksten en reproducties afzonderlijk beoordeeld. Deze uitgave gebruikt zelfstandig geformuleerde historische feiten, zonder herpublicatie van beschermde tekst of DBNL-afbeeldingen.",
+      "url": "https://www.dbnl.org/overdbnl/copyright.php"
+    },
+    {
+      "title": "OpenAI Image Generation: AI-illustratie gegenereerd voor deze uitgave als moderne reconstructie, niet als historisch bewijs. Geen bestaand kunstwerk als beeldreferentie gebruikt. Zonder uitsnede verkleind tot 1000 × 667 pixels en geconverteerd naar WebP. Europees gebruiksreglement: bepalingen over gegenereerde uitvoer en vermelding van AI-oorsprong.",
+      "url": "https://openai.com/policies/eu-terms-of-use/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "De zebra staat op",
+      "text": "In 1660 gaan mannen op reis. Ze werken voor de VOC. Dat is een handelsbedrijf. Ze zoeken een rijk land.\n\nHet verslag vertelt over Pieter Meerhoff. Hij schiet op een zebra. Het dier valt. Pieter klimt erop. Hij zoekt zijn mes. Maar de zebra staat op! Hij neemt Pieter mee, een rivier over. Pieter valt eraf.\n\nDe mannen vinden hun doel niet. In 1661 keren ze terug.",
+      "moral": "Je taxi rijdt al. Maar jij hebt niets besteld.",
+      "quiz": [
+        {
+          "question": "Voor wie werken de mannen?",
+          "options": [
+            "Voor een koning",
+            "Voor een school",
+            "Voor de VOC",
+            "Voor een kerk"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat gebeurt er met de zebra?",
+          "options": [
+            "Hij staat weer op.",
+            "Hij blijft liggen.",
+            "Hij gaat naar een stal.",
+            "Hij loopt naar het kamp."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat gebeurt er met Pieter?",
+          "options": [
+            "Hij blijft op de zebra zitten.",
+            "Hij valt van de zebra.",
+            "Hij loopt naast de zebra.",
+            "Hij blijft bij het kamp."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A1": {
+      "title": "Een rit zonder plan",
+      "text": "In 1660 vertrekt een groep mannen uit de Kaap. Ze werken voor de VOC, een Nederlands handelsbedrijf. Ze zoeken de weg naar het rijke Monomotapa.\n\nVolgens het verslag schiet Pieter Meerhoff op een zebra. Het dier valt en Pieter klimt erop. Hij wil een pees doorsnijden. Maar hij krijgt zijn mes niet snel genoeg klaar. De zebra staat op en neemt hem mee, een rivier over. Pieter valt eraf. De jager krijgt een rit van zijn eigen buit!\n\nIn januari 1661 keert de groep terug, zonder Monomotapa te bereiken.",
+      "moral": "De taxi komt niet? Misschien moet je eerst controleren waarop je zit.",
+      "quiz": [
+        {
+          "question": "Waar vertrekt de groep?",
+          "options": [
+            "Uit Amsterdam",
+            "Uit Monomotapa",
+            "Uit Kopenhagen",
+            "Uit de Kaap"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat wil Pieter met zijn mes doen?",
+          "options": [
+            "Een boomtak afsnijden",
+            "Een pees doorsnijden",
+            "Een touw losmaken",
+            "Een huid schoonmaken"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Bereikt de groep Monomotapa?",
+          "options": [
+            "Nee, de groep keert terug.",
+            "Ja, in januari 1661.",
+            "Ja, nog in 1660.",
+            "Nee, de groep blijft bij de rivier wonen."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A2": {
+      "title": "De buit gaat ervandoor",
+      "text": "In november 1660 vertrekt een VOC-expeditie vanuit de Kaap naar het noorden. De mannen zoeken een weg naar het rijke Monomotapa. De bergen maken de tocht moeilijk. Op steile stukken dragen de mannen zelfs de spullen van hun lastdieren.\n\nVolgens het verslag schiet Pieter Meerhoff tijdens de reis op een zebra. Het dier valt en hij klimt erop om een pees door te snijden. Zijn mes is echter niet op tijd klaar. De zebra staat op en neemt hem mee, een rivier over. Meerhoff valt eraf en krijgt een klap in zijn gezicht.\n\nIn januari 1661 keert de expeditie terug zonder Monomotapa te bereiken.",
+      "moral": "Gratis vervoer klinkt mooi. Tot je merkt dat de chauffeur ook de bestemming kiest.",
+      "quiz": [
+        {
+          "question": "Wat doen de mannen op steile stukken?",
+          "options": [
+            "Ze sturen hun lastdieren terug.",
+            "Ze laten al hun spullen liggen.",
+            "Ze dragen de spullen van hun lastdieren.",
+            "Ze bouwen een nieuw kamp voor de hele winter."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarom kan Meerhoff zijn plan niet uitvoeren?",
+          "options": [
+            "De zebra staat op voordat zijn mes klaar is.",
+            "Hij heeft zijn mes in de Kaap gelaten.",
+            "De andere mannen roepen hem terug.",
+            "Het dier ligt aan de overkant van de rivier."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Hoe eindigt de expeditie?",
+          "options": [
+            "De mannen bereiken Monomotapa.",
+            "De mannen blijven voorgoed in de bergen.",
+            "De mannen vertrekken naar Nederland.",
+            "De mannen keren terug zonder hun doel te bereiken."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "De jager werd passagier",
+      "text": "Op 12 november 1660 vertrekt Jan Danckaerts VOC-expeditie vanuit de Kaap naar Monomotapa. De beloofde rijkdom ligt achter een landschap dat slecht meewerkt. Op steile berghellingen moeten de mannen zelfs de goederen van hun lastossen dragen.\n\nEen verslag beschrijft ook Pieter Meerhoffs ontmoeting met een zebra. Hij schiet het dier neer en klimt erop om een pees door te snijden. Voordat zijn mes klaar is, staat de zebra op en neemt hem mee, een rivier over. Meerhoff valt eraf en krijgt een klap in zijn gezicht. De jager heeft zijn buit bestegen; de buit bepaalt vervolgens de route.\n\nOp 20 januari 1661 keert de expeditie terug, zonder Monomotapa te hebben bereikt.",
+      "moral": "Lees bij gratis vervoer ook de kleine lettertjes: uitstappen is soms je eigen probleem.",
+      "quiz": [
+        {
+          "question": "Wat is het doel van de expeditie?",
+          "options": [
+            "Monomotapa bereiken",
+            "Een zebra naar Amsterdam brengen",
+            "Een nieuw fort bouwen",
+            "Een handelsreis naar Kopenhagen maken"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wie dragen op steile hellingen de goederen van de ossen?",
+          "options": [
+            "Gidsen uit Monomotapa",
+            "De ossen zelf",
+            "De mannen van de expeditie",
+            "Mannen die uit de Kaap worden nagezonden"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wanneer keert de expeditie terug?",
+          "options": [
+            "Op 12 november 1660",
+            "Op 14 december 1660",
+            "Op 30 januari 1661",
+            "Op 20 januari 1661"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een expeditie met ongevraagd vervoer",
+      "text": "Op 12 november 1660 begon Jan Danckaerts VOC-expeditie vanuit de Kaap aan de zoektocht naar Monomotapa. Een kaart en hoge verwachtingen moesten de weg naar rijkdom wijzen, maar de bergen stelden andere eisen. Op steile stukken droegen de mannen de goederen, terwijl hun lastossen zonder lading verdergingen.\n\nVolgens het later opgetekende verslag kreeg Pieter Meerhoff tijdens de tocht nog een onverwachte vervoersregeling. Nadat hij een zebra had neergeschoten, klom hij op het gevallen dier om een pees door te snijden. Zijn mes was niet tijdig gereed; de zebra kwam overeind en nam hem mee, een rivier over. Meerhoff viel eraf en liep een klap in zijn gezicht op. Waar mensen de lastdieren moesten ontlasten, vervoerde zijn eigen buit ineens de jager.\n\nDe expeditie bereikte Monomotapa niet en was op 20 januari 1661 terug.",
+      "moral": "Gratis vervoer zonder voorwaarden bestaat wel. Alleen heeft de aanbieder ze dan nog niet aan jou uitgelegd.",
+      "quiz": [
+        {
+          "question": "Welke omkering vond op de steile stukken plaats?",
+          "options": [
+            "De mannen liepen zonder bagage, terwijl de ossen alles droegen.",
+            "De mannen droegen goederen, terwijl de ossen zonder lading liepen.",
+            "De mannen bleven achter, terwijl de ossen zelfstandig verdergingen.",
+            "De mannen ruilden hun goederen voor andere lastdieren."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waarvoor klom Meerhoff op het gevallen dier?",
+          "options": [
+            "Om de rivier over te steken",
+            "Om het naar het fort te rijden",
+            "Om een pees door te snijden",
+            "Om zijn bagage vast te binden"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat was het uiteindelijke resultaat van de zoektocht?",
+          "options": [
+            "De expeditie keerde terug zonder Monomotapa te bereiken.",
+            "De expeditie vestigde zich in Monomotapa.",
+            "De expeditie ging vanuit Monomotapa naar Nederland.",
+            "De expeditie bereikte haar doel op 14 december."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+}

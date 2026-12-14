@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-14",
+  "title": "The heir who could not speak his own language",
+  "description": "The Tichborne civil identity and inheritance trial in England ran from May 1871 to March 1872, including 14 December 1871. This edition for 14 December 2026 follows that genuine trial period; it does not date each discrepancy or the rejection of the claim to 14 December. The civil claim failed in 1872; the separate criminal conviction followed in 1874. The illustration is Carlo Pellegrini’s contemporary caricature of the claimant, published in Vanity Fair on 10 June 1871, rather than a depiction of a particular court hearing. The Yale reproduction is released under CC0. Paper borders and the printed heading and caption were cropped; the figure and artist’s signature are retained.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Carlo Pellegrini (Ape), Baronet or butcher, Vanity Fair, 10 June 1871. Yale Center for British Art, B1979.14.977. Public-domain work; digital reproduction CC0, via Wikimedia Commons. Cropped and resized to 728 × 1200 pixels; converted to WebP.",
+    "url": "https://commons.wikimedia.org/wiki/File:Carlo_Pellegrini_-_Politicians_-_Vanity_Fair_%5EBaronet_or_butcher%5E_Sir_Roger_Doughty_Tichborne_10_June_1871_-_B1979.14.977_-_Yale_Center_for_British_Art.jpg"
+  },
+  "sources": [
+    {
+      "title": "University of Southampton Special Collections, The Tichborne Claimant – a Victorian Sensation (28 February 2020): the civil trial’s May 1871–March 1872 span, French, classical languages, tattoo and bonds. Historical facts independently retold; no quotations, modern phrasing or collection images reused. No free licence for the blog text is assumed.",
+      "url": "https://specialcollectionsuniversityofsouthampton.wordpress.com/2020/02/28/the-tichborne-claimant-a-victorian-sensation/"
+    },
+    {
+      "title": "The Daily Press (Hong Kong), 18 December 1871, page 2: Reuters London telegram dated 14 December reporting on the continuing Tichborne case. Available newspaper OCR consulted for the ongoing-trial connection, not for the dates of individual discrepancies.",
+      "url": "https://hkintexts.histsyn.com/series/histsyn-daily-press-engine/items/1871-12-18?p=2"
+    },
+    {
+      "title": "Carlo Pellegrini (1839–1889), Baronet or butcher, 10 June 1871. Yale Center for British Art, B1979.14.977. Specific Commons file page identifies the original Yale object and releases this digital reproduction under CC0 1.0. Cropped from 1114 × 1920: rectangle x35, y96, width1040, height1715; resized to 728 × 1200 and converted to WebP. No retouching of the figure.",
+      "url": "https://commons.wikimedia.org/wiki/File:Carlo_Pellegrini_-_Politicians_-_Vanity_Fair_%5EBaronet_or_butcher%5E_Sir_Roger_Doughty_Tichborne_10_June_1871_-_B1979.14.977_-_Yale_Center_for_British_Art.jpg"
+    },
+    {
+      "title": "Creative Commons CC0 1.0: the dedication linked from the specific reproduction’s file page; copying, modification and distribution permitted without an on-image credit requirement. Artist and collection retained as provenance.",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Is this Roger?",
+      "text": "Roger Tichborne is missing. His family is rich. A butcher comes from Australia. He says he is Roger. Roger’s mother believes him.\n\nBut is he Roger? A court checks. Roger speaks French. The butcher cannot speak French. Roger has a tattoo. The butcher has no tattoo.\n\nThe man wants Roger’s money. He cannot show Roger’s tattoo! In 1872, his claim fails.",
+      "moral": "A new job? Read your own CV first.",
+      "quiz": [
+        {
+          "question": "Where does the butcher come from?",
+          "options": [
+            "France",
+            "Australia",
+            "England",
+            "Italy"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What language can the butcher not speak?",
+          "options": [
+            "English",
+            "Latin",
+            "French",
+            "Greek"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What happens in 1872?",
+          "options": [
+            "His claim fails.",
+            "Roger comes home.",
+            "He learns French.",
+            "He gets Roger’s money."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "A very difficult name",
+      "text": "Roger Tichborne disappears at sea in 1854. His family has land and money. Later, a butcher in Australia says he is Roger. Roger’s mother accepts him as her son.\n\nIn England, a court examines his story. The real Roger grew up in France. The butcher cannot speak French. Roger also had a tattoo on his arm. The butcher does not have it.\n\nHe wants Roger’s money, but cannot even speak Roger’s language. In 1872, his claim fails.",
+      "moral": "Before a job interview, check your CV. You may meet someone who has read it.",
+      "quiz": [
+        {
+          "question": "What happens to Roger in 1854?",
+          "options": [
+            "He opens a shop.",
+            "He returns to England.",
+            "He buys land.",
+            "He disappears at sea."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Where did the real Roger grow up?",
+          "options": [
+            "France",
+            "Australia",
+            "England",
+            "Italy"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What is missing from the butcher’s arm?",
+          "options": [
+            "A ring",
+            "A tattoo",
+            "A watch",
+            "A glove"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "An inheritance without the French",
+      "text": "In 1854, Roger Tichborne disappeared at sea. Years later, a butcher in Australia claimed to be him. Roger’s mother accepted the man, but other relatives doubted his story.\n\nAn English civil trial began in 1871. The real Roger had grown up speaking French. His supposed older self could not speak it. He also lacked Roger’s tattoo and could not tell Greek from Latin. The man wanted a rich family’s inheritance, but struggled with the details of his own supposed life.\n\nHis supporters even bought bonds: papers promising payment if he succeeded. In March 1872, his claim failed.",
+      "moral": "Selling your future success is easy. The awkward part is producing the success.",
+      "quiz": [
+        {
+          "question": "Why did the missing French matter?",
+          "options": [
+            "Roger had taught French in Australia.",
+            "The court only used French.",
+            "Roger had grown up speaking French.",
+            "The butcher had promised French lessons."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What did supporters buy?",
+          "options": [
+            "Land in France",
+            "Bonds linked to his success",
+            "A butcher’s shop",
+            "Roger’s old books"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "When did the civil claim fail?",
+          "options": [
+            "In 1854",
+            "In 1865",
+            "In 1871",
+            "In March 1872"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "Please remember your own life",
+      "text": "A butcher in Australia claimed to be Roger Tichborne, a missing English heir. Roger’s mother accepted him, while other relatives challenged his identity. Supporters helped finance his claim through bonds promising payment if he won.\n\nDuring the civil trial of 1871–1872, the proposed heir faced awkward checks. Roger had grown up in France, but this man could not speak French. He could not distinguish Greek from Latin and lacked Roger’s known tattoo. He was claiming an entire life without supplying some rather basic parts.\n\nIn March 1872, the claim failed after months of legal proceedings. His supporters had invested in a future inheritance; the claimant could not even produce its owner’s past.",
+      "moral": "At a job interview, knowing your own CV is useful. Especially when you borrowed it.",
+      "quiz": [
+        {
+          "question": "How did the bonds help the claimant?",
+          "options": [
+            "They financed his claim.",
+            "They proved he spoke French.",
+            "They transferred the family’s land to him.",
+            "They ended the civil trial."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Which physical detail challenged his identity?",
+          "options": [
+            "A broken leg",
+            "A different eye colour",
+            "A missing finger",
+            "The absence of Roger’s tattoo"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "What ended in March 1872?",
+          "options": [
+            "Roger’s journey to Australia",
+            "The claimant’s prison sentence",
+            "The civil inheritance claim",
+            "The sale of the family’s land"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": "An heir with an incomplete past",
+      "text": "When a butcher in Australia presented himself as the missing Roger Tichborne, he acquired both influential supporters and a valuable problem: Roger’s actual biography. His mother accepted the claimant, although other relatives remained unconvinced.\n\nThe English civil trial, running from May 1871 to March 1872, tested this proposed return. Roger’s first language was French; the claimant could not speak it. He could not distinguish Greek from Latin, despite claiming Roger’s education, and lacked the tattoo witnesses associated with the missing man. An entire inheritance was being requested by someone whose own alleged past kept refusing to cooperate.\n\nSupporters had also purchased bonds promising payment if the claim succeeded. Its collapse in March 1872 therefore exposed an unusual investment: money staked on an heir who could reproduce neither his supposed language nor his identifying mark.",
+      "moral": "Before monetising your personal brand, check whose person it belongs to.",
+      "quiz": [
+        {
+          "question": "Why did Roger’s biography create a problem for the claimant?",
+          "options": [
+            "It proved the family owned no land.",
+            "Its details contradicted the claimant’s abilities and appearance.",
+            "It showed Roger had never left Australia.",
+            "It established that no one remembered Roger."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What determined whether the bonds would pay?",
+          "options": [
+            "The claimant learning French",
+            "The discovery of Roger’s ship",
+            "The claimant’s success in obtaining the inheritance",
+            "The number of relatives supporting him"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Which period belongs to the civil trial?",
+          "options": [
+            "May 1871 to March 1872",
+            "May 1854 to March 1855",
+            "April 1873 to February 1874",
+            "June 1865 to March 1866"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+}
