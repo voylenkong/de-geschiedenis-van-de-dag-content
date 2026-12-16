@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-16",
+  "title": "Vier waaksters en één luikje voor het eten",
+  "description": "In Pijnacker hield Engeltje van der Vlies jarenlang het verhaal vol dat zij zonder voedsel kon leven en vanaf maart 1822 ook zonder drinken. Deze voortdurende mystificatie liep tot haar dood op 23 december 1853 en omvat dus 16 december; er is geen afzonderlijk voorval op 16 december vastgesteld. De daadwerkelijke bewaking vond plaats van 11 november tot 9 december 1826. Onderzoek na haar dood toonde voedselgebruik aan. Het luikje in de bedstede wordt in latere overlevering beschreven; het wordt hier niet voorgesteld als een vondst tijdens de lijkschouwing. Haar lichamelijke klachten waren reëel. De illustratie is een historisch portret uit 1827, toegeschreven aan Paulus Jolly, geen afbeelding van de bewaking of het luikje.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Paulus Jolly (vermeld op het object), Portret van Engeltje van der Vlies, 1827. Rijksmuseum, RP-P-1910-2723. Publiek domein. Papierranden bijgesneden; oorspronkelijke onderschrift behouden. Verkleind tot 829 × 1200 pixels en omgezet naar WebP.",
+    "url": "https://id.rijksmuseum.nl/200209741"
+  },
+  "sources": [
+    {
+      "title": "Els Kloek — Vlies, Engeltje van der (1787–1853), Digitaal Vrouwenlexicon van Nederland, Huygens Instituut (2014): langdurige aanspraak op vasten, bewaking in 1826, ontmaskering in 1853 en later beschreven luikje. Zelfstandig geschreven feitelijk verhaal; geen citaten of bewerking van beschermde formuleringen. De afsluitende verwijzing naar bewaking in 1828 wordt niet gevolgd: het lemma dateert die eerder uitdrukkelijk in 1826.",
+      "url": "https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Vlies"
+    },
+    {
+      "title": "Vaderlandsche Letteroefeningen (1828), pp. 379–380: gunstige bespreking van het officiële onderzoeksverslag van A. van Stipriaan Luisçius en J.G. Vorstman (1827). Getuigt van vertrouwen in de waaksters; bewijst geen werkelijk leven zonder voedsel. Geraadpleegd via DBNL (KB, nationale bibliotheek); historische feiten zelfstandig naverteld.",
+      "url": "https://www.dbnl.org/tekst/_vad003182801_01/_vad003182801_01_0113.php"
+    },
+    {
+      "title": "Opregte Haarlemsche Courant, 28 december 1853, p. 2: eigentijds bericht over de lijkschouwing en het ontmaskerde vastenverhaal; historische feiten, geen overgenomen tekst.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Opregte_Haarlemsche_Courant_28-12-1853_%28IA_ddd_010516954_mpeg21%29.pdf#page=2"
+    },
+    {
+      "title": "DBNL — Gebruiksvoorwaarden: beschermd materiaal niet herpubliceren; deze uitgave gebruikt zelfstandig geformuleerde historische feiten, geen overgenomen passages.",
+      "url": "https://www.dbnl.org/overdbnl/copyright.php"
+    },
+    {
+      "title": "Afbeelding: Rijksmuseum — Portret van Engeltje van der Vlies, Paulus Jolly (vermeld op object), 1827, RP-P-1910-2723. Publiek domein; het portret verbeeldt de persoon, niet de ontmaskering.",
+      "url": "https://id.rijksmuseum.nl/200209741"
+    },
+    {
+      "title": "Rijksmuseum — Open collectiegegevens: digitale reproductie UYxaO met Public Domain Mark 1.0; metadata CC0. Uitsnede van 1740 × 2520 pixels vanaf positie 160,140 in de scan van 2096 × 2924; verkleind tot 829 × 1200 en omgezet naar WebP.",
+      "url": "https://data.rijksmuseum.nl/200209741?_profile=la-framed"
+    },
+    {
+      "title": "Digitale reproductie rechtstreeks van Rijksmuseum via IIIF; papierranden verminderd, portret en oorspronkelijke gedrukte naam en plaats behouden.",
+      "url": "https://iiif.micr.io/UYxaO/full/max/0/default.jpg"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0 bij de digitale reproductie: geen bekende auteursrechtelijke beperkingen.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Een bed met een geheim",
+      "text": "Engeltje woont in Pijnacker. Zij zegt: ik eet niet. Ik drink ook niet. Mensen vinden dat een wonder.\n\nVier vrouwen kijken goed. Ze kijken ook ’s nachts. Ze zien geen eten. Het wonder blijft bestaan.\n\nIn 1853 sterft Engeltje. Onderzoek toont: ze at wel! Later vertelt men over een luikje. Daardoor kwam eten bij haar bed. Vier vrouwen kijken. Het bed heeft een achterdeur.",
+      "moral": "Je camera ziet de voordeur. De pizza komt achterom.",
+      "quiz": [
+        {
+          "question": "Waar woont Engeltje?",
+          "options": [
+            "In Delft.",
+            "In Leiden.",
+            "In Pijnacker.",
+            "In Schiedam."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Hoeveel vrouwen kijken?",
+          "options": [
+            "Twee.",
+            "Vier.",
+            "Zes.",
+            "Acht."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat toont het onderzoek na haar dood?",
+          "options": [
+            "Ze at wel.",
+            "Ze dronk alleen water.",
+            "Ze kreeg alleen bezoek.",
+            "Ze sliep niet."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "A1": {
+      "title": "Het wonder krijgt eten",
+      "text": "Engeltje van der Vlies woont in Pijnacker. Zij zegt dat zij zonder eten en drinken leeft. Veel mensen komen naar dit wonder kijken.\n\nIn 1826 moeten vier vrouwen haar bewaken. Ze kijken overdag en ’s nachts. Bijna een maand zien ze haar niet eten of drinken. Het verslag steunt het wonderverhaal.\n\nEngeltje sterft in 1853. Onderzoek laat zien dat zij wel at. Later wordt een luikje in haar bed beschreven. Daardoor kon eten naar binnen. De vrouwen letten op Engeltje. Het bed kreeg geen bewaker.",
+      "moral": "Je huis heeft een slimme deurbel. Nu nog een voor de achterdeur.",
+      "quiz": [
+        {
+          "question": "Waarom komen veel mensen naar Engeltje?",
+          "options": [
+            "Zij willen het wonder zien.",
+            "Zij willen haar bed kopen.",
+            "Zij willen bij de vier vrouwen werken.",
+            "Zij willen het verslag schrijven."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat zien de vrouwen tijdens hun bewaking?",
+          "options": [
+            "Dat Engeltje alleen ’s nachts eet.",
+            "Dat Engeltje veel water drinkt.",
+            "Dat Engeltje voedsel door een luik krijgt.",
+            "Zij zien haar niet eten of drinken."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat wordt later over haar bed beschreven?",
+          "options": [
+            "Er stond altijd een bewaker naast.",
+            "Het stond buiten het huis.",
+            "Er zat een luikje in.",
+            "Het was van de commissie."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "A2": {
+      "title": "De controle mist een luikje",
+      "text": "In Pijnacker beweerde Engeltje van der Vlies jarenlang zonder eten en drinken te leven. Bezoekers kwamen het wonder bekijken, maar anderen twijfelden. Daarom liet een commissie haar in 1826 bewaken.\n\nVier vrouwen hielden haar bijna een maand dag en nacht in de gaten. Ze zagen haar niets eten of drinken. Hun verslag gaf het wonderverhaal nieuwe steun.\n\nPas na haar dood in 1853 bleek uit onderzoek dat ze wel voedsel had gebruikt. Een later verhaal beschrijft een luikje in haar bedstede, een bed in een houten kast. Daardoor konden anderen voedsel aangeven. De controle had de vrouw goed bekeken, maar het bed niet doorzien.",
+      "moral": "Een wachtwoord beschermt je voordeur. Handig, zolang je de achterdeur niet open laat staan.",
+      "quiz": [
+        {
+          "question": "Waarom liet de commissie Engeltje bewaken?",
+          "options": [
+            "Omdat zij geen bezoekers meer wilde.",
+            "Omdat mensen aan het wonder twijfelden.",
+            "Omdat haar bed verkocht moest worden.",
+            "Omdat de vrouwen een nieuwe baan zochten."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat was het gevolg van het verslag?",
+          "options": [
+            "Het wonderverhaal kreeg nieuwe steun.",
+            "De bezoekers bleven voortaan weg.",
+            "Het voedsel werd meteen gevonden.",
+            "De bedstede werd direct weggehaald."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wat is volgens de tekst een bedstede?",
+          "options": [
+            "Een kamer voor bezoekers.",
+            "Een tafel naast het bed.",
+            "Een kast voor voedsel.",
+            "Een bed in een houten kast."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "Het wonder had een achterdeur",
+      "text": "Engeltje van der Vlies uit Pijnacker beweerde jarenlang zonder voedsel en drinken te leven. Haar roem trok bezoekers, maar ook twijfelaars, zodat een officiële commissie in 1826 vier waaksters aanstelde. Bijna een maand hielden zij haar dag en nacht in het oog.\n\nZe zagen geen eten of drinken en legden hun waarnemingen vast. Het verslag versterkte het vertrouwen in het wonder: zorgvuldig toezicht leek overtuigender dan een doodgewone lunch.\n\nNa haar dood in 1853 bleek uit lichamelijk onderzoek dat Engeltje wel voedsel had gebruikt. Volgens een later beschreven verklaring zat er een luikje in haar bedstede, waardoor eten kon worden doorgegeven. De bewaking had de vrouw bekeken; haar houten slaapplaats had ondertussen een eigen bevoorradingsroute.",
+      "moral": "De audit controleert elke medewerker. De gedeelde toegangscode hangt veilig onder het toetsenbord.",
+      "quiz": [
+        {
+          "question": "Wat stelde de commissie in 1826 aan?",
+          "options": [
+            "Vier artsen die haar dieet bepaalden.",
+            "Vier bezoekers die haar portret tekenden.",
+            "Vier waaksters die haar observeerden.",
+            "Vier timmerlieden die haar bed onderzochten."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat versterkte het vertrouwen in het wonder?",
+          "options": [
+            "De vondst van voedsel.",
+            "De verkoop van haar bed.",
+            "Haar vertrek uit Pijnacker.",
+            "Het verslag van de waaksters."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Hoe presenteert de tekst het luikje?",
+          "options": [
+            "Als een later beschreven verklaring.",
+            "Als een vondst tijdens de bewaking.",
+            "Als een door Engeltje gepatenteerde uitvinding.",
+            "Als een hulpmiddel van de commissie."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een wonder met een bevoorradingsroute",
+      "text": "In Pijnacker werd Engeltje van der Vlies een bezienswaardigheid doordat zij beweerde zonder voedsel en drinken te leven. Om de groeiende twijfel te bezweren, liet een officiële commissie haar in 1826 door vier vrouwen bewaken. Bijna een maand noteerden zij nauwgezet wat ze zagen: geen maaltijden, geen drank. Het wonder had daarmee een dossier gekregen.\n\nPas na Engeltjes dood in december 1853 wees lichamelijk onderzoek uit dat zij wel degelijk voedsel had gebruikt. Een later beschreven verklaring wees op een luikje in het beschot van haar bedstede. Via die opening konden benodigdheden worden aangevoerd zonder dat de bewaking de dagelijkse maaltijd opmerkte.\n\nDe procedure had dus het onmogelijke niet bewezen, maar het onopgemerkte gecertificeerd. Vier waaksters, een schriftelijk verslag en jarenlang vertrouwen: het houtwerk bleek de meest onderschatte medewerker van het wonderbedrijf.",
+      "moral": "Bij de beveiligingsaudit zijn alle medewerkers gecontroleerd. De achterdeur staat nog op de gastenlijst.",
+      "quiz": [
+        {
+          "question": "Welke functie kreeg het verslag in het wonderverhaal?",
+          "options": [
+            "Het beschreef de ontdekking van het luikje.",
+            "Het gaf de aanspraak op vasten officiële steun.",
+            "Het verbood bezoek aan Engeltje.",
+            "Het bewees dat ze tijdens het toezicht at."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Welke ontdekking volgde op haar dood?",
+          "options": [
+            "Dat de vier waaksters nooit bestonden.",
+            "Dat zij haar bed al had verkocht.",
+            "Dat zij wel voedsel had gebruikt.",
+            "Dat de commissie haar zelf had gevoed."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat bedoelt de schrijver met het onopgemerkte gecertificeerd?",
+          "options": [
+            "Het verslag bevestigde de waarnemingen, terwijl verborgen voedselgebruik werd gemist.",
+            "Het verslag beschreef precies hoe de bevoorrading werkte.",
+            "De commissie verklaarde alle bezoekers betrouwbaar.",
+            "De waaksters erkenden dat zij maaltijden hadden overgeslagen."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+}

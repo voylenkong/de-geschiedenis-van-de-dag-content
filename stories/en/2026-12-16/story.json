@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-16",
+  "title": "The treasure was divided. Now to find it.",
+  "description": "Samuel Pepys recorded a treasure hunt at the Tower of London from 30 October to 19 December 1662. On 16 December he arranged a renewed attempt; rain delayed the planned garden excavation on 17 December, and digging ended on 19 December. The anticipated shares were conditional, not money already paid. Later entries mention a larger alleged sum; the opening claim was £7,000. Failure to find it does not prove that no treasure ever existed. The illustration is John Hayls’s 1666 portrait of Pepys, four years after the hunt, not a depiction of the excavation.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "John Hayls, Samuel Pepys, 1666. National Portrait Gallery, London, NPG 211. Public domain reproduction via Wikimedia Commons. Resized from 1992 × 2343 to 1020 × 1200 pixels and converted to WebP; no additional crop.",
+    "url": "https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg"
+  },
+  "sources": [
+    {
+      "title": "Samuel Pepys, diary, 30 October 1662: alleged £7,000, proposed shares and first excavation. Public-domain diary; original factual retelling, without copying modern annotations.",
+      "url": "https://www.pepysdiary.com/diary/1662/10/30/"
+    },
+    {
+      "title": "Samuel Pepys, diary, 1 November 1662: a second unsuccessful search beneath the arches.",
+      "url": "https://www.pepysdiary.com/diary/1662/11/01/"
+    },
+    {
+      "title": "Samuel Pepys, diary, 7 November 1662: third cellar search, moving barrels, paid porters and no discovery; a different, larger treasure claim appears here.",
+      "url": "https://www.pepysdiary.com/diary/1662/11/07/"
+    },
+    {
+      "title": "Samuel Pepys, diary, 16 December 1662: arrangements for another Tower attempt.",
+      "url": "https://www.pepysdiary.com/diary/1662/12/16/"
+    },
+    {
+      "title": "Samuel Pepys, diary, 17 December 1662: rain postpones the garden excavation.",
+      "url": "https://www.pepysdiary.com/diary/1662/12/17/"
+    },
+    {
+      "title": "Samuel Pepys, diary, 19 December 1662: excavation below the wall foundation and the end of the search.",
+      "url": "https://www.pepysdiary.com/diary/1662/12/19/"
+    },
+    {
+      "title": "PepysDiary.com, About: diary text derives from the public-domain Project Gutenberg edition. Only historical facts retold; site commentary and modern editorial wording are not reproduced.",
+      "url": "https://www.pepysdiary.com/about/"
+    },
+    {
+      "title": "Illustration: John Hayls, Samuel Pepys (1666), NPG 211. Commons file page identifies the digital reproduction as public domain. Resized to 1020 × 1200 and converted to WebP.",
+      "url": "https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg"
+    },
+    {
+      "title": "Creative Commons Public Domain Mark 1.0, applied to the historical portrait reproduction.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Money first. Treasure later.",
+      "text": "London, 1662. Samuel Pepys wants treasure. People say money is hidden. It is in the Tower. The king wants a share. Other men want shares too. They divide the money first.\n\nThen the men dig. They find no treasure. They dig again. Still no treasure! In December, they stop. The workers get paid. The treasure stays a story.",
+      "moral": "Plan your big shopping trip. First, find your money.",
+      "quiz": [
+        {
+          "question": "Where do they look?",
+          "options": [
+            "In a church.",
+            "In the Tower.",
+            "In a shop.",
+            "In a boat."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What do they do first?",
+          "options": [
+            "They pay the king.",
+            "They find the treasure.",
+            "They divide the expected money.",
+            "They stop the search."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Who gets paid?",
+          "options": [
+            "The king.",
+            "Samuel’s family.",
+            "The other men’s families.",
+            "The workers."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A1": {
+      "title": "A share of nothing",
+      "text": "In 1662, Samuel Pepys hears about hidden money in the Tower of London. The king and other men already have plans for their shares. They only need to find the treasure.\n\nPepys joins the search. The men dig in a cellar. They find nothing. Later searches also bring no treasure. On 16 December, Pepys arranges another attempt. The last dig ends on 19 December, without treasure.\n\nThe workers get paid. Everyone else has a share of a very large nothing.",
+      "moral": "Share your lottery prize with friends. Buy the ticket later.",
+      "quiz": [
+        {
+          "question": "What must happen before the men can receive their shares?",
+          "options": [
+            "The treasure must be found.",
+            "The workers must leave London.",
+            "The king must visit the cellar.",
+            "Pepys must sell the Tower."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What does Pepys do on 16 December?",
+          "options": [
+            "He finds the money.",
+            "He pays the king.",
+            "He stops the last dig.",
+            "He arranges another attempt."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "How does the last search end?",
+          "options": [
+            "With money for every visitor.",
+            "Without finding treasure.",
+            "With a new cellar full of coins.",
+            "With a letter revealing the hiding place."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "A2": {
+      "title": "The money has owners, but no address",
+      "text": "In October 1662, Samuel Pepys heard that £7,000 lay hidden in the Tower of London. The expected money already had a plan: £3,000 for the king, £2,000 for Lord Sandwich and £2,000 for the discoverers. Finding it seemed to be the remaining detail.\n\nPepys joined several unsuccessful searches. Men dug through the cellar and moved barrels, but found no treasure. On 16 December he arranged another attempt. Rain delayed the garden dig. On 19 December, workers dug below a wall’s foundations and were told to stop.\n\nThe treasure produced no income. The workers still needed paying.",
+      "moral": "Your budgeting app has divided your future pay rise. Now it only needs your boss to agree.",
+      "quiz": [
+        {
+          "question": "How much of the expected £7,000 was intended for the king?",
+          "options": [
+            "£1,000.",
+            "£2,000.",
+            "£3,000.",
+            "£7,000."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What delayed the garden dig?",
+          "options": [
+            "Rain.",
+            "A missing barrel.",
+            "A royal visit.",
+            "A workers’ holiday."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Why were the workers told to stop on 19 December?",
+          "options": [
+            "They had found the king’s share.",
+            "They had moved every barrel.",
+            "They had finished building a cellar.",
+            "They had dug below a wall’s foundations."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B1": {
+      "title": "An excellent distribution plan for missing money",
+      "text": "In October 1662, Samuel Pepys joined a treasure hunt at the Tower of London. Someone reported £7,000 hidden there, and the proposed distribution was impressively precise: £3,000 for the king, £2,000 for Lord Sandwich and £2,000 for the discoverers. The money’s location was less precise.\n\nSearch followed search. Men dug through the cellar, shifted barrels and found nothing, while Pepys still considered the story believable. On 16 December, he arranged a renewed attempt. Rain postponed the garden excavation; on 19 December, digging reached below a wall’s foundations and was stopped.\n\nThe hunt ended without treasure. Royal expectations had produced plenty of excavation, and the searchers had paid workers rather than collected riches.",
+      "moral": "The startup has agreed everyone’s bonus. Revenue is the remaining minor technical issue.",
+      "quiz": [
+        {
+          "question": "What was settled more clearly than the treasure’s location?",
+          "options": [
+            "The workers’ future jobs.",
+            "The proposed division of the money.",
+            "The garden’s new design.",
+            "The number of barrels in London."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "How did Pepys regard the story during the unsuccessful searches?",
+          "options": [
+            "He knew he had invented it.",
+            "He refused to investigate it.",
+            "He still considered it believable.",
+            "He had already proved it false."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What financial result does the text describe?",
+          "options": [
+            "Workers were paid, but no treasure was found.",
+            "All three shares were paid in full.",
+            "The king reimbursed every searcher.",
+            "The workers divided £7,000."
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": "Treasury policy without a treasury",
+      "text": "Before Samuel Pepys’s treasure hunt had uncovered a single coin, the anticipated proceeds already had a distribution plan. In October 1662, an informant’s claim of £7,000 hidden in the Tower of London prompted proposed shares of £3,000 for the king, £2,000 for Lord Sandwich and £2,000 for the discoverers. Ownership was beautifully organised; existence remained under investigation.\n\nRepeated excavations yielded nothing. Pepys nevertheless retained some confidence, and on 16 December arranged another attempt. Rain postponed the garden search, which finally went ahead on 19 December. Workers dug below a wall’s foundations before being told to stop, and Pepys recorded the collapse of their hopes.\n\nThe venture had successfully transformed prospective royal income into actual digging. Workers received payment during the searches; the gentlemen’s carefully allocated fortune never emerged.",
+      "moral": "A forecast becomes much easier to balance once you classify reality as an optional attachment.",
+      "quiz": [
+        {
+          "question": "What contrast structures the opening paragraph?",
+          "options": [
+            "Royal secrecy versus public celebrations.",
+            "Skilled workers versus untrained gardeners.",
+            "Certain profits versus an uncertain king.",
+            "Precise proposed shares versus an unverified treasure."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Which chronology matches the account?",
+          "options": [
+            "Garden excavation, rain, then arrangements on 16 December.",
+            "Arrangements on 16 December, rain delay, final dig on 19 December.",
+            "Treasure discovery, allocation, then cellar searches.",
+            "Final dig on 16 December, then arrangements on 19 December."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What does the ending establish?",
+          "options": [
+            "No treasure could ever have been hidden in the Tower.",
+            "The king received his share through the workers.",
+            "The search incurred costs without uncovering the expected fortune.",
+            "The informant repaid the entire excavation bill."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  }
+}
