@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-17",
+  "title": "De vermoorde man bestelt een gratis maaltijd",
+  "description": "Antwerpen, 17 december 1574: Godevaert van Haecht dateert het voorval in zijn eigentijdse kroniek. Het gaat om de historische Nederlanden, in het huidige Nederlandstalige België. De beschuldiging, de vrijlating en de aanhouding van het levende vermeende slachtoffer zijn hier naverteld volgens die ene bron; onafhankelijke bevestiging van de details is niet gevonden. De bron meldt dat de man elders zonder betaling een maaltijd liet bereiden, niet dat hij al had gegeten. Een latere straf is onbekend. Deze illustratie is gegenereerd met AI; geen historische afbeelding. Zij reconstrueert de ontdekking en arrestatie. Uiterlijk, kleding, kamer, gerechten en weersbeeld zijn illustratieve keuzes, geen aanvullende historische bewijzen.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "AI-reconstructie met OpenAI Image Generation: Antwerpen, 1574, de levend gevonden vermeende vermoorde man bij een maaltijd in voorbereiding. Geen historische afbeelding. Volledige compositie verkleind tot 1100 × 733 pixels en omgezet naar WebP.",
+    "url": "https://openai.com/policies/eu-terms-of-use/"
+  },
+  "sources": [
+    {
+      "title": "Godevaert van Haecht — De kroniek over de troebelen van 1565 tot 1574 te Antwerpen en elders, uitgave 1929–1930, december 1574, p. 327, aantekening van 17 december: valse moordmelding, zaadverkoper, ruziënde gezagsdragers, vastgezette buren, levend teruggevonden man en zijn aanhouding. Geraadpleegd via DBNL (KB, nationale bibliotheek). Zelfstandig naverteld; geen overgenomen historische of moderne formuleringen.",
+      "url": "https://www.dbnl.org/tekst/haec002kron01_01/haec002kron01_01_0120.php#section-119-18"
+    },
+    {
+      "title": "DBNL — Gebruiksvoorwaarden: beschermd materiaal niet herpubliceren zonder toestemming. Deze uitgave gebruikt zelfstandig geformuleerde feiten uit de kroniek; geen citaten, facsimile of bewerking van moderne toelichtingen.",
+      "url": "https://www.dbnl.org/overdbnl/copyright.php"
+    },
+    {
+      "title": "Illustratie gegenereerd met OpenAI Image Generation, ingebouwde tool; modelnaam niet verstrekt. Originele reconstructie, geen bron voor het voorval. Prompt: Antwerpen in 1574; vermeend vermoorde man levend ontdekt terwijl hij een gratis maaltijd laat bereiden; gouverneur en bewaker nemen hem mee. Leesbare tekening met inkt en gedempte aquarel, zonder tekst of geweld. Volledige compositie van 1536 × 1024 verkleind tot 1100 × 733 en omgezet naar WebP.",
+      "url": "https://openai.com/policies/eu-terms-of-use/"
+    },
+    {
+      "title": "OpenAI — Sharing & publication policy: AI-herkomst duidelijk vermeld in beschrijving en zichtbaar afbeeldingscredit; de reconstructie wordt niet als mensgemaakte historische bron voorgesteld.",
+      "url": "https://openai.com/policies/sharing-publication-policy/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "De dode leeft nog",
+      "text": "Antwerpen, 1574. Van Haecht vertelt dit verhaal. Een vrouw meldt een moord. Soldaten zoeken bij een verkoper. Ze pakken ook buren op.\n\nMaar de man leeft nog! In een ander huis bestelt hij een gratis maaltijd. Bij de verkoper kreeg hij geen gratis eten. Zo begon het valse verhaal.\n\nDe buren komen vrij. De zogenaamde dode wordt opgepakt. Een moordzaak, een arrestatie. Maar geen dode!",
+      "moral": "Je meldt je ziek op je werk. Je baas staat achter je bij de snackbar.",
+      "quiz": [
+        {
+          "question": "Wie vertelt dit verhaal?",
+          "options": [
+            "De verkoper.",
+            "Van Haecht.",
+            "De vrouw.",
+            "Een buurman."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Waar vinden ze de man levend?",
+          "options": [
+            "In een ander huis.",
+            "Bij de verkoper.",
+            "In de gevangenis.",
+            "Bij de soldaten."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wie komt vrij?",
+          "options": [
+            "De vrouw.",
+            "De verkoper en alle soldaten.",
+            "De zogenaamde dode.",
+            "De opgepakte buren."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A1": {
+      "title": "Een moord zonder dode",
+      "text": "Op 17 december 1574 gebeurt volgens Van Haecht iets vreemds in Antwerpen. Een vrouw en twee jongens melden een moord bij een zaadverkoper. Soldaten komen naar zijn huis. Ook enkele buren die hem verdedigen, worden opgepakt.\n\nDan vinden mensen de zogenaamde dode ergens anders. Hij leeft en laat een gratis maaltijd maken! De zaadverkoper had hem gratis eten geweigerd. Daarom was het valse verhaal bedacht.\n\nDe buren komen vrij. De levende man wordt opgepakt. De moordzaak heeft plotseling een heel actief slachtoffer.",
+      "moral": "Meld je verdwenen pakket. Misschien staat het bij de buren om gratis koffie te vragen.",
+      "quiz": [
+        {
+          "question": "Wat doet de verkoper voor werk?",
+          "options": [
+            "Hij verkoopt brood.",
+            "Hij verkoopt kleding.",
+            "Hij verkoopt zaden.",
+            "Hij verkoopt boeken."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarom ontstond volgens het verhaal de valse melding?",
+          "options": [
+            "De buren wilden vertrekken.",
+            "De verkoper weigerde gratis eten.",
+            "De soldaten zochten een kamer.",
+            "De vrouw wilde zaden kopen."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat doet de zogenaamde dode wanneer hij wordt gevonden?",
+          "options": [
+            "Hij zoekt de vrouw.",
+            "Hij verdedigt de verkoper.",
+            "Hij vraagt de buren om hulp.",
+            "Hij laat een gratis maaltijd maken."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A2": {
+      "title": "Het slachtoffer heeft een bestelling",
+      "text": "Volgens kroniekschrijver Van Haecht melden een vrouw en twee jongens op 17 december 1574 een moord in Antwerpen. Haar geliefde zou vermoord zijn in het huis van een zaadverkoper. Bestuurders en soldaten komen kijken. Enkele buren die de verkoper verdedigen, worden vastgezet.\n\nMaar andere inwoners ontdekken de man levend in een ander huis. Daar laat hij zonder betaling een maaltijd bereiden. De gouverneur controleert het verhaal en laat hem oppakken. De buren komen snel vrij.\n\nVolgens Van Haecht was de beschuldiging wraak: de zaadverkoper had gratis eten geweigerd. Het slachtoffer ontbrak dus niet. Alleen zijn dood ontbrak nog aan het verhaal.",
+      "moral": "Je meldt je telefoon als gestolen. De buurtapp toont: verzonden vanaf je telefoon.",
+      "quiz": [
+        {
+          "question": "Waar zou de moord hebben plaatsgevonden?",
+          "options": [
+            "In het huis van de zaadverkoper.",
+            "In het huis van de gouverneur.",
+            "Op de markt.",
+            "In de woning van een buurman."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Wie controleert dat de man leeft?",
+          "options": [
+            "De vrouw.",
+            "De zaadverkoper.",
+            "De gouverneur.",
+            "De twee jongens."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Wat gebeurt er met de vastgezette buren?",
+          "options": [
+            "Ze moeten de maaltijd betalen.",
+            "Ze worden snel vrijgelaten.",
+            "Ze krijgen een latere gevangenisstraf.",
+            "Ze gaan met de man mee naar een ander huis."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": "De moordzaak wordt aan tafel opgelost",
+      "text": "Op 17 december 1574 trekt een moordmelding de Antwerpse gezagsdragers naar het huis van een zaadverkoper. Volgens kroniekschrijver Van Haecht hebben een vrouw en twee jongens gemeld dat haar geliefde daar is vermoord. Soldaten beginnen te plunderen, de bevelhebbers ruziën en enkele buren die de verkoper verdedigen, worden vastgezet.\n\nAndere inwoners vinden ondertussen het vermeende slachtoffer in een ander huis, waar hij zonder betaling een maaltijd laat bereiden. De gouverneur verifieert dit en laat de springlevende man aanhouden. De buren komen vrij.\n\nDe aanleiding was volgens Van Haecht een geweigerde gratis maaltijd bij de zaadverkoper. De wraakactie had een behoorlijk praktisch probleem: terwijl de autoriteiten zijn moord onderzochten, regelde het slachtoffer elders zijn eten.",
+      "moral": "Je zet een klacht over een vermiste bestelling online. Ondertussen belt de bezorger aan, met jou op zijn foto.",
+      "quiz": [
+        {
+          "question": "Welke reactie beschrijft de kroniek bij het huis van de zaadverkoper?",
+          "options": [
+            "De soldaten vertrekken direct zonder onderzoek.",
+            "De vrouw trekt haar melding meteen in.",
+            "De buren krijgen onmiddellijk excuses.",
+            "Soldaten plunderen en bevelhebbers ruziën."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "Wat ondermijnt de moordmelding?",
+          "options": [
+            "De verkoper belooft gratis eten.",
+            "Het vermeende slachtoffer wordt levend gevonden.",
+            "De buren verlaten Antwerpen.",
+            "De gouverneur weigert naar het andere huis te gaan."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Wat noemt Van Haecht als aanleiding voor de beschuldiging?",
+          "options": [
+            "Een verloren maaltijd in de gevangenis.",
+            "Een ruzie over de prijs van zaden.",
+            "De weigering om gratis eten te geven.",
+            "Een bevel van de gouverneur."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": "Een slachtoffer met andere prioriteiten",
+      "text": "Een moordmelding bracht op 17 december 1574 de Antwerpse gezagsdragers naar een zaadverkoper. Volgens de eigentijdse kroniek van Van Haecht beweerden een vrouw en twee jongens dat haar geliefde in diens huis was vermoord. Soldaten begonnen te plunderen, bevelhebbers kregen onderling ruzie en enkele buren die voor de verkoper opkwamen, verdwenen achter slot en grendel.\n\nDe beslissende ontdekking kwam van andere inwoners: het vermeende slachtoffer bevond zich levend in een ander huis en liet er zonder betaling een maaltijd bereiden. Nadat de gouverneur dit had vastgesteld, werd de man aangehouden en kwamen de buren vrij.\n\nVan Haecht verklaart de valse beschuldiging uit wraak voor geweigerd gratis eten. De zaak was dus minder een kwestie van een ontbrekend lichaam dan van een ontbrekende betaling. Uiteindelijk moest het onderzoek zijn belangrijkste uitgangspunt laten vallen: het slachtoffer werkte niet mee aan zijn eigen dood.",
+      "moral": "De helpdesk vraagt bewijs dat je account dood is. Een nieuwe bestelling van dat account maakt het dossier lastig.",
+      "quiz": [
+        {
+          "question": "Welke rol spelen de andere inwoners in de ontknoping?",
+          "options": [
+            "Zij vinden de vermeende vermoorde man levend.",
+            "Zij stellen de vrouw officieel in staat van beschuldiging.",
+            "Zij spreken een vonnis over de verkoper uit.",
+            "Zij betalen de man om Antwerpen te verlaten."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Welke volgorde past bij het verhaal?",
+          "options": [
+            "Gratis maaltijd, arrestatie van de man, daarna de moordmelding.",
+            "Vrijlating van de buren, moordmelding, daarna ontdekking van de man.",
+            "Valse moordmelding, ontdekking van de levende man, zijn aanhouding.",
+            "Aanhouding van de vrouw, plundering, veroordeling van de verkoper."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Waarop berust de uitleg van de wraakactie?",
+          "options": [
+            "Op een bewaard vonnis dat de tekst citeert.",
+            "Op de eigen bekentenis van de gouverneur.",
+            "Op onafhankelijk bevestigde getuigenverklaringen.",
+            "Op het relaas van kroniekschrijver Van Haecht."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    }
+  }
+}

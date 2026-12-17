@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-17",
+  "title": "He forged Shakespeare. His father doubted the confession.",
+  "description": "London, December 1794–spring 1796: William Henry Ireland’s continuing Shakespeare forgery affair encompasses 17 December. The first forged deed was presented on 16 December 1794. Sources disagree about Sir Frederick Eden’s first endorsement or visit: the old Dictionary of National Biography implies 17 December, another account gives 20 December. This edition uses the verified continuing episode, not an asserted exact-day endorsement. The exhibition, Boswell’s kiss and the confession occurred later. Some scholars accepted the papers; others identified the fraud. Samuel Ireland is not presented as a proven accomplice. The illustration is Silvester Harding’s 1798 portrait of William Henry, made after the scandal, not an image of the forgery being produced.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Silvester Harding, William Henry Ireland, 1798. Public-domain engraving, scanned from John Mair, The Fourth Forger (1938), via Wikimedia Commons. Cropped around the figure, removing the wide upper margin and printed caption; resized from the 820 × 1030 crop to 717 × 900 pixels and converted to WebP.",
+    "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Ireland.jpg"
+  },
+  "sources": [
+    {
+      "title": "Arnold Hunt and Heather Wolfe, Folger Shakespeare Library — Shakespeare’s personal library, as curated by William Henry Ireland (2013): forgeries begun in 1794, fabricated provenance, annotated books and Malone’s exposure in March 1796. Original factual retelling; modern prose and images are not reproduced.",
+      "url": "https://www.folger.edu/blogs/collation/shakespeares-personal-library-as-curated-by-william-henry-ireland/"
+    },
+    {
+      "title": "Royal Collection Trust, RCIN 1058334 — The Confessions of William-Henry Ireland (1805): deception, divided expert opinion, exposure and confessions. Collection description used for facts only; Ireland’s retrospective claims are not treated as independent proof.",
+      "url": "https://www.rct.uk/collection/1058334/the-confessions-of-william-henry-ireland-containing-the-particulars-of-his-fabrication-of-the-shakspeare-manuscripts-together-with-anecdotes-and-opinions-hitherto-unpublished-of-many-distinguished-persons-in-the-literary-political-and-theatrical-world"
+    },
+    {
+      "title": "Sidney Lee, Dictionary of National Biography, vol. 29 (1892), p. 32: December 1794 fabrication using old parchment. Public-domain original account, independently retold.",
+      "url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_29.djvu/38"
+    },
+    {
+      "title": "Sidney Lee, Dictionary of National Biography, vol. 29 (1892), p. 33: presentation on 16 December, endorsement described as next day, public exhibition, Boswell’s kneeling kiss and dissenting experts. Exact Eden visit date is disputed and not used as the calendar anchor.",
+      "url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_29.djvu/39"
+    },
+    {
+      "title": "Sidney Lee, Dictionary of National Biography, vol. 29 (1892), p. 34: exposure in 1796, confession relayed by the sisters and father’s refusal to credit it. No invented dialogue.",
+      "url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_29.djvu/40"
+    },
+    {
+      "title": "Ireland Shakespeare forgeries — secondary chronology places Eden’s examination on 20 December 1794, in disagreement with DNB’s next-day wording. Included to disclose the material date discrepancy, not as the sole factual source.",
+      "url": "https://en.wikipedia.org/wiki/Ireland_Shakespeare_forgeries"
+    },
+    {
+      "title": "Illustration: Silvester Harding, William Henry Ireland (1798). Specific Commons file declares the work and scan public domain. Scan from John Mair, The Fourth Forger (1938). From 1110 × 1475 pixels, crop at 145,330 of 820 × 1030; resize to 717 × 900 and convert to WebP.",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Ireland.jpg"
+    },
+    {
+      "title": "Creative Commons Public Domain Mark 1.0, applied to the historical portrait reproduction.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "Dad believes Shakespeare",
+      "text": "William has a plan. His dad loves Shakespeare. William makes a fake paper. He puts Shakespeare’s name on it. Dad thinks it is real.\n\nWilliam makes more fake papers. Some visitors believe them too. Later, people find the truth. William’s family hears his story. He made the papers himself. Dad does not believe it.\n\nFake Shakespeare: yes. His own son: no!",
+      "moral": "Your dad trusts the internet. Send him your news as a link.",
+      "quiz": [
+        {
+          "question": "Who makes the fake papers?",
+          "options": [
+            "William.",
+            "His dad.",
+            "Shakespeare.",
+            "A visitor."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Whose name does William put on a paper?",
+          "options": [
+            "His dad’s name.",
+            "A visitor’s name.",
+            "Shakespeare’s name.",
+            "His sister’s name."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What does Dad refuse to believe at the end?",
+          "options": [
+            "That Shakespeare wrote plays.",
+            "That visitors like old papers.",
+            "That the paper has a name.",
+            "That his son made the papers."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "A1": {
+      "title": "The real writer is not believed",
+      "text": "In London in 1794, William Henry Ireland makes a fake document. He adds Shakespeare’s name. His father, Samuel, loves Shakespeare and believes the paper is real.\n\nWilliam brings more papers, including letters and a play. Samuel shows the collection to visitors. Some believe it, but others doubt it.\n\nIn 1796, the fraud becomes clear. William tells his sisters that he wrote the papers. They tell their father, but he does not believe them. The real writer finally comes forward. Now Dad wants a different author!",
+      "moral": "Put a famous name on your homework. Dad may finally call it a masterpiece.",
+      "quiz": [
+        {
+          "question": "Why is Samuel pleased with the first document?",
+          "options": [
+            "It belongs to his sisters.",
+            "He thinks it is Shakespeare’s.",
+            "It proves William owns a theatre.",
+            "It contains a letter to him."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Who first hears William’s confession in this story?",
+          "options": [
+            "A group of visitors.",
+            "A theatre manager.",
+            "A bookseller.",
+            "His sisters."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "How do visitors react to the collection?",
+          "options": [
+            "Every visitor rejects it.",
+            "Every visitor accepts it.",
+            "Some believe it and others doubt it.",
+            "None of them looks at it."
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    "A2": {
+      "title": "A confession with the wrong name",
+      "text": "William Henry Ireland’s father collected things connected with Shakespeare. In December 1794, William gave him a document with a forged Shakespeare signature. His father believed it, so William supplied more discoveries: letters, marked books and even a play.\n\nVisitors came to inspect the collection. Some experts accepted the papers; others doubted them. The writer James Boswell even knelt down and kissed the supposed treasures.\n\nIn 1796, the deception collapsed. William admitted to his sisters that he had written the papers. They passed this on to their father, who refused to believe it. William could produce Shakespeare, apparently, but could not establish himself as William.",
+      "moral": "Your account has a famous username. Try explaining to support that you are only yourself.",
+      "quiz": [
+        {
+          "question": "What encouraged William to provide more discoveries?",
+          "options": [
+            "His father’s belief in the first document.",
+            "Boswell’s request for a new play.",
+            "A bookseller’s refusal to sell old books.",
+            "His sisters’ decision to inspect the papers."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "What did Boswell do?",
+          "options": [
+            "He burned the papers.",
+            "He bought the whole collection.",
+            "He asked William to confess.",
+            "He knelt and kissed the supposed treasures."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "question": "What did the father refuse to accept?",
+          "options": [
+            "That some visitors doubted the papers.",
+            "That William had written the papers himself.",
+            "That Shakespeare’s name was on the document.",
+            "That the collection included books."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": "A father’s faith outlives the forgery",
+      "text": "In December 1794, William Henry Ireland presented his Shakespeare-loving father with a forged document. Samuel Ireland accepted it, and his son rapidly expanded the collection with letters, annotated books and a supposedly lost play. Shakespeare had apparently become remarkably productive again.\n\nVisitors inspected the discoveries. Some scholars endorsed them, although others recognised the fraud. James Boswell went further than ordinary authentication: he knelt and kissed the supposed relics.\n\nThe deception unravelled in 1796. William confessed to his sisters, who informed their father that their brother had written the papers. Samuel refused to credit the report. Belief in the long-dead dramatist’s handwriting had become stronger than belief in the living writer who actually supplied it.",
+      "moral": "Your manager loves the consultant’s report. Avoid mentioning that you wrote the first draft.",
+      "quiz": [
+        {
+          "question": "Which item formed part of the expanding collection?",
+          "options": [
+            "A newly discovered theatre building.",
+            "An authentic portrait painted by Shakespeare.",
+            "A supposedly lost play.",
+            "A signed confession from Boswell."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "How did scholarly opinion differ?",
+          "options": [
+            "All scholars endorsed the collection.",
+            "Some endorsed it and others recognised the fraud.",
+            "No scholars were allowed to inspect it.",
+            "All scholars waited for William to confess."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "What makes the father’s final reaction ironic?",
+          "options": [
+            "He had never liked Shakespeare.",
+            "He refused to let anyone see the papers.",
+            "He had written all the papers himself.",
+            "He believed the forged authorship but rejected news of the real author."
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    "B2": {
+      "title": "Authenticity, subject to paternal approval",
+      "text": "William Henry Ireland’s Shakespeare forgery began in December 1794 with a document calculated to delight his father, Samuel, an enthusiastic collector. Acceptance created demand: more letters, annotated books and a supposedly lost play emerged from the young man’s inexhaustible source. Shakespeare’s posthumous output was enjoying an extraordinary revival.\n\nSome scholars authenticated the discoveries; others detected the fraud. James Boswell supplied a more devotional response, kneeling to kiss the supposed relics. The collection had acquired admirers whose enthusiasm exceeded their scepticism.\n\nWhen the affair collapsed in 1796, William confessed to his sisters that he had written the papers. They relayed this to Samuel, who refused to credit it. The son had successfully impersonated a literary genius; persuading his father to recognise the actual author proved a less marketable proposition.",
+      "moral": "Never admit you wrote the impressive report. Its credibility may depend on the expensive name on the cover.",
+      "quiz": [
+        {
+          "question": "What does the opening suggest about acceptance of the first forgery?",
+          "options": [
+            "It encouraged the production of further discoveries.",
+            "It ended Samuel’s interest in collecting.",
+            "It convinced every scholar immediately.",
+            "It forced William to abandon writing."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "How does Boswell’s response differ from ordinary inspection?",
+          "options": [
+            "He compares every signature with a legal record.",
+            "He refuses to enter the exhibition.",
+            "He treats the papers with almost religious reverence.",
+            "He asks the sisters to explain their origins."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "What is the central reversal in the ending?",
+          "options": [
+            "The supposed play turns out to be a genuine manuscript.",
+            "The father rejects news of the real authorship after accepting the false attribution.",
+            "The sisters claim to have written Shakespeare’s plays.",
+            "William refuses to acknowledge making the documents."
+          ],
+          "correctIndex": 1
+        }
+      ]
+    }
+  }
+}
