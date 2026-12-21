@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "date": "2026-12-21",
+  "title": "The Boss Is Chosen by Dice",
+  "description": "Roman Saturnalia could extend from 17 to 23 December, a documented festival period containing 21 December; historical calendar dates are retained without conversion. This edition describes general Roman household customs: a mock ruler chosen by lot, silly commands and a temporary relaxation or reversal of rank. Practices varied; the festival did not abolish slavery. A letter from Vindolanda in present-day Northumberland, tablet 301 (AD 92–97), confirms preparations connected with Saturnalia in Roman Britain. It does not record a particular election or feast there, and some purchase details are uncertain. The illustration is Antoine-François Callet's Saturnalia (1783), a much later French interpretation of a Roman banquet, not evidence of an event at Vindolanda. Narrow scan edges were trimmed; the reproduction was resized and converted to WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Antoine-François Callet, Saturnalia, 1783. Public-domain painting; reproduction supplied on Wikimedia Commons by Themadchopper under CC0 1.0. Narrow scan edges trimmed, resized to 1098 × 1100 pixels and converted to WebP.",
+    "url": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg"
+  },
+  "sources": [
+    {
+      "title": "Pat Hirst, Vindolanda Trust — Saturnalia: Roman midwinter festival (2020, updated 2025). Festival dates, selection of a mock ruler by dice and temporary changes of household rank. Facts independently retold; no modern source wording reproduced.",
+      "url": "https://www.vindolanda.com/Blogs/celebrations/saturnalia-roman-midwinter-festival"
+    },
+    {
+      "title": "Nicole Budrovich, J. Paul Getty Museum — The Wild Holiday That Turned Ancient Rome Upside Down (2020, updated 2022). Household mock rulers and silly commands during Saturnalia; factual corroboration, without reproducing the article or its quotations.",
+      "url": "https://www.getty.edu/news/the-wild-holiday-that-turned-ancient-rome-upside-down/"
+    },
+    {
+      "title": "Roman Inscriptions of Britain — Tab. Vindol. 301, letter from Severus to Candidus, AD 92–97. Evidence for Saturnalia preparations at Vindolanda; some readings and purchases remain uncertain. Factual reference only, not a quotation or adaptation of the modern translation; site text is CC BY 4.0.",
+      "url": "https://romaninscriptionsofbritain.org/inscriptions/TabVindol301"
+    },
+    {
+      "title": "Antoine-François Callet — Saturnalia (1783), Wikimedia Commons reproduction supplied by Themadchopper, source credited there to El Globo en la Luna. Historical painting in the public domain; digital reproduction marked CC0 1.0. Narrow scan edges trimmed; resized to 1098 × 1100 pixels and converted to WebP. A later interpretation, not a contemporary Roman scene.",
+      "url": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg"
+    },
+    {
+      "title": "Creative Commons — CC0 1.0 Universal: public-domain dedication applied to the supplied digital reproduction.",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "A King for the Party",
+      "text": "The Romans had a festival. Its name was Saturnalia. People chose a party king. They threw dice to choose. The king gave silly orders. He could make people dance.\n\nSome Romans were slaves. They were not free. But masters could serve them food. For a short time, roles changed. Then the festival ended. The old rules came back. The party king lost his power.",
+      "moral": "Choose your boss with dice. Keep the dice for Monday.",
+      "quiz": [
+        {"question": "How did people choose the party king?", "options": ["They had a race.", "They counted coins.", "They threw dice.", "They asked a soldier."], "correctIndex": 2},
+        {"question": "What could the king make people do?", "options": ["Dance.", "Build a house.", "Write a letter.", "Buy a boat."], "correctIndex": 0},
+        {"question": "What happened after the festival?", "options": ["The king kept his power.", "The slaves became free.", "The Romans chose two kings.", "The old rules came back."], "correctIndex": 3}
+      ]
+    },
+    "A1": {
+      "title": "The Master Serves Dinner",
+      "text": "The Roman festival of Saturnalia could last from 17 to 23 December. At home, people threw dice to choose a party king. This king could give silly orders. He could tell people to dance or chase each other around the house.\n\nThe usual rules changed for a short time. Masters could serve dinner to their slaves. The master might bring the food, while someone else gave the orders! But this was only a festival. Afterwards, the usual rules returned. Slaves were still not free.",
+      "moral": "Let your manager serve lunch. Ask for dessert before the party ends.",
+      "quiz": [
+        {"question": "When could Saturnalia take place?", "options": ["From 1 to 7 January.", "From 17 to 23 December.", "From 24 to 30 December.", "From 10 to 16 November."], "correctIndex": 1},
+        {"question": "Who could serve dinner to slaves?", "options": ["Only visiting soldiers.", "Only the children.", "Their masters.", "The town's king."], "correctIndex": 2},
+        {"question": "Did the festival make slaves free afterwards?", "options": ["Yes, all of them.", "Yes, if they won at dice.", "Yes, if they served dinner.", "No, they were still not free."], "correctIndex": 3}
+      ]
+    },
+    "A2": {
+      "title": "Roll the Dice, Appoint the Boss",
+      "text": "During the Roman festival of Saturnalia, which could run from 17 to 23 December, a household could get a very unusual ruler. People threw dice to choose a party king. His job was to give silly orders, such as making guests dance or chase one another around the house.\n\nThe usual difference between master and slave became less strict for a while. Masters could even serve dinner to their slaves. Important people therefore had a reason to worry about the next throw of the dice. However, the change was temporary. When the festival ended, ordinary rules returned. Slavery continued; only the party government disappeared.",
+      "moral": "Your boss says promotion depends on talent. At the office party, bring your own dice.",
+      "quiz": [
+        {"question": "What decided who became the party king?", "options": ["The result of throwing dice.", "The size of a person's house.", "The number of guests invited.", "The quality of the dinner."], "correctIndex": 0},
+        {"question": "Which order fits the king's role in the text?", "options": ["Collect taxes from the town.", "Make guests dance.", "Choose the next army commander.", "Close every house in the street."], "correctIndex": 1},
+        {"question": "What was temporary?", "options": ["The existence of slavery.", "The Romans' use of dice.", "The festival's changes to ordinary roles.", "The ownership of the house."], "correctIndex": 2}
+      ]
+    },
+    "B1": {
+      "title": "Management by Throwing Dice",
+      "text": "At Saturnalia, Roman households could acquire a ruler whose qualifications depended entirely on a throw of the dice. This mock king issued silly commands, ordering guests to dance or chase one another around the house. For once, authority came with excellent entertainment value.\n\nThe festival could extend from 17 to 23 December. Ordinary rank became less strict, and masters could find themselves serving dinner to enslaved people. The people who usually gave orders could therefore become the evening's waiting staff.\n\nYet the reversal had limits: Saturnalia did not abolish slavery, and normal relationships returned afterwards. The household had changed its management for the party, without offering anyone a permanent promotion or freedom.",
+      "moral": "A company party can make everyone feel equal. Check whether the invitation also promises a salary review.",
+      "quiz": [
+        {"question": "What qualified someone to become the mock king?", "options": ["Experience in household management.", "Approval from the Roman army.", "Ownership of the largest property.", "The result of a throw of the dice."], "correctIndex": 3},
+        {"question": "How could the usual hierarchy be reversed?", "options": ["Enslaved people became permanent owners of the house.", "Masters could serve dinner to enslaved people.", "Guests elected the next emperor.", "The waiting staff collected taxes from visitors."], "correctIndex": 1},
+        {"question": "What limit does the text stress?", "options": ["Only the mock king could eat dinner.", "The festival always lasted a single day.", "Slavery continued after the temporary reversal.", "Every guest had to obey the king for a year."], "correctIndex": 2}
+      ]
+    },
+    "B2": {
+      "title": "A Revolution with an Expiry Date",
+      "text": "Roman Saturnalia offered a recruitment method refreshingly free of references: throw dice, appoint a mock ruler, and obey his ridiculous commands. Household guests could be ordered to dance or chase one another, while masters could serve dinner to enslaved people. Authority briefly became a party game, complete with compulsory participation.\n\nCelebrations could stretch from 17 to 23 December. A letter from Vindolanda, in present-day Northumberland, confirms preparations connected with Saturnalia in Roman Britain, although it records no particular election or role reversal there. The household customs belong to the wider Roman evidence.\n\nThe festive change also had a firm boundary. Temporary permission to give orders did not confer freedom: slavery survived the celebrations. Saturnalia could turn the dinner table upside down socially, then restore its usual seating plan. The revolution came with an expiry date convenient for the owners.",
+      "moral": "When management announces that everyone will swap roles, read the end date. Equality may expire before the expense claims arrive.",
+      "quiz": [
+        {"question": "What does the Vindolanda letter establish here?", "options": ["A named slave won an election as party ruler.", "Saturnalia preparations occurred in Roman Britain.", "Every British household reversed its roles.", "Slavery ended at Vindolanda during the festival."], "correctIndex": 1},
+        {"question": "What is the point of calling this a revolution with an expiry date?", "options": ["The mock ruler permanently replaced the emperor.", "The Romans stopped using dice after December.", "The change of roles ended without removing the underlying hierarchy.", "The festival permanently changed household ownership."], "correctIndex": 2},
+        {"question": "How was the mock ruler selected?", "options": ["By a throw of dice.", "Through written references.", "By the oldest person's decision.", "Through a public military examination."], "correctIndex": 0}
+      ]
+    }
+  }
+}

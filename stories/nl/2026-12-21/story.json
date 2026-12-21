@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "language": "nl",
+  "date": "2026-12-21",
+  "title": "Meester, eerst iets lekkers beloven!",
+  "description": "Op Sint-Thomas, 21 december, hielden schoolkinderen in de Meierij van 's-Hertogenbosch hun meester buiten. Hanewinkel beschreef dit gebruik in 1799: de kinderen deden alsof zij hem niet kenden en eisten een belofte van een traktatie voordat zij hem binnenlieten. Deze editie vertelt het gedocumenteerde gebruik, niet één afzonderlijk schoolvoorval; voor Schijndel noemt BHIC geen rechtstreeks archiefbewijs. De historische feestdatum blijft ongewijzigd, zonder kalenderomrekening. De illustratie is een latere Vlaamse voorstelling van het verwante schoolfeest door Ferdinand de Braekeleer de Oude, vóór 1883; geen afbeelding van een bewezen voorval in de Meierij. Een donkere strook bovenaan is afgesneden; de reproductie is verkleind en omgezet naar WebP.",
+  "image": "image.webp",
+  "imageCredit": {
+    "text": "Ferdinand de Braekeleer de Oude, Sint-Thomasdag in de school, vóór 1883. Reproductie via Hampel Auctions en Wikimedia Commons; publiek domein (PD-Art). Bovenrand bijgesneden, verkleind tot 1100 × 822 pixels en omgezet naar WebP.",
+    "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Braekeleer_the_Elder_Saint_Thomas_Day.jpg"
+  },
+  "sources": [
+    {
+      "title": "Henk Beijers, BHIC — Historische Nieuwtjes: De Sint-Thomasviering (oorspronkelijke rubriek 2007; webpublicatie 2024). Feestdag, Meierij en Hanewinkels beschrijving uit 1799. Zelfstandige navertelling van historische feiten, zonder overgenomen moderne formuleringen.",
+      "url": "https://www.bhic.nl/ontdekken/verhalen/historische-nieuwtjes-de-sint-thomasviering"
+    },
+    {
+      "title": "Ferdinand de Braekeleer de Oude — Sint-Thomasdag in de school, vóór 1883; reproductie van Hampel Auctions op Wikimedia Commons. Schilderij en getrouwe reproductie als publiek domein aangeduid (PD-Art, Public Domain Mark). Donkere bovenstrook afgesneden; verkleind tot 1100 × 822 pixels en geconverteerd naar WebP. Latere Vlaamse voorstelling van het verwante gebruik, geen bewijs voor een specifieke Nederlandse klas.",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Braekeleer_the_Elder_Saint_Thomas_Day.jpg"
+    },
+    {
+      "title": "Creative Commons — Public Domain Mark 1.0: voorwaarden en toelichting bij de rechtenstatus van de reproductie.",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "levels": {
+    "A0": {
+      "title": "De meester blijft buiten",
+      "text": "Het is 21 december. In Brabant is het feest. Kinderen zitten in de school. Hun meester staat buiten. De deur blijft dicht.\n\nDe kinderen kennen hem wel. Maar vandaag doen ze anders. Wie is die man? Ze laten hem niet binnen. Eerst moet hij iets beloven. Hij moet hen iets lekkers geven. Pas met die belofte mag de meester binnen!",
+      "moral": "Je baas wil naar binnen. Vraag eerst om taart.",
+      "quiz": [
+        {"question": "Waar staat de meester?", "options": ["In de klas.", "Buiten de school.", "In zijn huis.", "Bij de bakker."], "correctIndex": 1},
+        {"question": "Kennen de kinderen de meester?", "options": ["Nee, hij is nieuw.", "Nee, hij komt nooit.", "Ja, ze kennen hem.", "Alleen één kind kent hem."], "correctIndex": 2},
+        {"question": "Wat moet de meester beloven?", "options": ["Iets lekkers voor de kinderen.", "Een nieuwe deur.", "Een boek voor ieder kind.", "Een lange les."], "correctIndex": 0}
+      ]
+    },
+    "A1": {
+      "title": "Vandaag hebben de kinderen de sleutel tot succes",
+      "text": "Op 21 december vierden kinderen in Brabant Sint-Thomas. Op die dag veranderden de rollen op school. De kinderen zaten binnen en hielden de deur dicht. Hun meester moest buiten blijven staan.\n\nNatuurlijk wisten de kinderen wie hij was. Toch deden ze alsof ze hem niet kenden. Hij mocht pas binnen als hij iets lekkers voor hen beloofde. Met die belofte kon de deur weer open. Gewoonlijk gaf de meester de opdrachten. Vandaag moest hij eerst zelf naar de kinderen luisteren!",
+      "moral": "Je kent het wachtwoord van kantoor. Maar de kinderen willen toch liever koekjes.",
+      "quiz": [
+        {"question": "Welk feest vierden de kinderen?", "options": ["Sinterklaas.", "Kerstmis.", "Sint-Maarten.", "Sint-Thomas."], "correctIndex": 3},
+        {"question": "Wat deden ze bij de deur?", "options": ["Ze vroegen waar de meester woonde.", "Ze deden alsof ze de meester niet kenden.", "Ze zochten een nieuwe meester.", "Ze riepen hun ouders naar binnen."], "correctIndex": 1},
+        {"question": "Wanneer mocht de meester naar binnen?", "options": ["Als hij een traktatie beloofde.", "Als de volgende les begon.", "Als alle ouders kwamen.", "Als ieder kind een boek had."], "correctIndex": 0}
+      ]
+    },
+    "A2": {
+      "title": "Toegang alleen na een belofte",
+      "text": "Op Sint-Thomas, 21 december, kregen schoolkinderen in Brabant tijdelijk de macht. Ze hielden hun meester buiten de school en sloten de deur voor hem. Deze traditie werd in 1799 beschreven door Hanewinkel.\n\nDe kinderen speelden dat ze de man buiten niet herkenden. Hun eigen meester stond dus voor een deur waar niemand hem scheen te kennen. Ze lieten hem pas binnen wanneer hij een traktatie beloofde. Het ging om die belofte: eerst iets lekkers toezeggen, dan mocht de deur open. De meester wilde zijn school binnen, maar zijn leerlingen bepaalden de voorwaarden. Voor één keer moest ook hij toestemming vragen!",
+      "moral": "Een slim slot herkent je gezicht. Een nog slimmer slot vraagt eerst om koekjes.",
+      "quiz": [
+        {"question": "Wie beschreef deze traditie in 1799?", "options": ["Een leerling uit de klas.", "Een Brabantse bakker.", "Hanewinkel.", "De meester zelf."], "correctIndex": 2},
+        {"question": "Waarom bleef de meester buiten?", "options": ["Hij wilde geen les geven.", "De leerlingen hielden de deur voor hem dicht.", "Hij kende het schoolgebouw niet.", "De school was al leeg."], "correctIndex": 1},
+        {"question": "Welke afspraak maakte toegang mogelijk?", "options": ["De meester zou eerder naar huis gaan.", "De leerlingen zouden een nieuw lokaal krijgen.", "De meester zou de deur repareren.", "De meester zou een traktatie geven."], "correctIndex": 3}
+      ]
+    },
+    "B1": {
+      "title": "De meester moet eerst toestemming vragen",
+      "text": "Op 21 december, de feestdag van Sint-Thomas, namen schoolkinderen in de Brabantse Meierij de toegangscontrole over. Ze hielden hun meester buiten de school en weigerden de deur voor hem te openen. Hanewinkel beschreef dit gebruik in 1799.\n\nDe leerlingen deden alsof ze de man aan de andere kant niet herkenden. Zijn dagelijkse gezag hielp hem dus voorlopig niet over de drempel. Voor toegang moest hij eerst een traktatie toezeggen; pas met die belofte waren de kinderen bereid hem binnen te laten. Normaal bepaalde de meester wat er in de klas gebeurde. Tijdens dit schoolfeest moest hij onderhandelen met degenen die gewoonlijk naar hem luisterden. De leerlingen hadden ineens een uitstekende reden om op school te blijven.",
+      "moral": "De directeur wil weer op kantoor werken. De toegangspas werkt pas na goedkeuring van de koekjescommissie.",
+      "quiz": [
+        {"question": "Hoe keerden de kinderen de gewone verhouding om?", "options": ["Ze bepaalden onder welke voorwaarde de meester binnen mocht.", "Ze benoemden een nieuwe schoolmeester voor het hele jaar.", "Ze gaven voortaan zelf alle lessen.", "Ze lieten alleen de ouders naar school komen."], "correctIndex": 0},
+        {"question": "Wat deden ze alsof ze niet wisten?", "options": ["Wanneer het schoolfeest viel.", "Waar de deur van de school was.", "Wie de man buiten was.", "Welke leerlingen er binnen zaten."], "correctIndex": 2},
+        {"question": "Wat moest de meester toezeggen?", "options": ["Een schoolreis voor de hele klas.", "Een traktatie voor de kinderen.", "Een ander lokaal voor de lessen.", "Een nieuw boek voor Hanewinkel."], "correctIndex": 1}
+      ]
+    },
+    "B2": {
+      "title": "De deur erkent vandaag geen gezag",
+      "text": "Op Sint-Thomas, 21 december, kon een Brabantse schoolmeester ontdekken hoe weinig gezag waard was wanneer de leerlingen de deur beheersten. In de Meierij van 's-Hertogenbosch hielden schoolkinderen hun meester volgens een feestelijk gebruik buiten. Hanewinkel beschreef de praktijk in 1799.\n\nDe kinderen deden alsof ze hem niet herkenden en weigerden hem binnen te laten. De man die normaal hun gedrag bepaalde, moest nu zelf aan een toelatingseis voldoen: een traktatie beloven. Niet zijn functie, maar die toezegging gaf toegang tot de school. De vertrouwde rollen waren tijdelijk omgekeerd, met de leerlingen als poortwachters en de meester als verzoeker.\n\nHet was geen algemene afschaffing van het onderwijs, maar een schoolfeest met een bijzonder onderhandelingsmodel. De kinderen hoefden hun meester niet te vervangen. Het was veel handiger hem zijn eigen werkplek te laten terugverdienen met iets lekkers.",
+      "moral": "Een organisatie kan uitstekende toegangsbeveiliging hebben. Het personeel moet alleen nog bepalen hoeveel gebak een directielid waard is.",
+      "quiz": [
+        {"question": "Welk verschil tussen functie en toegang laat de traditie zien?", "options": ["Het meesterschap gaf alleen toegang als de ouders aanwezig waren.", "De meester kon binnen zodra hij zijn functie schriftelijk bewees.", "Iedere leerling had blijvend dezelfde bevoegdheden als de meester.", "De functie alleen hielp niet; een traktatiebelofte was nodig."], "correctIndex": 3},
+        {"question": "Waar situeert de tekst het gebruik?", "options": ["In de stad Amsterdam.", "In de Meierij van 's-Hertogenbosch.", "In de omgeving van Groningen.", "In het centrum van Utrecht."], "correctIndex": 1},
+        {"question": "Wat veranderde tijdens het schoolfeest?", "options": ["Het schoolgebouw kreeg een andere bestemming.", "De leerlingen werden voor een heel jaar schoolmeesters.", "De leerlingen bepaalden tijdelijk de voorwaarden voor toegang.", "Hanewinkel nam het bestuur van de school over."], "correctIndex": 2}
+      ]
+    }
+  }
+}
