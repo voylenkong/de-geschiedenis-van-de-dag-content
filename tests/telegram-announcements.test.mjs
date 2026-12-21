@@ -62,6 +62,11 @@ async function setup(t) {
     }
     if (url.host === 'api.telegram.org') {
       const method = url.pathname.split('/').at(-1);
+      if (state.preflightTransport?.method === method && state.preflightTransport.remaining-- > 0) {
+        const error = new Error('network failure at ' + input);
+        if (state.preflightTransport.timeout) error.name = 'TimeoutError';
+        throw error;
+      }
       if (state.preflightFailure?.method === method) return json(state.preflightFailure.body, state.preflightFailure.status);
       if (method === 'getMe') return json({ ok: true, result: { id: 123, is_bot: true, username: 'example_bot' } });
       if (method === 'getChat') return json({ ok: true, result: { id: -100123, type: 'channel' } });
@@ -357,6 +362,64 @@ for (const failure of [
     });
     assert.equal(state.refs.size, 1);
     assert.equal(state.messages.length, 0);
+    assert.equal(state.calls.filter(call => call.host === 'api.telegram.org' && call.path.endsWith('/' + failure.method)).length, 1);
+  });
+}
+
+for (const method of ['getMe', 'getChat', 'getChatMember']) {
+  test('transient ' + method + ' transport failure recovers before one durable claim and one send', async t => {
+    const { state, publish, invoke } = await setup(t);
+    await publish();
+    state.preflightTransport = { method, remaining: 1 };
+    const delays = [];
+    const result = await invoke({ pause: async ms => delays.push(ms) });
+    assert.deepEqual(delays, [1000]);
+    assert.equal(state.calls.filter(call => call.host === 'api.telegram.org' && call.path.endsWith('/' + method)).length, 2);
+    assert.equal(result.sent.length, 1);
+    assert.equal(state.messages.length, 1);
+    assert.equal([...state.refs.keys()].filter(key => key.includes('/days/')).length, 1);
+    await invoke();
+    assert.equal(state.messages.length, 1);
+  });
+}
+
+test('exhausted read-only timeouts stop before a claim and permit a later recovery', async t => {
+  const { state, publish, invoke } = await setup(t);
+  await publish();
+  state.preflightTransport = { method: 'getChat', remaining: 3, timeout: true };
+  const delays = [];
+  await assert.rejects(invoke({ pause: async ms => delays.push(ms) }), error => {
+    assert.match(error.message, /getChat: request timed out/);
+    assert.ok(!error.message.includes(config.botToken));
+    assert.ok(!error.message.includes('https://'));
+    return true;
+  });
+  assert.deepEqual(delays, [1000, 2000]);
+  assert.equal(state.calls.filter(call => call.path.endsWith('/getChat')).length, 3);
+  assert.equal(state.refs.size, 1);
+  assert.equal(state.messages.length, 0);
+  assert.equal((await invoke()).sent.length, 1);
+});
+
+for (const body of [{ ok: false }, null]) {
+  test('read-only server failure is retried, including an invalid gateway response: ' + (body === null), async () => {
+    const calls = [];
+    const delays = [];
+    let remaining = 1;
+    const fetcher = async input => {
+      const method = new URL(input).pathname.split('/').at(-1);
+      calls.push(method);
+      if (method === 'getMe') return json({ ok: true, result: { id: 123, is_bot: true } });
+      if (method === 'getChat') {
+        if (remaining-- > 0) return body === null ? new Response('bad gateway', { status: 502 }) : json(body, 503);
+        return json({ ok: true, result: { id: -100123, type: 'channel' } });
+      }
+      assert.equal(method, 'getChatMember');
+      return json({ ok: true, result: { user: { id: 123 }, status: 'administrator', can_post_messages: true } });
+    };
+    assert.equal((await checkTelegramAccess(config, fetcher, async ms => delays.push(ms))).canPostMessages, true);
+    assert.deepEqual(delays, [1000]);
+    assert.deepEqual(calls, ['getMe', 'getChat', 'getChat', 'getChatMember']);
   });
 }
 
@@ -381,7 +444,7 @@ test('read-only check validates channel identity and Post Messages without sendi
 test('preflight never logs transport exceptions containing the token and URL', async () => {
   await assert.rejects(checkTelegramAccess(config, async () => {
     throw new Error('network failure https://api.telegram.org/bot' + config.botToken);
-  }), error => {
+  }, async () => {}), error => {
     assert.match(error.message, /getMe: network request failed/);
     assert.ok(!error.message.includes(config.botToken));
     assert.ok(!error.message.includes('https://'));

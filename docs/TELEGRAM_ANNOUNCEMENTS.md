@@ -176,8 +176,14 @@ before reserving a send marker. Failures identify the API method and safe HTTP/A
 error codes, with recognized reasons such as Unauthorized, Chat not found or Access
 denied. They do not print raw Telegram descriptions, request URLs, tokens or chat IDs.
 Unknown errors and invalid JSON responses retain only safe diagnostic details.
+Read-only preflight calls (getMe, getChat and getChatMember) retry transport failures,
+timeouts and HTTP 5xx responses at most twice, waiting one then two seconds. Each
+request retains its ten-second timeout. Authentication, configuration and permission
+errors are not retried. Exhausted preflight failures stop before a send claim, so
+the original normal push job can be rerun safely after the connection recovers.
 Post-reservation send errors still retain the marker and are not automatically
-retried, even when Telegram explicitly rejects the request.
+retried, even when Telegram explicitly rejects the request. These read-only retries
+never apply to sendMessage.
 
 - Pages verification failure: no edition claims are made. Wait for propagation,
   then rerun the original normal push workflow; its event retains the source diff.

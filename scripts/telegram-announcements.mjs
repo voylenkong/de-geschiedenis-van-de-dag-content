@@ -35,7 +35,12 @@ function validateTelegramTarget(config) {
   assert.ok(typeof config.chatId === 'string' && /^(?:-?\d+|@[A-Za-z0-9_]+)$/.test(config.chatId), 'Invalid or missing TELEGRAM_CHAT_ID');
 }
 
-class TelegramError extends Error {}
+class TelegramError extends Error {
+  constructor(message, retryable = false) {
+    super(message);
+    this.retryable = retryable;
+  }
+}
 
 function telegramReason(result, status) {
   // Classify known errors; never echo Telegram descriptions, which can contain secrets/data.
@@ -64,25 +69,37 @@ async function telegramRequest(method, parameters, config, fetcher) {
     });
   } catch (error) {
     const reason = ['TimeoutError', 'AbortError'].includes(error?.name) ? 'request timed out' : 'network request failed';
-    throw new TelegramError('Telegram ' + method + ': ' + reason + '; delivery cannot be inferred.');
+    throw new TelegramError('Telegram ' + method + ': ' + reason + '; delivery cannot be inferred.', true);
   }
   let result;
   try { result = await response.json(); }
-  catch { throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + ', invalid JSON response.'); }
+  catch { throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + ', invalid JSON response.', response.status >= 500 && response.status <= 599); }
   if (response.status !== 200 || result?.ok !== true) {
     const code = Number.isSafeInteger(result?.error_code) ? ', error_code=' + result.error_code : '';
-    throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + code + '. ' + telegramReason(result, response.status));
+    throw new TelegramError('Telegram ' + method + ': HTTP ' + response.status + code + '. ' + telegramReason(result, response.status),
+      response.status >= 500 && response.status <= 599);
   }
   return result.result;
 }
 
-export async function checkTelegramAccess(config, fetcher = globalThis.fetch) {
+async function telegramRead(method, parameters, config, fetcher, pause) {
+  assert.ok(['getMe', 'getChat', 'getChatMember'].includes(method), 'Only read-only Telegram methods may be retried');
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try { return await telegramRequest(method, parameters, config, fetcher); }
+    catch (error) {
+      if (!(error instanceof TelegramError) || !error.retryable || attempt === 2) throw error;
+      await pause(1000 * (2 ** attempt));
+    }
+  }
+}
+
+export async function checkTelegramAccess(config, fetcher = globalThis.fetch, pause = sleep) {
   validateTelegramTarget(config);
-  const bot = await telegramRequest('getMe', {}, config, fetcher);
+  const bot = await telegramRead('getMe', {}, config, fetcher, pause);
   assert.ok(Number.isSafeInteger(bot?.id) && bot.is_bot === true, 'Telegram getMe returned invalid bot identity');
-  const chat = await telegramRequest('getChat', { chat_id: config.chatId }, config, fetcher);
+  const chat = await telegramRead('getChat', { chat_id: config.chatId }, config, fetcher, pause);
   assert.ok(Number.isSafeInteger(chat?.id) && chat.type === 'channel', 'TELEGRAM_CHAT_ID must identify a channel, not the bot or a private chat');
-  const member = await telegramRequest('getChatMember', { chat_id: config.chatId, user_id: bot.id }, config, fetcher);
+  const member = await telegramRead('getChatMember', { chat_id: config.chatId, user_id: bot.id }, config, fetcher, pause);
   assert.ok(member?.user?.id === bot.id && member.status === 'administrator' && member.can_post_messages === true,
     'Telegram bot must be a channel administrator with Post Messages enabled');
   return { botUsername: typeof bot.username === 'string' && /^[A-Za-z0-9_]+$/.test(bot.username) ? bot.username : null,
@@ -289,8 +306,8 @@ export async function announceStories({ root = ROOT, context, config, fetcher = 
   if (!stories.length) return { skipped: 'no newly published unclaimed stories', sent: [] };
   const message = renderTelegramAnnouncement(snapshot.telegramMessage, stories, today);
   await published(stories, snapshot, { ...context, root }, config, fetcher, pause);
-  // Read-only checks fail before claims; wrong tokens/channel permissions need no recovery marker.
-  await checkTelegramAccess(config, fetcher);
+  // Retry transient read-only failures before claims; sending is still a single attempt.
+  await checkTelegramAccess(config, fetcher, pause);
   if (!await markers.claim(dayKey, context.revision)) return { skipped: 'daily announcement claimed by another runner', sent: [] };
   const messageId = await send({ id: dayKey }, message, config, fetcher);
   console.log('Telegram daily announcement confirmed: ' + today + ', message_id=' + messageId);
